@@ -81,3 +81,52 @@ body.menu-open{overflow:hidden}
 /* Publication system */
 html{scroll-padding-top:160px}body{min-height:100vh}main{min-height:50vh}a{overflow-wrap:anywhere}.top a,.subnav a{overflow-wrap:normal}.top .brand img{max-width:100%}.preview{align-items:center}.editorial-intro{background:#f5f7fa;padding:26px 24px;min-height:240px;display:flex;flex-direction:column;justify-content:center;gap:14px}.editorial-intro img{width:min(100%,240px);height:auto;object-fit:contain}.editorial-intro p{margin:0;color:#333;font-size:17px}.editorial-intro strong{color:var(--navy);font-size:19px}.empty-state{padding:18px 0 24px;border-bottom:1px solid var(--line);color:#555;font-size:15px}.empty-state p{margin:0 0 10px}.empty-state a{color:var(--navy);font-weight:700}.headline-row{display:flex;align-items:center;gap:12px;margin-top:14px;padding:10px 0;border-bottom:1px solid var(--line)}.headline-row strong{flex:none;color:white;background:var(--red);padding:5px 8px;font-size:11px;text-transform:uppercase;letter-spacing:.3px}.ticker-links{display:flex;gap:18px;overflow:auto;scrollbar-width:thin;font-size:14px;font-weight:700;align-items:center}.ticker-links a{white-space:nowrap}.ticker-links a+a{border-left:1px solid var(--line);padding-left:18px}.main-grid{margin-top:23px}.section-label{color:var(--red)}.photo{background:#eef0f4}.photo img{object-fit:cover}.photo .photo-placeholder{display:grid;place-items:center;inset:0;position:absolute;color:var(--navy);font-size:12px;font-weight:800;letter-spacing:1.5px}.photo-placeholder img{width:56%;height:auto;opacity:.55;object-fit:contain}.credit{overflow-wrap:anywhere}.latest .meta{display:flex;gap:6px;flex-wrap:wrap}.news-list{margin:0;padding:0;list-style:none}.news-list li{padding:14px 0;border-bottom:1px solid var(--line)}.news-list li h3{margin:4px 0;font-size:21px;line-height:1.2}.news-list .meta{margin:0}.news-list .description{font-size:14px;color:#444;margin:6px 0 0}.loadmore{margin:20px auto 0;display:block;border:1px solid var(--ink);padding:11px 22px;font-size:14px;font-weight:700}.loadmore:hover{background:var(--soft)}.category-links{display:flex;flex-wrap:wrap;gap:8px}.category-links a{border:1px solid var(--line);font-weight:700;padding:8px 12px;font-size:13px;color:var(--navy)}.video-shell{background:#141414;color:#fff;aspect-ratio:16/9;display:grid;place-items:center;position:relative;overflow:hidden}.video-shell button{background:#fff;color:#111;border-radius:50%;width:60px;height:60px;display:grid;place-items:center;z-index:1;font-size:23px}.video-shell img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.75}.video-shell iframe{width:100%;height:100%;border:0;position:absolute;inset:0}.video-link{font-size:14px;font-weight:700;color:inherit}.video-shell .video-fallback{position:absolute;bottom:10px;right:12px;font-size:11px;color:#fff}.article .photo{aspect-ratio:16/9}.article .article-image{margin:22px 0 8px}.article .article-image img{max-height:550px;width:100%;object-fit:contain;background:#f1f3f5}.article-body{font-size:18px;line-height:1.7;overflow-wrap:anywhere}.article-body img{max-width:100%;height:auto;margin:15px 0}.article-body h2{font-size:27px;line-height:1.2;margin:25px 0 10px}.article-body blockquote{margin:20px 0;padding:6px 16px;border-left:3px solid var(--navy);color:#444}.article-body a,.service a:not(.solid){color:var(--navy);text-decoration:underline}.article-body pre{overflow:auto}.article .byline{display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-size:13px;color:var(--muted);margin:16px 0}.byline a{color:var(--navy);font-weight:700}.source-list{padding-left:20px}.source-list li{margin:8px 0}.article-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:20px 0}.article-gallery img{aspect-ratio:4/3;object-fit:contain;background:var(--soft)}.article-correction{border-top:1px solid var(--line);padding-top:14px;margin-top:25px;font-size:13px;color:#555}.service{max-width:820px;padding:25px 0 55px;margin:auto;min-height:55vh}.service h1{font-size:clamp(30px,4vw,46px);letter-spacing:-1px;line-height:1.1;margin:12px 0 18px}.service h2{font-size:23px;margin:25px 0 10px}.service p{font-size:16px;line-height:1.65}.service .solid{display:inline-block;text-decoration:none;color:#fff}.notice-box{border-left:4px solid var(--navy);padding:12px 16px;background:#f4f6f8;margin:16px 0;font-size:14px;line-height:1.5}.author-profile{display:flex;gap:16px;padding:16px 0;border-bottom:1px solid var(--line)}.author-profile img{width:80px;height:80px;object-fit:cover;border-radius:50%;flex-shrink:0}.author-profile h2{margin:0 0 6px}.author-profile p{margin:0}.search-page-form{display:flex;gap:8px;margin:20px 0}.search-page-form input{flex:1;min-width:0;padding:12px;border:1px solid #888}.footer .socials{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.footer .socials a{display:flex;align-items:center;justify-content:center;min-width:34px;min-height:34px;padding:5px;border:1px solid #64717e;color:white;font-size:12px;font-weight:700}.footer .socials a:hover{background:#253749;text-decoration:none}.footer .footer-services{display:flex;flex-wrap:wrap;gap:12px 20px;padding:18px 0;border-top:1px solid #53606d;font-size:13px}.footer .newsletter{padding:18px 0;display:flex;gap:16px;align-items:center;justify-content:space-between;flex-wrap:wrap;border-top:1px solid #53606d}.footer .newsletter p{margin:3px 0;color:#c4cdd7;font-size:13px}.footer .newsletter a{border:1px solid #aab5c0;padding:8px 12px;font-size:13px;font-weight:700}.footer .brand .brand-logo{width:160px}.footer .brand{padding:7px 10px}.search-status{font-size:14px;color:#555}.listing .story .photo{aspect-ratio:16/9}.ad a{color:var(--navy);font-weight:700;letter-spacing:0;display:inline-block;margin-top:10px}.darkband .empty-state{color:#ccc;border-color:#444}.darkband .video-link{color:white}.article .back{display:inline-block}.skip:focus{z-index:100}.article-gallery a:focus-visible{outline-offset:2px}
 @media(max-width:760px){html{scroll-padding-top:125px}.main-grid{margin-top:18px}.editorial-intro{min-height:170px;padding:18px}.headline-row{gap:8px}.ticker-links{font-size:12px}.news-list li h3{font-size:18px}.service{padding-top:20px}.article-body{font-size:17px}.article-gallery{gap:8px}.footer .newsletter{gap:9px}.footer .socials{gap:8px}.top .tools .live{white-space:nowrap}}
+
+/* AyitiPost: compact, light editorial footer. */
+.footer.editorial-footer{background:#fff;color:#171717;border-top:1px solid #d8d8d8;padding:0 0 20px;margin-top:0}
+.editorial-footer .footer-masthead{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:20px 0 15px;border-bottom:1px solid #ddd}
+.editorial-footer .brand{padding:0;background:transparent;display:flex;align-items:center;min-width:0}
+.editorial-footer .brand .brand-logo{width:163px;height:auto;max-width:100%}
+.editorial-footer .socials{gap:7px;flex-wrap:nowrap}
+.editorial-footer .follow-label{font-size:12px;color:#686868;font-weight:600;margin-right:4px;white-space:nowrap}
+.editorial-footer .socials a{border:0;min-width:34px;min-height:34px;width:34px;height:34px;padding:7px;color:#171717;background:transparent;display:grid;place-items:center;border-radius:0}
+.editorial-footer .socials a svg{display:block;width:19px;height:19px}
+.editorial-footer .socials a:hover{background:#f2f4f6;color:var(--navy);text-decoration:none}
+.editorial-footer .footer-directory{display:grid;grid-template-columns:1.2fr 1.1fr .8fr;gap:32px;padding:20px 0 19px;border-bottom:1px solid #ddd}
+.editorial-footer .footer-group{min-width:0}
+.editorial-footer .footer-group h2{font-size:13px;font-weight:800;letter-spacing:.1px;color:#171717;margin:0 0 11px}
+.editorial-footer .footer-link-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:16px;row-gap:7px}
+.editorial-footer .footer-link-grid a,.editorial-footer .footer-rss{font-size:12px;line-height:1.4;color:#454545;overflow-wrap:anywhere}
+.editorial-footer .footer-link-grid a[aria-current="page"]{color:var(--red);font-weight:700}
+.editorial-footer .footer-digest p{color:#555;font-size:12px;line-height:1.4;margin:0 0 10px}
+.editorial-footer .footer-newsletter-link{display:inline-flex;align-items:center;gap:7px;font-size:12px;font-weight:700;color:var(--navy);padding:0 0 6px}
+.editorial-footer .footer-newsletter-link svg{width:17px;height:17px}
+.editorial-footer .footer-rss{display:block;margin-top:5px}
+.editorial-footer .footer-bottom{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;padding:15px 0 0}
+.editorial-footer .footer-bottom small,.editorial-footer .footer-bottom a{font-size:11px;line-height:1.4;color:#666}
+.editorial-footer .footer-bottom nav{display:flex;gap:14px;flex-wrap:wrap}
+.editorial-footer .footer-top-link{white-space:nowrap}
+.editorial-footer a:hover{color:var(--navy);text-decoration:underline}
+@media(max-width:850px){
+  .editorial-footer .footer-directory{grid-template-columns:1fr 1fr;gap:18px 20px}
+  .editorial-footer .footer-digest{grid-column:1/-1;display:flex;align-items:center;gap:9px 14px;flex-wrap:wrap;border-top:1px solid #e5e5e5;padding-top:13px}
+  .editorial-footer .footer-digest h2,.editorial-footer .footer-digest p,.editorial-footer .footer-rss{margin:0}
+  .editorial-footer .footer-newsletter-link{padding:0}
+}
+@media(max-width:540px){
+  .footer.editorial-footer{padding-bottom:max(15px,env(safe-area-inset-bottom))}
+  .editorial-footer .footer-masthead{padding:14px 0 12px;gap:8px}
+  .editorial-footer .brand .brand-logo{width:136px}
+  .editorial-footer .socials{gap:0}
+  .editorial-footer .socials a{width:30px;min-width:30px;height:36px;min-height:36px;padding:6px}
+  .editorial-footer .socials a svg{width:18px;height:18px}
+  .editorial-footer .follow-label{display:none}
+  .editorial-footer .footer-directory{grid-template-columns:1fr 1fr;gap:16px;padding:15px 0}
+  .editorial-footer .footer-link-grid{grid-template-columns:1fr;gap:7px}
+  .editorial-footer .footer-group h2{margin-bottom:9px}
+  .editorial-footer .footer-digest{gap:8px 12px}
+  .editorial-footer .footer-digest p{display:none}
+  .editorial-footer .footer-bottom{align-items:flex-start;gap:10px;padding-top:12px}
+  .editorial-footer .footer-bottom small{flex-basis:100%}
+  .editorial-footer .footer-bottom nav{gap:10px}
+}
