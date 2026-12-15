@@ -1,0 +1,5 @@
+---
+layout: null
+permalink: /search.json
+---
+{% assign posts = site.posts | where: 'published', true %}[{% for p in posts %}{"title":{{ p.title | jsonify }},"summary":{{ p.summary | default: '' | jsonify }},"body":{{ p.content | strip_html | normalize_whitespace | jsonify }},"author":{{ p.author | default: '' | jsonify }},"rubrique":{{ p.rubrique | jsonify }},"date":{{ p.date | date_to_xmlschema | jsonify }},"url":{{ p.url | relative_url | jsonify }}}{% unless forloop.last %},{% endunless %}{% endfor %}]

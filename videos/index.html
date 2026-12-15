@@ -1,0 +1,6 @@
+---
+layout: default
+title: Vidéos
+permalink: /videos/
+---
+{% assign videos = site.posts | where: 'published', true | where_exp: "p", "p.youtube_id != nil" | where_exp: "p", "p.youtube_id != ''" %}<div class="wrap"><section class="listing"><h1>Vidéos</h1>{% if videos.size > 0 %}<div class="listing-grid">{% for p in videos %}<article>{% include video.html post=p %}<h3><a href="{{ p.url | relative_url }}">{{ p.title | escape }}</a></h3></article>{% endfor %}</div>{% else %}<div class="empty-state">Aucune vidéo publiée pour le moment.</div>{% endif %}</section></div>

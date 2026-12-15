@@ -1,0 +1,38 @@
+[
+  {
+    "slug": "haiti",
+    "label": "Haïti"
+  },
+  {
+    "slug": "monde",
+    "label": "Haïti et le monde"
+  },
+  {
+    "slug": "politique",
+    "label": "Politique"
+  },
+  {
+    "slug": "societe",
+    "label": "Société"
+  },
+  {
+    "slug": "economie",
+    "label": "Économie"
+  },
+  {
+    "slug": "culture",
+    "label": "Culture"
+  },
+  {
+    "slug": "sport",
+    "label": "Sport"
+  },
+  {
+    "slug": "technologie",
+    "label": "Technologie"
+  },
+  {
+    "slug": "opinions",
+    "label": "Opinions"
+  }
+]

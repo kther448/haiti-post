@@ -1,0 +1,4 @@
+---
+layout: default
+---
+{% assign posts = site.posts | where: 'published', true | where: 'rubrique', page.rubrique %}<div class="wrap"><section class="listing"><a class="back" href="{{ '/' | relative_url }}">‹ Accueil</a><h1>{{ page.title | escape }}</h1>{% if posts.size > 0 %}<div class="listing-grid">{% for p in posts limit: 6 %}{% include card.html post=p %}{% endfor %}</div><div class="wide-head"><h2>Toutes les actualités</h2></div>{% endif %}{% include news-list.html posts=posts %}</section></div>

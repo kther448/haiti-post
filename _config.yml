@@ -1,0 +1,22 @@
+title: AyitiPost
+description: "L’info. En continu. Actualité d’Haïti et du monde."
+url: https://kther448.github.io
+baseurl: /haiti-post
+lang: fr
+timezone: America/Port-au-Prince
+permalink: /article/:year/:month/:day/:title/
+future: false
+show_drafts: false
+markdown: kramdown
+kramdown:
+  input: GFM
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: article
+      published: false
+exclude:
+  - README.md
+  - .pages.yml

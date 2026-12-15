@@ -1,0 +1,6 @@
+---
+layout: default
+title: "La rédaction"
+permalink: /equipe/
+---
+<div class="wrap"><section class="service"><a class="back" href="{{ '/' | relative_url }}">‹ Accueil</a><h1>La rédaction</h1>{% if site.data.auteurs.size > 0 %}{% for a in site.data.auteurs %}<section class="author-profile" id="{{ a.name | slugify }}">{% if a.photo %}<img src="{{ a.photo | relative_url }}" alt="" loading="lazy">{% endif %}<div><h2>{{ a.name | escape }}</h2>{% if a.role %}<p><strong>{{ a.role | escape }}</strong></p>{% endif %}<p>{{ a.bio | escape | newline_to_br }}</p>{% assign work = site.posts | where: 'published', true | where: 'author', a.name %}{% if work.size > 0 %}<p><strong>Dernières publications</strong></p><ul>{% for p in work limit: 5 %}<li><a href="{{ p.url | relative_url }}">{{ p.title | escape }}</a></li>{% endfor %}</ul>{% endif %}</div></section>{% endfor %}{% else %}<div class="notice-box">Les profils des membres de la rédaction seront ajoutés après leur validation.</div>{% endif %}<p><a href="{{ '/redaction/' | relative_url }}">Accéder à l’espace rédaction</a></p></section></div>

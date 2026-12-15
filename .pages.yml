@@ -1,0 +1,119 @@
+media:
+  input: assets/uploads
+  output: /assets/uploads
+  extensions: [jpg, jpeg, png, webp]
+  maxsize: 2MB
+  rename: safe
+content:
+  - name: articles
+    label: Articles
+    type: collection
+    path: _posts
+    format: yaml-frontmatter
+    filename:
+      template: "{year}-{month}-{day}-{hour}{minute}{second}-{primary}.md"
+      field: create
+    subfolders: false
+    exclude: [.gitkeep]
+    operations:
+      rename: false
+    view:
+      primary: title
+      fields: [title, rubrique, date, published, author]
+      sort: [date, title]
+      search: [title, author, rubrique]
+      default: { sort: date, order: desc }
+    create:
+      label: Nouvel article
+    fields:
+      - { name: title, label: Titre, type: string, required: true }
+      - { name: summary, label: Résumé, type: text, required: true }
+      - name: rubrique
+        label: Rubrique
+        type: select
+        required: true
+        options:
+          values:
+            - { name: haiti, label: "Haïti" }
+            - { name: monde, label: "Haïti et le monde" }
+            - { name: politique, label: "Politique" }
+            - { name: societe, label: "Société" }
+            - { name: economie, label: "Économie" }
+            - { name: culture, label: "Culture" }
+            - { name: sport, label: "Sport" }
+            - { name: technologie, label: "Technologie" }
+            - { name: opinions, label: "Opinions" }
+      - { name: author, label: Journaliste, type: string, required: true }
+      - name: date
+        label: Date de publication
+        type: date
+        required: true
+        options:
+          time: true
+          format: "yyyy-MM-dd'T'HH:mm:ssXXX"
+      - name: updated
+        label: Dernière mise à jour
+        type: date
+        default: ""
+      - { name: cover, label: Image principale, type: image }
+      - { name: cover_alt, label: Description accessible de la photo, type: string }
+      - { name: cover_credit, label: Crédit et licence de la photo, type: string }
+      - name: gallery
+        label: Galerie de photos
+        type: image
+        options:
+          multiple: { max: 8 }
+      - name: youtube_id
+        label: Identifiant YouTube (11 caractères)
+        type: string
+        description: "L’identifiant de la vidéo, pas le lien complet."
+      - { name: body, label: Article, type: rich-text, required: true }
+      - { name: sources, label: Sources et liens vérifiés, type: string, list: true }
+      - { name: featured, label: À la une, type: boolean, default: false }
+      - { name: breaking, label: Alerte info, type: boolean, default: false }
+      - { name: editor_pick, label: Sélection de la rédaction, type: boolean, default: false }
+      - name: popular_rank
+        label: Classement des plus lus
+        type: number
+        default: 0
+        description: "0 = non classé. Saisir le classement uniquement selon les statistiques réelles."
+      - name: published
+        label: Publier après validation
+        type: boolean
+        default: false
+        description: "La validation éditoriale doit être faite avant activation. Attention : ce dépôt est public, même les brouillons enregistrés sont visibles sur GitHub."
+  - name: authors
+    label: Journalistes
+    type: file
+    path: _data/auteurs.json
+    list: true
+    fields:
+      - { name: name, label: Nom complet, type: string, required: true }
+      - { name: role, label: Fonction, type: string }
+      - { name: bio, label: Biographie, type: text }
+      - { name: photo, label: Portrait, type: image }
+  - name: settings
+    label: Paramètres du site
+    type: file
+    path: _data/settings.json
+    operations: { delete: false }
+    fields:
+      - name: launch_ready
+        label: Autoriser l’indexation Google
+        type: boolean
+        default: false
+        description: "Activer seulement lorsque les vrais articles, informations légales et coordonnées sont prêts."
+      - { name: contact_email, label: E-mail officiel, type: string }
+      - { name: submission_url, label: URL HTTPS du formulaire de soumission, type: string }
+      - { name: newsletter_url, label: URL HTTPS du formulaire newsletter, type: string }
+      - { name: live_url, label: URL HTTPS de la diffusion en direct, type: string }
+      - { name: instagram, label: Instagram, type: string }
+      - { name: facebook, label: Facebook, type: string }
+      - { name: x, label: X, type: string }
+      - { name: tiktok, label: TikTok, type: string }
+      - { name: analytics_token, label: Jeton public Cloudflare Web Analytics, type: string }
+      - { name: announcement, label: Annonce de la rédaction, type: text }
+      - { name: advertising_note, label: Informations annonceurs, type: text }
+settings:
+  content:
+    merge: true

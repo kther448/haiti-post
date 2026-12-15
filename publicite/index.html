@@ -1,0 +1,6 @@
+---
+layout: default
+title: "Publicité et partenariats"
+permalink: /publicite/
+---
+<div class="wrap"><section class="service"><a class="back" href="{{ '/' | relative_url }}">‹ Accueil</a><h1>Publicité et partenariats</h1><p>AyitiPost prévoit des emplacements pour les annonceurs, partenaires et contenus sponsorisés clairement identifiés.</p>{% if site.data.settings.advertising_note != blank %}<p>{{ site.data.settings.advertising_note | escape | newline_to_br }}</p>{% endif %}<h2>Proposer un partenariat</h2><p>Présentez votre organisation, votre campagne, le format souhaité et vos dates.</p>{% if site.data.settings.contact_email != blank %}<a class="solid" href="mailto:{{ site.data.settings.contact_email | escape }}?subject=Partenariat%20AyitiPost">Contacter AyitiPost</a>{% else %}<a class="back" href="{{ '/contact/' | relative_url }}">Voir les coordonnées de la rédaction ›</a>{% endif %}</section></div>
