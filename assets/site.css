@@ -84,19 +84,19 @@ html{scroll-padding-top:160px}body{min-height:100vh}main{min-height:50vh}a{overf
 
 
 /* AyitiPost: one unified, compact footer. */
-.footer.editorial-footer{background:#fff;color:#171717;border-top:1px solid #dedede;padding:20px 0 18px;margin-top:0}
+.footer.editorial-footer{background:#0c1520;color:#f4f5f7;border-top:1px solid #263341;padding:20px 0 18px;margin-top:0}
 .editorial-footer .footer-single{display:grid;grid-template-columns:180px minmax(0,1fr);align-items:center;gap:9px 28px}
 .editorial-footer .footer-identity{grid-row:1/3;display:flex;flex-direction:column;align-items:flex-start;gap:8px}
-.editorial-footer .brand{padding:0;background:transparent;display:flex;align-items:center}
+.editorial-footer .brand{padding:3px 5px;background:#fff;display:flex;align-items:center}
 .editorial-footer .brand .brand-logo{width:148px;height:auto;max-width:100%}
 .editorial-footer .socials{display:flex;gap:6px;flex-wrap:wrap}
-.editorial-footer .socials a{border:0;min-width:32px;min-height:32px;width:32px;height:32px;padding:6px;color:#171717;background:transparent;display:grid;place-items:center;border-radius:0}
+.editorial-footer .socials a{border:0;min-width:32px;min-height:32px;width:32px;height:32px;padding:6px;color:#f4f5f7;background:transparent;display:grid;place-items:center;border-radius:0}
 .editorial-footer .socials a svg{display:block;width:18px;height:18px}
-.editorial-footer .socials a:hover{background:#f2f4f6;color:var(--navy)}
+.editorial-footer .socials a:hover{background:#263341;color:#fff}
 .editorial-footer .footer-compact-links{display:flex;align-items:center;flex-wrap:wrap;gap:8px 17px}
-.editorial-footer .footer-compact-links a{font-size:12px;font-weight:500;line-height:1.5;color:#333;text-decoration:none}
-.editorial-footer .footer-compact-links a:hover{color:var(--navy);text-decoration:underline}
-.editorial-footer .footer-copyright{color:#686868;font-size:11px;line-height:1.5}
+.editorial-footer .footer-compact-links a{font-size:12px;font-weight:500;line-height:1.5;color:#eef0f3;text-decoration:none}
+.editorial-footer .footer-compact-links a:hover{color:#fff;text-decoration:underline}
+.editorial-footer .footer-copyright{color:#b8c2cd;font-size:11px;line-height:1.5}
 @media(max-width:680px){
   .footer.editorial-footer{padding:16px 0 max(16px,env(safe-area-inset-bottom))}
   .editorial-footer .footer-single{grid-template-columns:1fr;gap:12px}
