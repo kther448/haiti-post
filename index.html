@@ -51,6 +51,41 @@ body.menu-open{overflow:hidden}
 .footer .brand .brand-logo{width:160px}
 @media(max-width:600px){.brand .brand-logo{width:154px}}
 @media(max-width:350px){.brand .brand-logo{width:132px}}
+
+/* Flyer-inspired masthead, responsive without hiding or stretching the logo. */
+.top-inner{display:grid;grid-template-columns:auto auto minmax(0,1fr) auto auto;grid-template-areas:"menu logo world nav tools";gap:16px;min-height:100px;padding-top:8px;padding-bottom:8px}
+.top .hamburger{grid-area:menu}
+.top .brand{grid-area:logo}
+.top .brand .brand-logo{width:210px}
+.top .tools{grid-area:tools;justify-self:end;margin:0}
+.masthead-world{grid-area:world;display:flex;align-items:center;justify-content:center;gap:12px;min-width:0;border-left:2px solid var(--ink);padding-left:16px;text-decoration:none!important;color:var(--navy)}
+.masthead-text{display:flex;flex-direction:column;gap:4px;line-height:1.12;flex-shrink:0;font-size:14px;letter-spacing:-.35px}
+.masthead-text strong{font-weight:800}.masthead-text span{font-weight:700}
+.masthead-world .world-map{width:clamp(82px,11vw,154px);height:auto;aspect-ratio:243/119;object-fit:contain;flex-shrink:1;min-width:0}
+.desktop-nav{grid-area:nav;display:grid;grid-template-columns:repeat(2,max-content);gap:4px 13px;align-content:center;align-items:center;font-size:11px;line-height:1.3;color:var(--navy);overflow:visible;text-transform:uppercase;letter-spacing:.05px}
+.desktop-nav a:nth-child(n){display:block}
+.desktop-nav a.active{text-decoration:none;color:var(--red)}
+@media(max-width:1150px){
+  .top-inner{grid-template-columns:auto auto minmax(0,1fr) auto;grid-template-areas:"menu logo world tools" "nav nav nav nav";gap:5px 14px;min-height:0;padding:8px 0 0}
+  .top .brand .brand-logo{width:184px}
+  .desktop-nav{display:flex;justify-content:flex-start;gap:20px;border-top:1px solid var(--line);padding:10px 0;font-size:12px;overflow-x:auto;white-space:nowrap;text-transform:none}
+  .masthead-world{justify-content:flex-start;padding-left:12px;gap:10px}
+  .masthead-text{font-size:13px}
+  .masthead-world .world-map{width:clamp(72px,12vw,135px)}
+}
+@media(max-width:760px){
+  .top-inner{grid-template-columns:auto minmax(0,1fr) auto;grid-template-areas:"menu logo tools" "world world world";column-gap:9px;row-gap:0;padding:5px 0 0}
+  .top .brand .brand-logo{width:154px;max-width:100%}
+  .top .tools{gap:8px}
+  .desktop-nav{display:none}
+  .masthead-world{border-left:0;border-top:1px solid var(--line);padding:5px 0;gap:15px;justify-content:center}
+  .masthead-text{font-size:12px;letter-spacing:.1px;gap:3px}
+  .masthead-world .world-map{width:92px}
+}
+@media(max-width:350px){
+  .top-inner{column-gap:6px}.top .brand .brand-logo{width:132px}
+  .masthead-world{gap:10px}.masthead-text{font-size:11px}.masthead-world .world-map{width:80px}
+}
 </style>
 </head>
 <body>
@@ -58,19 +93,20 @@ body.menu-open{overflow:hidden}
 <header class="top"><div class="wrap top-inner">
 <button class="hamburger" id="menuBtn" aria-label="Ouvrir les rubriques" aria-haspopup="dialog" aria-controls="menu" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 8h18M3 16h12"/></svg></button>
 <a href="#accueil" class="brand" aria-label="Ayiti Post, accueil"><img class="brand-logo" src="assets/ayitipost-logo.png" alt="AyitiPost — L’info. En continu." width="300" height="96"></a>
+<a class="masthead-world" href="#rubrique/monde" aria-label="Média d’actualité : Haïti et le monde"><span class="masthead-text"><strong>MÉDIA D’ACTUALITÉ</strong><span>HAÏTI ET LE MONDE</span></span><img class="world-map" src="assets/ayitipost-world-map.png" width="243" height="119" alt="" decoding="async"></a>
 <nav class="desktop-nav" id="desktopNav" aria-label="Rubriques"></nav>
 <div class="tools"><button class="icon" id="searchBtn" aria-label="Rechercher" aria-expanded="false" aria-controls="searchbar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg></button><button class="live" data-live><i></i>En direct</button></div>
 </div>
 <dialog class="menu" id="menu" aria-labelledby="menuTitle"><div class="drawer-inner"><div class="drawer-header"><div><img class="drawer-logo" src="assets/ayitipost-logo.png" alt="AyitiPost — L’info. En continu." width="300" height="96"><h2 id="menuTitle">Rubriques</h2></div><button type="button" class="drawer-close" id="menuClose" aria-label="Fermer le menu" autofocus><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button></div><nav id="menuNav" aria-label="Toutes les rubriques"></nav><div class="drawer-footer">L’info. En continu.</div></div></dialog>
 <div class="searchbar" id="searchbar" hidden><div class="wrap"><form id="searchForm"><label class="sr" for="query">Rechercher un article</label><input type="search" id="query" placeholder="Rechercher sur Ayiti Post..." required><button class="solid">Rechercher</button></form></div></div>
 </header>
-<div class="subnav"><div class="wrap"><span class="trend">À suivre</span><a href="#rubrique/haiti">Haïti</a><a href="#rubrique/diaspora">Diaspora</a><a href="#rubrique/politique">Politique</a><a href="#rubrique/economie">Économie</a><a href="#rubrique/sport">Sport</a><a href="#rubrique/culture">Culture</a><time class="date" id="date"></time></div></div>
+<div class="subnav"><div class="wrap"><span class="trend">À suivre</span><a href="#rubrique/haiti">Haïti</a><a href="#rubrique/monde">Haïti et le monde</a><a href="#rubrique/politique">Politique</a><a href="#rubrique/economie">Économie</a><a href="#rubrique/sport">Sport</a><a href="#rubrique/culture">Culture</a><time class="date" id="date"></time></div></div>
 <main id="main" tabindex="-1"><div class="wrap"><div class="preview"><strong>APERÇU ÉDITORIAL — SITE EN PRÉPARATION</strong><span>Exemples de présentation · Pas d’actualités publiées</span></div><div id="content"></div></div><section class="darkband" id="features"><div class="wrap"><div class="wide-head"><h2>Regards sur Haïti</h2><a href="#rubrique/culture">Tous les sujets ›</a></div><div class="cards" id="featureCards"></div></div></section></main>
-<footer class="footer"><div class="wrap"><div class="foot-top"><a href="#accueil" class="brand" aria-label="Ayiti Post, accueil"><img class="brand-logo" src="assets/ayitipost-logo.png" alt="AyitiPost — L’info. En continu." width="300" height="96"></a><p>Un espace d’information consacré à Haïti, à sa diaspora et au monde.</p></div><nav class="foot-links" id="footerNav" aria-label="Navigation de pied de page"></nav><div class="foot-links"><a href="#a-propos">À propos</a><a href="#credits">Crédits des images</a><button data-live style="padding:0;font-size:13px">En direct</button></div><small>© <span id="year"></span> Ayiti Post. Tous droits réservés sur les contenus originaux.</small></div></footer>
+<footer class="footer"><div class="wrap"><div class="foot-top"><a href="#accueil" class="brand" aria-label="Ayiti Post, accueil"><img class="brand-logo" src="assets/ayitipost-logo.png" alt="AyitiPost — L’info. En continu." width="300" height="96"></a><p>Un espace d’information consacré à Haïti et au monde.</p></div><nav class="foot-links" id="footerNav" aria-label="Navigation de pied de page"></nav><div class="foot-links"><a href="#a-propos">À propos</a><a href="#credits">Crédits des images</a><button data-live style="padding:0;font-size:13px">En direct</button></div><small>© <span id="year"></span> Ayiti Post. Tous droits réservés sur les contenus originaux.</small></div></footer>
 <dialog id="liveDialog"><h2>Ayiti Post en direct</h2><p>Le service de diffusion en direct n’est pas encore disponible. Les flux audio et vidéo seront ajoutés après leur configuration.</p><form method="dialog"><button class="solid">Fermer</button></form></dialog><div class="toast" id="toast" role="status" hidden></div>
 <script>
 'use strict';
-const sections=[['haiti','Haïti'],['politique','Politique'],['monde','Monde'],['economie','Économie'],['diaspora','Diaspora'],['sport','Sport'],['culture','Culture'],['societe','Société'],['technologie','Technologie'],['opinions','Opinions']];
+const sections=[['haiti','Haïti'],['politique','Politique'],['monde','Haïti et le monde'],['economie','Économie'],['sport','Sport'],['culture','Culture'],['societe','Société'],['technologie','Technologie'],['opinions','Opinions']];
 const photoData={
 capital:{src:'https://upload.wikimedia.org/wikipedia/commons/d/d0/NASA_View_over_the_city_of_Port-au-Prince.jpg',alt:'Vue d’archives de Port-au-Prince',credit:'NASA · archives, 2010',file:'NASA_View_over_the_city_of_Port-au-Prince.jpg',license:'Domaine public (NASA)'},
 city:{src:'https://upload.wikimedia.org/wikipedia/commons/8/8d/Port-au-Prince%2C_Haiti_-_panoramio.jpg',alt:'Vue de Port-au-Prince en 2015',credit:'Yoni Rubin · archives, 2015',file:'Port-au-Prince,_Haiti_-_panoramio.jpg',license:'CC BY 3.0',licenseUrl:'https://creativecommons.org/licenses/by/3.0/'},
@@ -84,7 +120,7 @@ const stories=[
 {id:'haiti-comprendre',cat:'haiti',title:'Haïti : comprendre les grands enjeux du pays',summary:'Politique, société, économie et vie quotidienne : les sujets qui seront au cœur de notre couverture nationale.',photo:'city'},
 {id:'vie-publique',cat:'politique',title:'Les institutions et la vie publique haïtienne',summary:'Une rubrique pour expliquer les institutions, les décisions publiques et leurs conséquences.',photo:'capital'},
 {id:'patrimoine',cat:'culture',title:'La Citadelle Laferrière, au cœur du patrimoine haïtien',summary:'Une invitation à découvrir les lieux de mémoire et l’histoire du pays.',photo:'citadelle'},
-{id:'diaspora-liens',cat:'diaspora',title:'Haïti et sa diaspora : des liens au-delà des frontières',summary:'Des portraits, des parcours et des initiatives à découvrir dans nos futurs reportages.',photo:'space'},
+{id:'haiti-monde',cat:'monde',title:'Haïti et le monde : des liens au-delà des frontières',summary:'Des portraits, des parcours et des initiatives à découvrir dans nos futurs reportages.',photo:'space'},
 {id:'economie-quotidien',cat:'economie',title:'Comprendre l’économie à travers la vie quotidienne',summary:'Les prix, l’emploi, les entreprises et les défis économiques : nos futurs sujets de décryptage.',photo:'market'},
 {id:'football',cat:'sport',title:'Football haïtien : une rubrique dédiée aux Grenadiers',summary:'Retrouvez bientôt les résultats, les analyses et les grands rendez-vous sportifs.',photo:null},
 {id:'jacmel',cat:'culture',title:'Jacmel, ville d’art et de mémoire',summary:'Un regard sur les rues, le patrimoine et la créativité de Jacmel.',photo:'jacmel'},
@@ -107,7 +143,7 @@ const credit=p=>'<div class="credit"><a href="https://commons.wikimedia.org/wiki
 function picture(s, eager=false){const p=photoData[s.photo];return p?'<a class="photo" href="'+href(s)+'"><img src="'+p.src+'" alt="'+esc(p.alt)+'" '+(eager?'fetchpriority="high"':'loading="lazy"')+' decoding="async"></a>'+credit(p):'';}
 const meta=s=>'<span class="meta"><b>'+esc(catName(s.cat))+'</b> · Aperçu</span>';
 function card(s,small=false){return '<article class="story'+(small&&s.photo?' small':'')+'">'+(small?'<div>'+meta(s)+'<h3><a href="'+href(s)+'">'+esc(s.title)+'</a></h3></div>'+picture(s):picture(s)+meta(s)+'<h3><a href="'+href(s)+'">'+esc(s.title)+'</a></h3>')+'</article>';}
-function home(){const a=stories[0];return '<div class="breaking"><b>À la une</b><span>Ayiti Post se prépare à vous informer, en continu.</span></div><div class="main-grid"><section class="lead"><p class="section-label">Le grand dossier</p><h1><a href="'+href(a)+'">'+esc(a.title)+'</a></h1>'+picture(a,true)+'<p class="dek">'+esc(a.summary)+'</p>'+meta(a)+'<ul class="lead-links">'+[stories[1],stories[3],stories[4]].map(s=>'<li><a href="'+href(s)+'">'+esc(s.title)+'</a></li>').join('')+'</ul></section><section><h2 class="column-title">À découvrir</h2>'+card(stories[2])+card(stories[6],true)+card(stories[3],true)+'</section><aside><h2 class="column-title">Les sujets à suivre</h2><ul class="latest">'+[stories[1],stories[4],stories[5],stories[7],stories[8],stories[9]].map(s=>'<li>'+meta(s)+'<a href="'+href(s)+'">'+esc(s.title)+'</a></li>').join('')+'</ul><div class="ad"><div>PUBLICITÉ<span>Emplacement réservé</span></div></div></aside></div><section class="wide"><div class="wide-head"><h2>Haïti &amp; le monde</h2><a href="#rubrique/haiti">Voir les rubriques ›</a></div><div class="cards">'+[stories[8],stories[4],stories[3],stories[7]].map(s=>card(s)).join('')+'</div></section><section class="wide"><div class="wide-head"><h2>Sport, innovation et opinions</h2><a href="#rubrique/sport">Explorer ›</a></div><div class="cards">'+[stories[5],stories[9],stories[10],stories[6]].map(s=>card(s)).join('')+'</div></section>';}
+function home(){const a=stories[0];return '<div class="breaking"><b>À la une</b><span>Ayiti Post se prépare à vous informer, en continu.</span></div><div class="main-grid"><section class="lead"><p class="section-label">Le grand dossier</p><h1><a href="'+href(a)+'">'+esc(a.title)+'</a></h1>'+picture(a,true)+'<p class="dek">'+esc(a.summary)+'</p>'+meta(a)+'<ul class="lead-links">'+[stories[1],stories[3],stories[4]].map(s=>'<li><a href="'+href(s)+'">'+esc(s.title)+'</a></li>').join('')+'</ul></section><section><h2 class="column-title">À découvrir</h2>'+card(stories[2])+card(stories[6],true)+card(stories[3],true)+'</section><aside><h2 class="column-title">Les sujets à suivre</h2><ul class="latest">'+[stories[1],stories[4],stories[5],stories[7],stories[8],stories[9]].map(s=>'<li>'+meta(s)+'<a href="'+href(s)+'">'+esc(s.title)+'</a></li>').join('')+'</ul><div class="ad"><div>PUBLICITÉ<span>Emplacement réservé</span></div></div></aside></div><section class="wide"><div class="wide-head"><h2>Haïti et le monde</h2><a href="#rubrique/monde">Voir la rubrique ›</a></div><div class="cards">'+[stories[8],stories[4],stories[3],stories[7]].map(s=>card(s)).join('')+'</div></section><section class="wide"><div class="wide-head"><h2>Sport, innovation et opinions</h2><a href="#rubrique/sport">Explorer ›</a></div><div class="cards">'+[stories[5],stories[9],stories[10],stories[6]].map(s=>card(s)).join('')+'</div></section>';}
 function listing(title,items){return '<section class="listing"><a class="back" href="#accueil">‹ Accueil</a><h1>'+esc(title)+'</h1>'+(items.length?'<div class="listing-grid">'+items.map(s=>card(s)).join('')+'</div>':'<p class="empty">Aucun résultat pour le moment.</p>')+'</section>';}
 function article(s){const related=stories.filter(t=>t.id!==s.id&&t.cat===s.cat).concat(stories.filter(t=>t.cat!==s.cat)).slice(0,3);return '<article class="article"><a class="back" href="#rubrique/'+s.cat+'">‹ '+esc(catName(s.cat))+'</a><p class="section-label">'+esc(catName(s.cat))+'</p><h1>'+esc(s.title)+'</h1><p class="dek">'+esc(s.summary)+'</p><div class="meta">Ayiti Post · Présentation éditoriale</div><div class="notice">Ceci est un exemple de présentation, et non un article d’actualité publié.</div><div class="article-share"><button id="shareBtn">Partager</button><button id="copyBtn">Copier le lien</button><a id="whatsapp" target="_blank" rel="noopener noreferrer">WhatsApp</a></div>'+picture(s,true)+'<p>Cette page est réservée au futur contenu de la rédaction. Les articles complets, leurs sources et leurs dates de publication seront ajoutés après validation éditoriale.</p><section class="wide"><div class="wide-head"><h2>À découvrir aussi</h2></div><div class="listing-grid">'+related.map(t=>card(t)).join('')+'</div></section></article>';}
 function toast(msg){$('toast').textContent=msg;$('toast').hidden=false;clearTimeout(toast.timer);toast.timer=setTimeout(()=>$('toast').hidden=true,2600)}
@@ -117,11 +153,11 @@ function closeSearch(){$('searchbar').hidden=true;$('searchBtn').setAttribute('a
 function syncMenu(){const open=$('menu').open;document.body.classList.toggle('menu-open',open);$('menuBtn').setAttribute('aria-expanded',String(open))}
 function closeMenu(){if($('menu').open)$('menu').close();syncMenu()}
 function closePanels(){closeMenu();closeSearch()}
-function route(){let path=location.hash.slice(1)||'accueil';let [page,...parts]=path.split('/');let key=parts.join('/');try{key=decodeURIComponent(key)}catch{key=''}let out='',title='Ayiti Post — L’info. En continu.';const isHome=page==='accueil'||!location.hash;document.querySelectorAll('[data-cat]').forEach(el=>{const active=(page==='rubrique'&&el.dataset.cat===key)||(isHome&&el.dataset.cat==='accueil');el.classList.toggle('active',active);if(active)el.setAttribute('aria-current','page');else el.removeAttribute('aria-current')});
+function route(){let path=location.hash.slice(1)||'accueil';let [page,...parts]=path.split('/');let key=parts.join('/');try{key=decodeURIComponent(key)}catch{key=''}if(page==='rubrique'&&key==='diaspora')key='monde';if(page==='article'&&key==='diaspora-liens')key='haiti-monde';let out='',title='Ayiti Post — L’info. En continu.';const isHome=page==='accueil'||!location.hash;document.querySelectorAll('[data-cat]').forEach(el=>{const active=(page==='rubrique'&&el.dataset.cat===key)||(isHome&&el.dataset.cat==='accueil');el.classList.toggle('active',active);if(active)el.setAttribute('aria-current','page');else el.removeAttribute('aria-current')});
 if(isHome)out=home();else if(page==='rubrique'&&sections.some(s=>s[0]===key)){out=listing(catName(key),stories.filter(s=>s.cat===key));title=catName(key)+' | Ayiti Post';}
 else if(page==='article'&&stories.some(s=>s.id===key)){const s=stories.find(s=>s.id===key);out=article(s);title=s.title+' | Ayiti Post';}
 else if(page==='recherche'){const clean=t=>t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');const q=clean(key);out=listing('Résultats : '+key,q?stories.filter(s=>clean(s.title+' '+s.summary+' '+catName(s.cat)).includes(q)):[]);title='Recherche | Ayiti Post';}
-else if(page==='a-propos'){out='<section class="article"><a class="back" href="#accueil">‹ Accueil</a><h1>À propos de Ayiti Post</h1><p>Ayiti Post est un projet de média numérique consacré à Haïti, à sa diaspora et au monde. Le site est actuellement en préparation. Aucun article d’actualité n’a encore été publié sur cette version.</p></section>';}
+else if(page==='a-propos'){out='<section class="article"><a class="back" href="#accueil">‹ Accueil</a><h1>À propos de Ayiti Post</h1><p>Ayiti Post est un projet de média numérique consacré à Haïti et au monde. Le site est actuellement en préparation. Aucun article d’actualité n’a encore été publié sur cette version.</p></section>';}
 else if(page==='credits'){out='<section class="article"><a class="back" href="#accueil">‹ Accueil</a><h1>Crédits des images</h1><p>Les photographies d’archives utilisées dans la maquette proviennent de Wikimedia Commons. Elles sont recadrées à l’affichage.</p>'+Object.values(photoData).map(p=>'<h3>'+esc(p.alt)+'</h3>'+credit(p)).join('')+'</section>';}
 else out=listing('Page introuvable',[]);
 $('content').innerHTML=out;$('features').hidden=!isHome;document.title=title;closePanels();
