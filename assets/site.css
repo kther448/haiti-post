@@ -105,10 +105,3 @@ html{scroll-padding-top:160px}body{min-height:100vh}main{min-height:50vh}a{overf
   .editorial-footer .socials{gap:2px}
   .editorial-footer .footer-compact-links{gap:10px 14px}
 }
-
-
-/* One integrated masthead map with Haiti as the focal point. */
-.masthead-world .world-origin-map{width:clamp(135px,14vw,194px);aspect-ratio:248/100;flex:0 1 auto;min-width:0;object-fit:contain}
-@media(max-width:1150px){.masthead-world .world-origin-map{width:clamp(110px,13vw,170px)}}
-@media(max-width:760px){.masthead-world .world-origin-map{width:126px}.masthead-world{gap:11px}}
-@media(max-width:350px){.masthead-world .world-origin-map{width:112px}.masthead-world{gap:7px}}
