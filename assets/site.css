@@ -105,3 +105,29 @@ html{scroll-padding-top:160px}body{min-height:100vh}main{min-height:50vh}a{overf
   .editorial-footer .socials{gap:2px}
   .editorial-footer .footer-compact-links{gap:10px 14px}
 }
+
+/* Masthead: Haiti looking outward to the world. */
+.masthead-world .haiti-world-graphic{display:flex;align-items:center;justify-content:center;gap:5px;min-width:0;flex:0 1 auto}
+.haiti-world-graphic .haiti-map{width:clamp(39px,4.3vw,59px);height:auto;flex:0 0 auto;display:block}
+.haiti-world-graphic .map-connection{width:17px;height:13px;flex:0 0 17px;color:#888}
+.masthead-world .haiti-world-graphic .world-map{width:clamp(75px,9.5vw,140px);min-width:0;flex-shrink:1}
+@media(max-width:1150px) and (min-width:761px){
+  .masthead-world .haiti-world-graphic{gap:3px}
+  .haiti-world-graphic .haiti-map{width:40px}
+  .haiti-world-graphic .map-connection{width:13px;flex-basis:13px}
+  .masthead-world .haiti-world-graphic .world-map{width:clamp(65px,10vw,115px)}
+}
+@media(max-width:760px){
+  .masthead-world{gap:11px}
+  .masthead-world .haiti-world-graphic{gap:4px}
+  .haiti-world-graphic .haiti-map{width:38px}
+  .haiti-world-graphic .map-connection{width:12px;flex-basis:12px}
+  .masthead-world .haiti-world-graphic .world-map{width:88px}
+}
+@media(max-width:350px){
+  .masthead-world{gap:7px}
+  .masthead-world .haiti-world-graphic{gap:3px}
+  .haiti-world-graphic .haiti-map{width:31px}
+  .haiti-world-graphic .map-connection{width:10px;flex-basis:10px}
+  .masthead-world .haiti-world-graphic .world-map{width:70px}
+}
