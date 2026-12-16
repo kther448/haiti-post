@@ -35,7 +35,7 @@ content:
         options:
           values:
             - { name: haiti, label: "Haïti" }
-            - { name: monde, label: "Haïti et le monde" }
+            - { name: monde, label: "Le monde" }
             - { name: politique, label: "Politique" }
             - { name: societe, label: "Société" }
             - { name: economie, label: "Économie" }
