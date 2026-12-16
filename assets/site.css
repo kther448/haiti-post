@@ -106,13 +106,9 @@ html{scroll-padding-top:160px}body{min-height:100vh}main{min-height:50vh}a{overf
   .editorial-footer .footer-compact-links{gap:10px 14px}
 }
 
-/* AyitiPost: subnav separators, only between category links. */
+
 .subnav .wrap{gap:0}
-.subnav .trend{margin-right:16px;flex-shrink:0}
-.subnav .wrap>a{display:flex;align-items:center;flex-shrink:0}
-.subnav .wrap>a+a::before{content:"|";color:#9b9b9b;font-weight:400;margin:0 10px}
+.subnav .trend{margin-right:14px;flex-shrink:0}
+.subnav .wrap>a{flex-shrink:0}
+.subnav .nav-separator{display:inline-block;color:#777;margin:0 8px;flex-shrink:0;font-weight:400}
 .subnav .date{margin-left:auto;padding-left:16px}
-@media(max-width:760px){
-  .subnav .trend{margin-right:12px}
-  .subnav .wrap>a+a::before{margin:0 7px}
-}
