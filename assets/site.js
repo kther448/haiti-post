@@ -15,7 +15,13 @@ $('menuNav').addEventListener('click',e=>{if(e.target.closest('a'))closeMenu()})
 searchBtn.addEventListener('click',()=>{const open=search.hidden;closeMenu();search.hidden=!open;searchBtn.setAttribute('aria-expanded',String(open));if(open)$('query').focus()});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!menu.open&&!$('liveDialog').open)closeSearch()});
 document.querySelectorAll('[data-live]').forEach(b=>b.addEventListener('click',()=>$('liveDialog').showModal()));
-if($('date')){$('date').textContent=new Intl.DateTimeFormat(isHT?'ht':'fr-FR',{weekday:'long',day:'numeric',month:'long',year:'numeric',timeZone:'America/Port-au-Prince'}).format(new Date());$('date').dateTime=new Date().toISOString().slice(0,10)}
+if($('date')){
+ const now=new Date(),part=Object.fromEntries(new Intl.DateTimeFormat('en-CA',{year:'numeric',month:'2-digit',day:'2-digit',timeZone:'America/Port-au-Prince'}).formatToParts(now).filter(x=>x.type!=='literal').map(x=>[x.type,x.value]));
+ const days=['dimanch','lendi','madi','mèkredi','jedi','vandredi','samdi'],months=['janvye','fevriye','mas','avril','me','jen','jiyè','out','septanm','oktòb','novanm','desanm'];
+ const week=new Date(Date.UTC(Number(part.year),Number(part.month)-1,Number(part.day))).getUTCDay();
+ $('date').textContent=isHT?days[week]+' '+Number(part.day)+' '+months[Number(part.month)-1]+' '+part.year:new Intl.DateTimeFormat('fr-FR',{weekday:'long',day:'numeric',month:'long',year:'numeric',timeZone:'America/Port-au-Prince'}).format(now);
+ $('date').dateTime=part.year+'-'+part.month+'-'+part.day
+}
 document.querySelectorAll('[data-load-more]').forEach(b=>b.addEventListener('click',()=>{const list=b.previousElementSibling;if(!list||!list.matches('[data-load-list]'))return;const pending=Array.from(list.querySelectorAll('[data-more][hidden]'));pending.slice(0,8).forEach(e=>e.hidden=false);if(pending.length<=8)b.hidden=true}));
 let toastTimer;
 function toast(msg){const t=$('toast');t.textContent=msg;t.hidden=false;clearTimeout(toastTimer);toastTimer=setTimeout(()=>t.hidden=true,2500)}

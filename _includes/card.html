@@ -1,9 +1,9 @@
 {% assign p = include.post %}{% assign cat = site.data.rubriques | where: 'slug', p.rubrique | first %}
 <article class="story{% if include.small %} small{% endif %}">
 {% if include.small %}<div>{% endif %}
-{% unless include.small %}<a class="photo" href="{{ p.url | relative_url }}" tabindex="-1" aria-hidden="true">{% if p.cover %}<img src="{{ p.cover | relative_url }}" alt="" loading="lazy" decoding="async">{% else %}<span class="photo-placeholder"><img src="{{ '/assets/ayitipost-logo.png' | relative_url }}" alt="" width="300" height="96"></span>{% endif %}</a>{% endunless %}
+{% unless include.small %}<a class="photo" href="{{ p.url | relative_url }}" tabindex="-1" aria-hidden="true">{% if p.cover and p.cover != '' %}<img src="{{ p.cover | relative_url }}" alt="" loading="lazy" decoding="async">{% else %}<span class="photo-placeholder"><img src="{{ '/assets/ayitipost-logo.png' | relative_url }}" alt="" width="300" height="96"></span>{% endif %}</a>{% endunless %}
 <span class="meta"><b>{% if page.lang == 'ht' %}{{ cat.label_ht | default: 'Nouvèl' | escape }}{% else %}{{ cat.label | default: 'Actualités' | escape }}{% endif %}</b> · <time datetime="{{ p.date | date_to_xmlschema }}">{{ p.date | date: "%d/%m/%Y" }}</time></span>
 <h3><a href="{{ p.url | relative_url }}">{{ p.title | escape }}</a></h3>
-{% if include.small %}</div><a class="photo" href="{{ p.url | relative_url }}" tabindex="-1" aria-hidden="true">{% if p.cover %}<img src="{{ p.cover | relative_url }}" alt="" loading="lazy" decoding="async">{% else %}<span class="photo-placeholder"><img src="{{ '/assets/ayitipost-logo.png' | relative_url }}" alt="" width="300" height="96"></span>{% endif %}</a>{% endif %}
-{% if p.cover_credit and include.small != true %}<div class="credit">{{ p.cover_credit | escape }}</div>{% endif %}
+{% if include.small %}</div><a class="photo" href="{{ p.url | relative_url }}" tabindex="-1" aria-hidden="true">{% if p.cover and p.cover != '' %}<img src="{{ p.cover | relative_url }}" alt="" loading="lazy" decoding="async">{% else %}<span class="photo-placeholder"><img src="{{ '/assets/ayitipost-logo.png' | relative_url }}" alt="" width="300" height="96"></span>{% endif %}</a>{% endif %}
+{% if p.cover_credit and p.cover_credit != '' and include.small != true %}<div class="credit">{{ p.cover_credit | escape }}</div>{% endif %}
 </article>

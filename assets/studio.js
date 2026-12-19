@@ -32,7 +32,7 @@
     fields.push('---','',String(d.body).trim(),'');
     return fields.join('\n');
   }
-  form.addEventListener('submit',e=>{
+  function exportDraft(e){
     e.preventDefault();if(!form.reportValidity())return;
     const d=read();try{
       const draft=makeDraft(d);
@@ -42,5 +42,7 @@
       a.href=url;a.download=filename;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1500);
       status.textContent=t('Brouillon préparé. Vérifiez votre téléchargement et faites-le valider avant toute publication.','Bouyon an pare. Verifye telechajman an epi fè li valide anvan piblikasyon.');
     }catch(err){const messages={cover:t('Utilisez un chemin local /assets/uploads/ se terminant par .jpg, .jpeg, .png ou .webp.','Itilize yon chemen lokal /assets/uploads/ ki fini ak .jpg, .jpeg, .png oswa .webp.'),credit:t('Une image exige une description et un crédit, ainsi qu’un chemin valide.','Imaj la bezwen deskripsyon, kredi ak yon chemen ki valab.'),required:t('Renseignez le titre, le résumé, l’auteur, le texte et les sources.','Ranpli tit, rezime, otè, tèks ak sous yo.'),date:t('Date invalide.','Dat la pa valab.')};status.textContent=messages[err.message]||t('Impossible de préparer le brouillon.','Nou pa kapab prepare bouyon an.')}
-  });
+  }
+  form.addEventListener('submit',exportDraft);
+  document.getElementById('studioExport').addEventListener('click',exportDraft);
 })();
