@@ -1,7 +1,7 @@
 title: AyitiPost
 description: "L’info. En continu. Actualité d’Haïti et du monde."
-url: https://kther448.github.io
-baseurl: /haiti-post
+url: https://ayiti-post.com
+baseurl: ""
 lang: fr
 timezone: America/Port-au-Prince
 permalink: /article/:year/:month/:day/:title/
