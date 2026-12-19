@@ -23,7 +23,7 @@
       <a href="{{ '/ht/conditions/' | relative_url }}">Kondisyon</a>
       <a href="{{ '/ht/contact/' | relative_url }}#corrections">Koreksyon</a>
       <a href="{{ '/ht/charte-editoriale/' | relative_url }}">Chat editoryal</a><a href="{{ '/ht/programmes/' | relative_url }}">Pwogram yo</a><a href="{{ '/ht/archives/' | relative_url }}">Achiv</a>
-  </nav>
+  <a href="/ht/services/">Sèvis</a><a href="/ht/regions/">Depatman</a></nav>
   <small class="footer-copyright">© {{ site.time | date: "%Y" }} AyitiPost. Tout dwa rezève.</small>
 </div></footer>
 <dialog id="liveDialog"><h2>AyitiPost an dirèk</h2>{% if cfg.live_url contains 'https://' %}<p>Swiv emisyon nou an dirèk.</p><a class="solid" href="{{ cfg.live_url | escape }}" target="_blank" rel="noopener noreferrer">Gade an dirèk</a>{% else %}<p>Pa gen emisyon an dirèk ki disponib pou kounye a.</p>{% endif %}<form method="dialog"><button class="solid">Fèmen</button></form></dialog><div class="toast" id="toast" role="status" hidden></div>

@@ -3,6 +3,7 @@ layout: article
 title: 'Booster PME III : nan Nò a, 75 pwojè ak pwomès yon ekonomi ki pwodui'
 summary: Nan dat 17 desanm, gouvènè BRH Ronald Gabriel salye 75 moun ki pote pwojè yo kenbe nan kad konkou Booster PME III a.
 rubrique: economie
+region: nord
 lang: ht
 programme: economie
 article_type: news

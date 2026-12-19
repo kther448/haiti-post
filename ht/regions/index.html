@@ -1,0 +1,7 @@
+---
+layout: default
+lang: ht
+title: "Nouvèl depatman yo"
+permalink: /ht/regions/
+---
+<div class="wrap"><section class="service region-page"><h1>Nouvèl depatman yo</h1><p>Chwazi yon depatman pou jwenn atik ki gen rapò ak li.</p><div class="region-list" aria-label="Depatman yo"><button type="button" data-region-filter="all" aria-pressed="true">Tout</button>{% for r in site.data.regions %}<button type="button" data-region-filter="{{ r.slug | escape }}" aria-pressed="false">{{ r.ht | escape }}</button>{% endfor %}</div>{% assign localized = site.posts | where: 'published', true | where: 'lang', page.lang %}<div class="regional-results">{% for r in site.data.regions %}{% assign articles = localized | where: 'region', r.slug %}<section class="region-group" data-region="{{ r.slug | escape }}"{% if articles.size == 0 %} hidden data-empty-region="true"{% endif %}><div class="wide-head"><h2>{{ r.ht | escape }}</h2></div>{% if articles.size > 0 %}<div class="listing-grid">{% for p in articles %}{% include card.html post=p %}{% endfor %}</div>{% else %}<p>Pa gen atik sou depatman sa a pou kounye a.</p>{% endif %}</section>{% endfor %}</div></section></div>

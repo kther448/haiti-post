@@ -23,7 +23,7 @@
       <a href="{{ '/conditions/' | relative_url }}">Conditions</a>
       <a href="{{ '/contact/' | relative_url }}#corrections">Corrections</a>
       <a href="{{ '/charte-editoriale/' | relative_url }}">Charte éditoriale</a><a href="{{ '/programmes/' | relative_url }}">Programmes</a><a href="{{ '/archives/' | relative_url }}">Archives</a>
-  </nav>
+  <a href="/services/">Services</a><a href="/regions/">Départements</a></nav>
   <small class="footer-copyright">© {{ site.time | date: "%Y" }} AyitiPost. Tous droits réservés.</small>
 </div></footer>
 <dialog id="liveDialog"><h2>Ayiti Post en direct</h2>{% if cfg.live_url contains 'https://' %}<p>Retrouvez notre diffusion en direct.</p><a class="solid" href="{{ cfg.live_url | escape }}" target="_blank" rel="noopener noreferrer">Voir le direct</a>{% else %}<p>Aucune diffusion en direct n’est configurée pour le moment.</p>{% endif %}<form method="dialog"><button class="solid">Fermer</button></form></dialog><div class="toast" id="toast" role="status" hidden></div>

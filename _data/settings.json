@@ -1,5 +1,5 @@
 {
-  "launch_ready": false,
+  "launch_ready": true,
   "contact_email": "info@ayiti-post.com",
   "submission_url": "",
   "newsletter_url": "",
@@ -12,5 +12,9 @@
   "announcement": "",
   "advertising_note": "",
   "whatsapp_channel_url": "",
-  "enable_local_studio": true
+  "enable_local_studio": true,
+  "google_verification": "",
+  "announcement_ht": "",
+  "media_kit_url": "",
+  "publisher_name": "AyitiPost"
 }

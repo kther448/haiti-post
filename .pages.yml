@@ -106,6 +106,22 @@ content:
         description: "L’identifiant de la vidéo, pas le lien complet."
       - { name: body, label: Article, type: rich-text, required: true }
       - { name: sources, label: Sources et liens vérifiés, type: string, list: true }
+      - name: region
+        label: Département principal
+        type: select
+        options:
+          values:
+            - { name: "", label: "Non applicable" }
+            - { name: artibonite, label: "Artibonite" }
+            - { name: centre, label: "Centre" }
+            - { name: grand-anse, label: "Grand’Anse" }
+            - { name: nippes, label: "Nippes" }
+            - { name: nord, label: "Nord" }
+            - { name: nord-est, label: "Nord-Est" }
+            - { name: nord-ouest, label: "Nord-Ouest" }
+            - { name: ouest, label: "Ouest" }
+            - { name: sud, label: "Sud" }
+            - { name: sud-est, label: "Sud-Est" }
       - { name: featured, label: À la une, type: boolean, default: false }
       - { name: breaking, label: Alerte info, type: boolean, default: false }
       - { name: editor_pick, label: Sélection de la rédaction, type: boolean, default: false }
@@ -151,8 +167,35 @@ content:
       - { name: tiktok, label: TikTok, type: string }
       - { name: analytics_token, label: Jeton public Cloudflare Web Analytics, type: string }
       - { name: whatsapp_channel_url, label: URL officielle de la chaîne WhatsApp, type: string }
-      - { name: announcement, label: Annonce de la rédaction, type: text }
+      - { name: announcement, label: Annonce de la rédaction (FR), type: text }
+      - { name: announcement_ht, label: Anons redaksyon an (HT), type: text }
+      - { name: google_verification, label: Code public Google Search Console, type: string }
+      - { name: publisher_name, label: Nom du média, type: string }
+      - { name: media_kit_url, label: URL du kit média PDF (facultatif), type: string }
       - { name: advertising_note, label: Informations annonceurs, type: text }
+  - name: briefings
+    label: Météo et taux BRH
+    type: file
+    path: _data/briefings.json
+    operations: { delete: false }
+    fields:
+      - name: exchange
+        label: Référence BRH
+        type: object
+        fields:
+          - { name: date, label: Date du relevé ISO (AAAA-MM-JJ), type: string }
+          - { name: expires, label: Date limite d’affichage ISO, type: string }
+          - { name: usd_htg, label: Gourdes pour 1 USD, type: string }
+          - { name: source, label: Source officielle, type: string }
+      - name: weather
+        label: Bulletin officiel UHM
+        type: object
+        fields:
+          - { name: date, label: Date du bulletin ISO, type: string }
+          - { name: expires, label: Date limite d’affichage ISO, type: string }
+          - { name: fr, label: Résumé français, type: text }
+          - { name: ht, label: Résumé kreyòl, type: text }
+          - { name: source, label: Source officielle, type: string }
 settings:
   content:
     merge: true

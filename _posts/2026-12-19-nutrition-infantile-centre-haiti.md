@@ -3,6 +3,7 @@ layout: article
 title: 'Malnutrition infantile : dans le Centre, une urgence qui ne dit pas toujours son nom'
 summary: Un reportage d’ONU Info publié le 13 décembre sur les soins nutritionnels dans le Centre rappelle l’ampleur des besoins signalés pour les jeunes enfants en Haïti.
 rubrique: societe
+region: centre
 lang: fr
 programme: decryptage
 article_type: analysis

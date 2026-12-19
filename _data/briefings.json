@@ -1,0 +1,15 @@
+{
+  "exchange": {
+    "date": "2026-12-19",
+    "expires": "2026-12-19",
+    "usd_htg": "130.8622",
+    "source": "https://www.brh.ht/statistiques/"
+  },
+  "weather": {
+    "date": "2026-12-19",
+    "expires": "2026-12-21",
+    "fr": "Temps généralement sec à peu humide ; des averses isolées sont possibles, notamment en fin de journée.",
+    "ht": "Tan an jeneralman sèk oswa yon ti jan imid; kèk lapli izole kapab tonbe, sitou nan fen jounen an.",
+    "source": "https://meteo-haiti.gouv.ht/"
+  }
+}

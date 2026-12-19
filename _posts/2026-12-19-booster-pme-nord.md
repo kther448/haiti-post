@@ -3,6 +3,7 @@ layout: article
 title: 'Booster PME III : dans le Nord, 75 projets et la promesse d’une économie productive'
 summary: Le 17 décembre, le gouverneur de la BRH Ronald Gabriel a salué les 75 porteurs de projets retenus dans le cadre du concours Booster PME III.
 rubrique: economie
+region: nord
 lang: fr
 programme: economie
 article_type: news

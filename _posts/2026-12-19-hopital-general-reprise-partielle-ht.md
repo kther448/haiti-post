@@ -3,6 +3,7 @@ layout: article
 title: 'Lopital Jeneral : relans swen yo, premye pa pou rebati sistèm sante a'
 summary: Nan dat 2 desanm, Lopital Inivèsite Leta Ayiti reprann aktivite li piti piti apre plis pase de ane sèvis yo te sispann.
 rubrique: societe
+region: ouest
 lang: ht
 programme: ''
 article_type: news

@@ -3,6 +3,7 @@ layout: article
 title: 'Le fer découpé haïtien : quand la création résiste à la dispersion'
 summary: En décembre, la reconnaissance par l’UNESCO des efforts de sauvegarde du savoir-faire de Noailles met en lumière la fragilité et la vitalité de cette tradition.
 rubrique: culture
+region: ouest
 lang: fr
 programme: ''
 article_type: news

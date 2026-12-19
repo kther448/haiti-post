@@ -3,6 +3,7 @@ layout: article
 title: 'Hôpital général : la reprise des soins, premier pas d’une reconstruction sanitaire'
 summary: Le 2 décembre, l’Hôpital de l’Université d’État d’Haïti a repris progressivement ses activités après plus de deux années d’interruption.
 rubrique: societe
+region: ouest
 lang: fr
 programme: ''
 article_type: news

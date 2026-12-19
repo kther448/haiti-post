@@ -3,6 +3,7 @@ layout: article
 title: 'Haïti : quand la fuite devient une seconde épreuve'
 summary: Le 18 décembre, l’ONU a alerté sur les déplacements provoqués par les violences dans la capitale. La protection des familles doit rester au cœur de la réponse.
 rubrique: haiti
+region: ouest
 lang: fr
 programme: decryptage
 article_type: analysis

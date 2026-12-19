@@ -1,6 +1,7 @@
 ---
 layout: default
-title: "Newsletter"
+lang: fr
+title: "Suivre AyitiPost"
 permalink: /newsletter/
 ---
-<div class="wrap"><section class="service"><a class="back" href="{{ '/' | relative_url }}">‹ Accueil</a><h1>Newsletter</h1><p>Recevez une sélection des informations essentielles d’AyitiPost par e-mail.</p>{% if site.data.settings.newsletter_url contains 'https://' %}<a class="solid" href="{{ site.data.settings.newsletter_url | escape }}" target="_blank" rel="noopener noreferrer">S’inscrire à la newsletter</a><p>Vous serez redirigé vers le service d’abonnement. Consultez ses conditions et sa politique de confidentialité avant de vous inscrire.</p>{% else %}<div class="notice-box">Les inscriptions ne sont pas encore ouvertes. Aucun e-mail n’est collecté sur cette page.</div><p>Suivez dès maintenant nos publications avec votre lecteur RSS.</p><a class="solid" href="{{ '/feed.xml' | relative_url }}">Flux RSS AyitiPost</a>{% endif %}</section></div>
+<div class="wrap"><section class="service"><h1>Suivre AyitiPost</h1><p>Recevez les dernières publications dans votre lecteur RSS et retrouvez-nous sur nos réseaux sociaux.</p><a class="solid" href="/feed.xml">RSS en français</a> <a class="outlined-button" href="/ht/feed.xml">RSS en kreyòl</a><h2>Alertes info</h2><p>Activez les alertes pendant que vous consultez le site.</p><a href="/services/#alertes">Gérer mes alertes ›</a>{% if site.data.settings.newsletter_url contains 'https://' %}<h2>Newsletter par e-mail</h2><a class="solid" href="{{ site.data.settings.newsletter_url | escape }}" rel="noopener noreferrer" target="_blank">S’inscrire</a>{% endif %}</section></div>

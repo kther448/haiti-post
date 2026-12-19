@@ -1,0 +1,52 @@
+[
+  {
+    "slug": "artibonite",
+    "fr": "Artibonite",
+    "ht": "Latibonit"
+  },
+  {
+    "slug": "centre",
+    "fr": "Centre",
+    "ht": "Sant"
+  },
+  {
+    "slug": "grand-anse",
+    "fr": "Grand’Anse",
+    "ht": "Grandans"
+  },
+  {
+    "slug": "nippes",
+    "fr": "Nippes",
+    "ht": "Nip"
+  },
+  {
+    "slug": "nord",
+    "fr": "Nord",
+    "ht": "Nò"
+  },
+  {
+    "slug": "nord-est",
+    "fr": "Nord-Est",
+    "ht": "Nòdès"
+  },
+  {
+    "slug": "nord-ouest",
+    "fr": "Nord-Ouest",
+    "ht": "Nòdwès"
+  },
+  {
+    "slug": "ouest",
+    "fr": "Ouest",
+    "ht": "Lwès"
+  },
+  {
+    "slug": "sud",
+    "fr": "Sud",
+    "ht": "Sid"
+  },
+  {
+    "slug": "sud-est",
+    "fr": "Sud-Est",
+    "ht": "Sidès"
+  }
+]

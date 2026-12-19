@@ -3,6 +3,7 @@ layout: article
 title: 'Malnitrisyon timoun : nan Sant peyi a, yon ijans moun pa toujou remake'
 summary: Yon repòtaj ONU Info pibliye 13 desanm sou swen nitrisyon nan depatman Sant lan raple kantite bezwen yo siyale pou timoun piti ann Ayiti.
 rubrique: societe
+region: centre
 lang: ht
 programme: decryptage
 article_type: analysis

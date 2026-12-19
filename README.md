@@ -25,3 +25,8 @@ L’e-mail officiel communiqué est info@ayiti-post.com. Vérifier la réception
 
 ## Contrôles après activation
 Vérifier un brouillon non publié, puis un article approuvé avec image et vidéo; contrôler la navigation, la recherche, le partage, le sitemap, le RSS et les affichages mobile/desktop. Les formulaires, comptes et statistiques ne sont pas actifs sans configuration externe.
+
+## Édition publique — 19 décembre 2026
+L’indexation est activée sur les pages publiques. Les pages de rédaction, brouillons locaux, recherche et favoris restent non indexables. Dans Search Console, vérifier le domaine et envoyer /sitemap.xml et /news-sitemap.xml ; le code public de vérification peut être renseigné dans les paramètres si nécessaire. L’apparition dans les résultats ou Google Actualités dépend des critères et systèmes du moteur de recherche.
+Les préférences de lecture (thème et taille), la synthèse vocale si une voix de la langue existe et les alerter de nouvelles publications pendant la consultation sont conservées localement. /updates.json est interrogé toutes les deux minutes lorsque les alertes sont activées. Une installation compatible avec les navigateurs et une lecture hors connexion des articles déjà ouverts sont proposées via le manifeste et le service worker réseau d’abord ; les pages de rédaction et formulaires ne sont pas mises en cache.
+Le formulaire de contact et le kit média ouvrent un message dans la messagerie du lecteur ; ils n’envoient pas ni ne stockent de données sur GitHub Pages. Les statistiques globales, abonnements e-mail, notifications lorsque le site est fermé et gestion des rôles restent dépendants d'un service externe, non activé. Le classement des plus lus est affiché seulement si des statistiques réelles ont été renseignées.

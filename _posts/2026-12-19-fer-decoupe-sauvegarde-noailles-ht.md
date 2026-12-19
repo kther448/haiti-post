@@ -3,6 +3,7 @@ layout: article
 title: 'Fè dekoupe ayisyen : lè kreyasyon reziste devan dispèsyon'
 summary: Nan mwa desanm, rekonesans UNESCO bay efò sovgad konesans atizan Noailles yo montre frajilite ak vitalite tradisyon sa a.
 rubrique: culture
+region: ouest
 lang: ht
 programme: ''
 article_type: news

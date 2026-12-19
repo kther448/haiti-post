@@ -3,6 +3,7 @@ layout: article
 title: 'Ayiti : lè kite lakay tounen yon lòt eprèv'
 summary: Nan dat 18 desanm, Nasyonzini lanse yon alèt sou moun vyolans fòse kite kay yo nan kapital la. Pwoteksyon fanmi yo dwe rete nan mitan repons lan.
 rubrique: haiti
+region: ouest
 lang: ht
 programme: decryptage
 article_type: analysis
