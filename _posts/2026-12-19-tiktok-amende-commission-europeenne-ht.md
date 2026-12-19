@@ -9,9 +9,11 @@ article_type: news
 translation_key: tiktok-amende-commission-europeenne
 author: Redaksyon AyitiPost
 date: '2026-12-19T13:36:16-05:00'
-cover: /assets/uploads/edition-2026-12-19-t2.webp
-cover_alt: Telefòn jenerik ak loup, ilistrasyon
-cover_credit: Ilistrasyon editoryal orijinal ki fèt ak IA pou AyitiPost — se pa foto dokimantè.
+cover: /assets/uploads/photo-2026-12-19-t2.webp
+cover_alt: "Aplikasyon TikTok sou yon telefòn entelijan, jiyè 2020"
+cover_credit: "Foto achiv : Aplikasyon TikTok sou yon telefòn entelijan, jiyè 2020. — Solen Feyissa / Wikimedia Commons, CC BY-SA 2.0 (fòma WebP, foto redimansyone)."
+cover_source: "https://commons.wikimedia.org/wiki/File:TikTok_app.jpg"
+cover_license_url: "https://creativecommons.org/licenses/by-sa/2.0"
 sources:
 - https://digital-strategy.ec.europa.eu/en/news/commission-fines-tiktok-eur191-billion-breaching-digital-services-act
 - https://www.nampa.org/text/23092949

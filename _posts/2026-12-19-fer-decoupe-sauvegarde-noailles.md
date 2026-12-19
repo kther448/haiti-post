@@ -9,9 +9,11 @@ article_type: news
 translation_key: fer-decoupe-sauvegarde-noailles
 author: Rédaction AyitiPost
 date: '2026-12-19T13:36:16-05:00'
-cover: /assets/uploads/edition-2026-12-19-c1.webp
-cover_alt: Outils d’artisan et œuvre en métal découpé fictive
-cover_credit: Illustration éditoriale originale générée par IA pour AyitiPost — image non documentaire.
+cover: /assets/uploads/photo-2026-12-19-c1.webp
+cover_alt: "Pièce de fer découpé haïtien, réalisée avant 1978, collection TM-4515-24"
+cover_credit: "Photo de collection : Pièce de fer découpé haïtien, réalisée avant 1978, collection TM-4515-24. — Nationaal Museum van Wereldculturen / Wikimedia Commons, CC BY-SA 3.0 (format WebP, image redimensionnée)."
+cover_source: "https://commons.wikimedia.org/wiki/File:Collectie_Nationaal_Museum_van_Wereldculturen_TM-4515-24_Metalen_sierobject_met_uitgeknipte_duivelskop_en_vogel_Haiti.jpg"
+cover_license_url: "https://creativecommons.org/licenses/by-sa/3.0"
 sources:
 - https://ich.unesco.org/en/experiences/cut-metal-craft-haiti
 - https://apnews.com/article/ff64630900e1ce275c622d90f6377bcc

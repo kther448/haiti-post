@@ -9,9 +9,11 @@ article_type: news
 translation_key: collectivites-territoriales-echeance-decembre
 author: Redaksyon AyitiPost
 date: '2026-12-19T13:36:16-05:00'
-cover: /assets/uploads/edition-2026-12-19-p1.webp
-cover_alt: Bwat vòt ak dosye kandidati senbolik
-cover_credit: Ilistrasyon editoryal orijinal ki fèt ak IA pou AyitiPost — se pa foto dokimantè.
+cover: /assets/uploads/photo-2026-12-19-p1.webp
+cover_alt: "Preparasyon materyèl elektoral Pòtoprens, mas 2011"
+cover_credit: "Foto achiv : Preparasyon materyèl elektoral Pòtoprens, mas 2011. — United Nations / Wikimedia Commons, CC BY-SA 4.0 (fòma WebP, foto redimansyone)."
+cover_source: "https://commons.wikimedia.org/wiki/File:DFS_workers_packing_Haiti_election_ballots_in_2011.jpg"
+cover_license_url: "https://creativecommons.org/licenses/by-sa/4.0"
 sources:
 - https://cephaiti.ht/le-cep-proroge-au-10-decembre-2026-le-delai-de-depot-des-pieces-des-candidats-a-la-presidence-et-aux-legislatives-les-candidats-aux-collectivites-territoriales-ont-jusquau-30-decembre-pour-fi/
 - https://cephaiti.ht/depot-des-pieces-des-candidats-a-la-presidence-et-aux-legislatives-et-fin-de-linscription-en-ligne-des-candidats-aux-collectivites-territoriales/

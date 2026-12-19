@@ -9,9 +9,10 @@ article_type: analysis
 translation_key: climat-novembre-record-el-nino
 author: Rédaction AyitiPost
 date: '2026-12-19T13:36:16-05:00'
-cover: /assets/uploads/edition-2026-12-19-w3.webp
-cover_alt: Planète entourée de courbes thermiques
-cover_credit: Illustration éditoriale originale générée par IA pour AyitiPost — image non documentaire.
+cover: /assets/uploads/photo-2026-12-19-w3.webp
+cover_alt: "La Terre photographiée par l’équipage d’Apollo 17 le 7 décembre 1972"
+cover_credit: "Photo d’archives : La Terre photographiée par l’équipage d’Apollo 17 le 7 décembre 1972. — NASA / équipage d’Apollo 17 / Wikimedia Commons, Domaine public (format WebP, image redimensionnée)."
+cover_source: "https://commons.wikimedia.org/wiki/File:The_Earth_seen_from_Apollo_17.jpg"
 sources:
 - https://public.wmo.int/media/news/temperature-records-smashed-november
 - https://wmo.int/resources/publication-series/global-seasonal-climate-updates/gscu-d2026-jf2027

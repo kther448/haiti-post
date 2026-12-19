@@ -9,9 +9,11 @@ article_type: news
 translation_key: booster-pme-nord
 author: Redaksyon AyitiPost
 date: '2026-12-19T13:36:16-05:00'
-cover: /assets/uploads/edition-2026-12-19-e3.webp
-cover_alt: Pò ak rejis komèsyal, ilistrasyon ekonomi
-cover_credit: Ilistrasyon editoryal orijinal ki fèt ak IA pou AyitiPost — se pa foto dokimantè.
+cover: /assets/uploads/photo-2026-12-19-e3.webp
+cover_alt: "Mache Okap, desanm 2002 (foto kontèks, pa foto moun ki genyen konkou a)"
+cover_credit: "Foto achiv : Mache Okap, desanm 2002 (foto kontèks, pa foto moun ki genyen konkou a). — Doron / Wikimedia Commons, CC BY-SA 3.0 (fòma WebP, foto redimansyone)."
+cover_source: "https://commons.wikimedia.org/wiki/File:CapHaitienMarche.jpg"
+cover_license_url: "http://creativecommons.org/licenses/by-sa/3.0/"
 sources:
 - https://www.brh.ht/propos-de-cloture-du-gouverneur-m-ronald-gabriel-ceremonie-de-presentation-des-gagnants-booster-pme-iii-cap-haitien-limonade/
 featured: false

@@ -9,9 +9,10 @@ article_type: news
 translation_key: aide-humanitaire-union-europeenne
 author: Redaksyon AyitiPost
 date: '2026-12-19T13:36:16-05:00'
-cover: /assets/uploads/edition-2026-12-19-h3.webp
-cover_alt: Kès èd ak pò, konpozisyon ilistratif
-cover_credit: Ilistrasyon editoryal orijinal ki fèt ak IA pou AyitiPost — se pa foto dokimantè.
+cover: /assets/uploads/photo-2026-12-19-h3.webp
+cover_alt: "Materyèl èd imanitè Pòtoprens, fevriye 2010 (se pa èd Ewòp anonse an 2026 la)"
+cover_credit: "Foto achiv : Materyèl èd imanitè Pòtoprens, fevriye 2010 (se pa èd Ewòp anonse an 2026 la). — Spike Call / U.S. Navy / Wikimedia Commons, Domèn piblik (fòma WebP, foto redimansyone)."
+cover_source: "https://commons.wikimedia.org/wiki/File:Boxes_of_plastic_sheeting_are_shown_in_Port-au-Prince,_Haiti_100224-N-HX866-006.jpg"
 sources:
 - https://civil-protection-humanitarian-aid.ec.europa.eu/news-stories/news/eu-releases-eur45-million-more-humanitarian-aid-haiti-2026-12-01_en
 featured: false

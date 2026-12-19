@@ -9,9 +9,10 @@ article_type: analysis
 translation_key: deplacements-protection-civils
 author: Redaksyon AyitiPost
 date: '2026-12-19T13:36:16-05:00'
-cover: /assets/uploads/edition-2026-12-19-h1.webp
-cover_alt: Valiz ak kle devan yon katye, ilistrasyon senbolik
-cover_credit: Ilistrasyon editoryal orijinal ki fèt ak IA pou AyitiPost — se pa foto dokimantè.
+cover: /assets/uploads/photo-2026-12-19-h1.webp
+cover_alt: "Foto anlè kan Ancien apre tranblemanntè 2010 la, Pòtoprens"
+cover_credit: "Foto achiv : Foto anlè kan Ancien apre tranblemanntè 2010 la, Pòtoprens. — Spike Call / U.S. Navy / Wikimedia Commons, Domèn piblik (fòma WebP, foto redimansyone)."
+cover_source: "https://commons.wikimedia.org/wiki/File:US_Navy_100306-N-5961C-010_An_aerial_view_of_the_Camp_Ancien_internally_displaced_person%27s_camp_in_Port-au-Prince,_Haiti.jpg"
 sources:
 - https://www.unocha.org/news/un-relief-chief-urges-support-protection-families-facing-escalating-violence-haiti
 - https://www.unicef.org/media/187511/file/UNICEF-Haiti-Humanitarian-Flash-Update-No.1-%28Displacement-Following-Armed-Confrontations-in-Carrefour-and-Port-au-Prince%29%2C15-December-2026.pdf#page=1

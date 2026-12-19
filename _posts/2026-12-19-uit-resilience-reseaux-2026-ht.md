@@ -9,9 +9,11 @@ article_type: analysis
 translation_key: uit-resilience-reseaux-2026
 author: Redaksyon AyitiPost
 date: '2026-12-19T13:36:16-05:00'
-cover: /assets/uploads/edition-2026-12-19-t1.webp
-cover_alt: Sèvè ak rezo mondyal ilistratif
-cover_credit: Ilistrasyon editoryal orijinal ki fèt ak IA pou AyitiPost — se pa foto dokimantè.
+cover: /assets/uploads/photo-2026-12-19-t1.webp
+cover_alt: "Ekipman rezo nan sant done NERSC, 2011"
+cover_credit: "Foto achiv : Ekipman rezo nan sant done NERSC, 2011. — Derrick Coetzee / Wikimedia Commons, CC0 (fòma WebP, foto redimansyone)."
+cover_source: "https://commons.wikimedia.org/wiki/File:Rear_of_rack_at_NERSC_data_center_-_closeup.jpg"
+cover_license_url: "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
 sources:
 - https://www.itu.int/hub/2026/12/itu-secretary-generals-message-weaving-a-resilient-digital-fabric-in-2026/
 - https://www.itu.int/en/mediacentre/Pages/PR-2026-11-27-PP26-closing.aspx

@@ -9,9 +9,11 @@ article_type: news
 translation_key: mondial-2030-repartition-concacaf
 author: Rédaction AyitiPost
 date: '2026-12-19T13:36:16-05:00'
-cover: /assets/uploads/edition-2026-12-19-sp2.webp
-cover_alt: Ballon-globe et stade illustratif
-cover_credit: Illustration éditoriale originale générée par IA pour AyitiPost — image non documentaire.
+cover: /assets/uploads/photo-2026-12-19-sp2.webp
+cover_alt: "Stade Moulay-Abdellah à Rabat, Maroc, septembre 2025"
+cover_credit: "Photo d’archives : Stade Moulay-Abdellah à Rabat, Maroc, septembre 2025. — Reda benkhadra / Wikimedia Commons, CC BY-SA 4.0 (format WebP, image redimensionnée)."
+cover_source: "https://commons.wikimedia.org/wiki/File:Moulay_Abdellah_Stadium.jpg"
+cover_license_url: "https://creativecommons.org/licenses/by-sa/4.0"
 sources:
 - https://inside.fifa.com/organisation/fifa-council/media-releases/council-important-updates-competitions-major-boost-football-development?requester=MediaHub
 - https://www.fifa.com/en/tournaments/mens/worldcup/articles/world-cup-2030-hosts-qualified-bidding-spain-argentina-morocco-uruguay-portugal-paraguay

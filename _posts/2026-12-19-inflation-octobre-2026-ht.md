@@ -9,9 +9,10 @@ article_type: news
 translation_key: inflation-octobre-2026
 author: Redaksyon AyitiPost
 date: '2026-12-19T13:36:16-05:00'
-cover: /assets/uploads/edition-2026-12-19-e1.webp
-cover_alt: Pwodwi alimantè ak pyès lajan
-cover_credit: Ilistrasyon editoryal orijinal ki fèt ak IA pou AyitiPost — se pa foto dokimantè.
+cover: /assets/uploads/photo-2026-12-19-e1.webp
+cover_alt: "Mache nan lari Pòtoprens, janvye 2010"
+cover_credit: "Foto achiv : Mache nan lari Pòtoprens, janvye 2010. — Fred W. Baker III / U.S. Department of Defense / Wikimedia Commons, Domèn piblik (fòma WebP, foto redimansyone)."
+cover_source: "https://commons.wikimedia.org/wiki/File:Roadside_market_in_Port-au-Prince_2010-01-20_1.jpg"
 sources:
 - https://www.brh.ht/variation-de-lindice-des-prix-a-la-consommation-par-groupe-de-depenses-octobre-2026/
 - https://decodageinfo.com/2026/12/13/haiti-brh-previsions-inflation-janvier-2027/

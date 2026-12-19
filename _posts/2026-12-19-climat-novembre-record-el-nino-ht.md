@@ -9,9 +9,10 @@ article_type: analysis
 translation_key: climat-novembre-record-el-nino
 author: Redaksyon AyitiPost
 date: '2026-12-19T13:36:16-05:00'
-cover: /assets/uploads/edition-2026-12-19-w3.webp
-cover_alt: Planèt ak koub senbolik tanperati
-cover_credit: Ilistrasyon editoryal orijinal ki fèt ak IA pou AyitiPost — se pa foto dokimantè.
+cover: /assets/uploads/photo-2026-12-19-w3.webp
+cover_alt: "Latè ekip Apollo 17 la te fotografye 7 desanm 1972"
+cover_credit: "Foto achiv : Latè ekip Apollo 17 la te fotografye 7 desanm 1972. — NASA / équipage d’Apollo 17 / Wikimedia Commons, Domèn piblik (fòma WebP, foto redimansyone)."
+cover_source: "https://commons.wikimedia.org/wiki/File:The_Earth_seen_from_Apollo_17.jpg"
 sources:
 - https://public.wmo.int/media/news/temperature-records-smashed-november
 - https://wmo.int/resources/publication-series/global-seasonal-climate-updates/gscu-d2026-jf2027

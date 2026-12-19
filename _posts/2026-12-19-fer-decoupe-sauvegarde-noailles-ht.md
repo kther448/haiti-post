@@ -9,9 +9,11 @@ article_type: news
 translation_key: fer-decoupe-sauvegarde-noailles
 author: Redaksyon AyitiPost
 date: '2026-12-19T13:36:16-05:00'
-cover: /assets/uploads/edition-2026-12-19-c1.webp
-cover_alt: Zouti atizan ak zèv an metal dekoupe ilistratif
-cover_credit: Ilistrasyon editoryal orijinal ki fèt ak IA pou AyitiPost — se pa foto dokimantè.
+cover: /assets/uploads/photo-2026-12-19-c1.webp
+cover_alt: "Pyès fè dekoupe ayisyen ki fèt anvan 1978, koleksyon TM-4515-24"
+cover_credit: "Foto koleksyon : Pyès fè dekoupe ayisyen ki fèt anvan 1978, koleksyon TM-4515-24. — Nationaal Museum van Wereldculturen / Wikimedia Commons, CC BY-SA 3.0 (fòma WebP, foto redimansyone)."
+cover_source: "https://commons.wikimedia.org/wiki/File:Collectie_Nationaal_Museum_van_Wereldculturen_TM-4515-24_Metalen_sierobject_met_uitgeknipte_duivelskop_en_vogel_Haiti.jpg"
+cover_license_url: "https://creativecommons.org/licenses/by-sa/3.0"
 sources:
 - https://ich.unesco.org/en/experiences/cut-metal-craft-haiti
 - https://apnews.com/article/ff64630900e1ce275c622d90f6377bcc

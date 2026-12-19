@@ -9,9 +9,11 @@ article_type: analysis
 translation_key: migrations-gouvernance-oim
 author: Redaksyon AyitiPost
 date: '2026-12-19T13:36:16-05:00'
-cover: /assets/uploads/edition-2026-12-19-w2.webp
-cover_alt: Valiz ak kaye bò lanmè
-cover_credit: Ilistrasyon editoryal orijinal ki fèt ak IA pou AyitiPost — se pa foto dokimantè.
+cover: /assets/uploads/photo-2026-12-19-w2.webp
+cover_alt: "Syèj Òganizasyon Entènasyonal pou Migrasyon nan Grand-Saconnex, Jenèv, 2020"
+cover_credit: "Foto achiv : Syèj Òganizasyon Entènasyonal pou Migrasyon nan Grand-Saconnex, Jenèv, 2020. — Guilhem Vellut / Wikimedia Commons, CC BY 2.0 (fòma WebP, foto redimansyone)."
+cover_source: "https://commons.wikimedia.org/wiki/File:International_Organization_for_Migration_@_Le_Grand-Saconnex_(50636743383).jpg"
+cover_license_url: "https://creativecommons.org/licenses/by/2.0"
 sources:
 - https://netherlands.iom.int/en/news/iom-chief-urges-world-leaders-to-rethink-their-approach-to-migration-and-displacement
 featured: false

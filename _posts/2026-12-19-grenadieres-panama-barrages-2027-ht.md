@@ -9,9 +9,11 @@ article_type: news
 translation_key: grenadieres-panama-barrages-2027
 author: Redaksyon AyitiPost
 date: '2026-12-19T13:36:16-05:00'
-cover: /assets/uploads/edition-2026-12-19-sp3.webp
-cover_alt: Boul ak soulye foutbòl fanm
-cover_credit: Ilistrasyon editoryal orijinal ki fèt ak IA pou AyitiPost — se pa foto dokimantè.
+cover: /assets/uploads/photo-2026-12-19-sp3.webp
+cover_alt: "Melchie Dumornay nan match OL Lyonnes–PSG, 27 septanm 2025 (se pa Ayiti–Panama)"
+cover_credit: "Foto achiv : Melchie Dumornay nan match OL Lyonnes–PSG, 27 septanm 2025 (se pa Ayiti–Panama). — LHC88 / Wikimedia Commons, CC BY 4.0 (fòma WebP, foto redimansyone)."
+cover_source: "https://commons.wikimedia.org/wiki/File:Melchie_Dumornay.png"
+cover_license_url: "https://creativecommons.org/licenses/by/4.0"
 sources:
 - https://www.concacaf.com/competitions/w-championship/news/haiti-secures-win-against-panama-in-w-championship-play-in
 - https://www.concacaf.com/competitions/w-championship/match/518ea5655676437a8ac334342b273556/panama-vs-haiti

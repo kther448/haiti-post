@@ -9,9 +9,10 @@ article_type: analysis
 translation_key: haiti-prevision-inondations
 author: Rédaction AyitiPost
 date: '2026-12-19T13:36:16-05:00'
-cover: /assets/uploads/edition-2026-12-19-h2.webp
-cover_alt: Pluviomètre, rivière et relief montagneux
-cover_credit: Illustration éditoriale originale générée par IA pour AyitiPost — image non documentaire.
+cover: /assets/uploads/photo-2026-12-19-h2.webp
+cover_alt: "Inondations après l’ouragan Ike, Côte-de-Fer, septembre 2008"
+cover_credit: "Photo d’archives : Inondations après l’ouragan Ike, Côte-de-Fer, septembre 2008. — Gina Wollman / U.S. Navy / Wikimedia Commons, Domaine public (format WebP, image redimensionnée)."
+cover_source: "https://commons.wikimedia.org/wiki/File:US_Navy_080916-N-3595W-024_An_aerial_photograph_of_flooding_caused_by_Hurricane_Ike.jpg"
 sources:
 - https://wmo.int/resources/meteoworld/meteoworld-december-2026/five-tropical-nations-adopt-new-flood-forecasting-system
 featured: false

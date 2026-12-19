@@ -9,9 +9,10 @@ article_type: news
 translation_key: aide-humanitaire-union-europeenne
 author: Rédaction AyitiPost
 date: '2026-12-19T13:36:16-05:00'
-cover: /assets/uploads/edition-2026-12-19-h3.webp
-cover_alt: Caisses d’aide et port, composition illustrative
-cover_credit: Illustration éditoriale originale générée par IA pour AyitiPost — image non documentaire.
+cover: /assets/uploads/photo-2026-12-19-h3.webp
+cover_alt: "Matériel d’aide humanitaire à Port-au-Prince, février 2010 (et non l’aide européenne annoncée en 2026)"
+cover_credit: "Photo d’archives : Matériel d’aide humanitaire à Port-au-Prince, février 2010 (et non l’aide européenne annoncée en 2026). — Spike Call / U.S. Navy / Wikimedia Commons, Domaine public (format WebP, image redimensionnée)."
+cover_source: "https://commons.wikimedia.org/wiki/File:Boxes_of_plastic_sheeting_are_shown_in_Port-au-Prince,_Haiti_100224-N-HX866-006.jpg"
 sources:
 - https://civil-protection-humanitarian-aid.ec.europa.eu/news-stories/news/eu-releases-eur45-million-more-humanitarian-aid-haiti-2026-12-01_en
 featured: false

@@ -9,9 +9,11 @@ article_type: news
 translation_key: appel-humanitaire-mondial-2027
 author: Redaksyon AyitiPost
 date: '2026-12-19T13:36:16-05:00'
-cover: /assets/uploads/edition-2026-12-19-w1.webp
-cover_alt: Kat lemonn ak kès èd imanitè
-cover_credit: Ilistrasyon editoryal orijinal ki fèt ak IA pou AyitiPost — se pa foto dokimantè.
+cover: /assets/uploads/photo-2026-12-19-w1.webp
+cover_alt: "Livrezon farin PAM nan Pò Soudan, 20 fevriye 2024"
+cover_credit: "Foto achiv : Livrezon farin PAM nan Pò Soudan, 20 fevriye 2024. — WFP / Abubaker Garelnabei / Wikimedia Commons, CC BY 4.0 (fòma WebP, foto redimansyone)."
+cover_source: "https://commons.wikimedia.org/wiki/File:WF1845837_20240220_SDN_Abubaker-Garelnabei_067.jpg"
+cover_license_url: "https://creativecommons.org/licenses/by/4.0"
 sources:
 - https://www.unocha.org/news/un-and-partners-launch-37-billion-aid-appeal-2027-imploring-world-choose-solidarity
 featured: false

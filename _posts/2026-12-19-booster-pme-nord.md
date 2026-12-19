@@ -9,9 +9,11 @@ article_type: news
 translation_key: booster-pme-nord
 author: Rédaction AyitiPost
 date: '2026-12-19T13:36:16-05:00'
-cover: /assets/uploads/edition-2026-12-19-e3.webp
-cover_alt: Port et registre commercial, illustration de l’économie
-cover_credit: Illustration éditoriale originale générée par IA pour AyitiPost — image non documentaire.
+cover: /assets/uploads/photo-2026-12-19-e3.webp
+cover_alt: "Marché du Cap-Haïtien, décembre 2002 (photo de contexte, sans lien avec les lauréats)"
+cover_credit: "Photo d’archives : Marché du Cap-Haïtien, décembre 2002 (photo de contexte, sans lien avec les lauréats). — Doron / Wikimedia Commons, CC BY-SA 3.0 (format WebP, image redimensionnée)."
+cover_source: "https://commons.wikimedia.org/wiki/File:CapHaitienMarche.jpg"
+cover_license_url: "http://creativecommons.org/licenses/by-sa/3.0/"
 sources:
 - https://www.brh.ht/propos-de-cloture-du-gouverneur-m-ronald-gabriel-ceremonie-de-presentation-des-gagnants-booster-pme-iii-cap-haitien-limonade/
 featured: false

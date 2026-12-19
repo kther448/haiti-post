@@ -9,9 +9,10 @@ article_type: analysis
 translation_key: deplacements-protection-civils
 author: Rédaction AyitiPost
 date: '2026-12-19T13:36:16-05:00'
-cover: /assets/uploads/edition-2026-12-19-h1.webp
-cover_alt: Valise et clé devant un quartier, illustration symbolique
-cover_credit: Illustration éditoriale originale générée par IA pour AyitiPost — image non documentaire.
+cover: /assets/uploads/photo-2026-12-19-h1.webp
+cover_alt: "Vue aérienne du camp Ancien après le séisme de 2010, Port-au-Prince"
+cover_credit: "Photo d’archives : Vue aérienne du camp Ancien après le séisme de 2010, Port-au-Prince. — Spike Call / U.S. Navy / Wikimedia Commons, Domaine public (format WebP, image redimensionnée)."
+cover_source: "https://commons.wikimedia.org/wiki/File:US_Navy_100306-N-5961C-010_An_aerial_view_of_the_Camp_Ancien_internally_displaced_person%27s_camp_in_Port-au-Prince,_Haiti.jpg"
 sources:
 - https://www.unocha.org/news/un-relief-chief-urges-support-protection-families-facing-escalating-violence-haiti
 - https://www.unicef.org/media/187511/file/UNICEF-Haiti-Humanitarian-Flash-Update-No.1-%28Displacement-Following-Armed-Confrontations-in-Carrefour-and-Port-au-Prince%29%2C15-December-2026.pdf#page=1

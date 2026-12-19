@@ -9,9 +9,10 @@ article_type: analysis
 translation_key: calendrier-electoral-actualise
 author: Redaksyon AyitiPost
 date: '2026-12-19T13:36:16-05:00'
-cover: /assets/uploads/edition-2026-12-19-p2.webp
-cover_alt: Kalandriye ak fòm elektoral ilistratif
-cover_credit: Ilistrasyon editoryal orijinal ki fèt ak IA pou AyitiPost — se pa foto dokimantè.
+cover: /assets/uploads/photo-2026-12-19-p2.webp
+cover_alt: "Yon elektè ap vote Kafou, 20 mas 2011"
+cover_credit: "Foto achiv : Yon elektè ap vote Kafou, 20 mas 2011. — Kendra Helmer / USAID / Wikimedia Commons, Domèn piblik (fòma WebP, foto redimansyone)."
+cover_source: "https://commons.wikimedia.org/wiki/File:Vote_for_Haiti_hat_(5544833547).jpg"
 sources:
 - https://cephaiti.ht/modification-de-certaines-echeances-du-calendrier-electoral-a-la-suite-de-la-prorogation-du-delai-de-depot-des-pieces-des-candidats
 - https://cephaiti.ht/wp-content/uploads/2026/12/NOTE-113-CANDIDATURE-SAISIE-ET-SOUMISE.pdf#page=1

@@ -9,9 +9,11 @@ article_type: news
 translation_key: grenadieres-panama-barrages-2027
 author: Rédaction AyitiPost
 date: '2026-12-19T13:36:16-05:00'
-cover: /assets/uploads/edition-2026-12-19-sp3.webp
-cover_alt: Ballon et chaussures de football féminin
-cover_credit: Illustration éditoriale originale générée par IA pour AyitiPost — image non documentaire.
+cover: /assets/uploads/photo-2026-12-19-sp3.webp
+cover_alt: "Melchie Dumornay lors du match OL Lyonnes–PSG, 27 septembre 2025 (pas Haïti–Panama)"
+cover_credit: "Photo d’archives : Melchie Dumornay lors du match OL Lyonnes–PSG, 27 septembre 2025 (pas Haïti–Panama). — LHC88 / Wikimedia Commons, CC BY 4.0 (format WebP, image redimensionnée)."
+cover_source: "https://commons.wikimedia.org/wiki/File:Melchie_Dumornay.png"
+cover_license_url: "https://creativecommons.org/licenses/by/4.0"
 sources:
 - https://www.concacaf.com/competitions/w-championship/news/haiti-secures-win-against-panama-in-w-championship-play-in
 - https://www.concacaf.com/competitions/w-championship/match/518ea5655676437a8ac334342b273556/panama-vs-haiti

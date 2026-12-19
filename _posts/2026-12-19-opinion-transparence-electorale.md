@@ -9,9 +9,10 @@ article_type: opinion
 translation_key: opinion-transparence-electorale
 author: Rédaction AyitiPost
 date: '2026-12-19T13:36:16-05:00'
-cover: /assets/uploads/edition-2026-12-19-o1.webp
-cover_alt: Dossiers et documents institutionnels fictifs
-cover_credit: Illustration éditoriale originale générée par IA pour AyitiPost — image non documentaire.
+cover: /assets/uploads/photo-2026-12-19-o1.webp
+cover_alt: "Transport de bulletins dépouillés à Tabarre, 20 mars 2011"
+cover_credit: "Photo d’archives : Transport de bulletins dépouillés à Tabarre, 20 mars 2011. — Kendra Helmer / USAID / Wikimedia Commons, Domaine public (format WebP, image redimensionnée)."
+cover_source: "https://commons.wikimedia.org/wiki/File:Counted_votes_(5545421250).jpg"
 sources:
 - https://cephaiti.ht/modification-de-certaines-echeances-du-calendrier-electoral-a-la-suite-de-la-prorogation-du-delai-de-depot-des-pieces-des-candidats
 - https://ftp.gazettehaiti.com/index.php/node/14718

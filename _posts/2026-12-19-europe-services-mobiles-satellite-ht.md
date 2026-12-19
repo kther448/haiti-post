@@ -9,9 +9,11 @@ article_type: news
 translation_key: europe-services-mobiles-satellite
 author: Redaksyon AyitiPost
 date: '2026-12-19T13:36:16-05:00'
-cover: /assets/uploads/edition-2026-12-19-t3.webp
-cover_alt: Satelit ak antèn nan yon ilistrasyon
-cover_credit: Ilistrasyon editoryal orijinal ki fèt ak IA pou AyitiPost — se pa foto dokimantè.
+cover: /assets/uploads/photo-2026-12-19-t3.webp
+cover_alt: "Antèn estasyon satelit Awarua, Nouvèl Zelann, jiyè 2019"
+cover_credit: "Foto achiv : Antèn estasyon satelit Awarua, Nouvèl Zelann, jiyè 2019. — Satopsnz / Wikimedia Commons, CC BY-SA 4.0 (fòma WebP, foto redimansyone)."
+cover_source: "https://commons.wikimedia.org/wiki/File:Antennas_at_Awarua_Satellite_Ground_Station.jpg"
+cover_license_url: "https://creativecommons.org/licenses/by-sa/4.0"
 sources:
 - https://www.consilium.europa.eu/en/press/press-releases/2026/12/01/mobile-satellite-services-council-position-further-strengthens-eu-connectivity-and-security/
 - https://data.consilium.europa.eu/doc/document/ST-16710-2026-INIT/en/pdf#page=1

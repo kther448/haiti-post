@@ -9,9 +9,11 @@ article_type: news
 translation_key: conseil-ministres-17-decembre
 author: Redaksyon AyitiPost
 date: '2026-12-19T13:36:16-05:00'
-cover: /assets/uploads/edition-2026-12-19-p3.webp
-cover_alt: Tab reyinyon vid, ilistrasyon
-cover_credit: Ilistrasyon editoryal orijinal ki fèt ak IA pou AyitiPost — se pa foto dokimantè.
+cover: /assets/uploads/photo-2026-12-19-p3.webp
+cover_alt: "Bilding Ministè Enteryè ak Kolektivite Teritoryal Pòtoprens, avril 2018 (se pa Konsèy 17 desanm 2026 la)"
+cover_credit: "Foto achiv : Bilding Ministè Enteryè ak Kolektivite Teritoryal Pòtoprens, avril 2018 (se pa Konsèy 17 desanm 2026 la). — Bdx / Wikimedia Commons, CC BY-SA 4.0 (fòma WebP, foto redimansyone)."
+cover_source: "https://commons.wikimedia.org/wiki/File:Ministry_of_Interior_and_Territorial_Communities,_Haiti.jpg"
+cover_license_url: "https://creativecommons.org/licenses/by-sa/4.0"
 sources:
 - https://www.rhinews.com/politique/haiti-etat-durgence-dans-trois-departements-et-remplacement-duder-antoine-au-cep-apres-laffaire-des-36-millions-de-gourdes-du-pnud/
 - https://ftp.gazettehaiti.com/index.php/node/14718

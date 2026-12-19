@@ -9,9 +9,11 @@ article_type: news
 translation_key: football-haitien-bilan-2026
 author: Rédaction AyitiPost
 date: '2026-12-19T13:36:16-05:00'
-cover: /assets/uploads/edition-2026-12-19-sp1.webp
-cover_alt: Ballon aux couleurs haïtiennes sur un terrain
-cover_credit: Illustration éditoriale originale générée par IA pour AyitiPost — image non documentaire.
+cover: /assets/uploads/photo-2026-12-19-sp1.webp
+cover_alt: "Derrick Etienne Jr. sous le maillot haïtien au stade Sylvio-Cator, juillet 2021"
+cover_credit: "Photo d’archives : Derrick Etienne Jr. sous le maillot haïtien au stade Sylvio-Cator, juillet 2021. — General116 / Wikimedia Commons, CC BY-SA 4.0 (format WebP, image redimensionnée)."
+cover_source: "https://commons.wikimedia.org/wiki/File:Derrick_Etienne_IMG_1248.jpg"
+cover_license_url: "https://creativecommons.org/licenses/by-sa/4.0"
 sources:
 - https://lenouvelliste.com/article/275090/football-un-titre-de-champion-de-la-cfu-et-deux-coupes-du-monde-disputees-une-annee-2026-de-folie-pour-haiti
 - https://inside.fifa.com/associations/HAI

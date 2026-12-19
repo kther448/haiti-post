@@ -9,9 +9,10 @@ article_type: analysis
 translation_key: haiti-prevision-inondations
 author: Redaksyon AyitiPost
 date: '2026-12-19T13:36:16-05:00'
-cover: /assets/uploads/edition-2026-12-19-h2.webp
-cover_alt: Aparèy pou mezire lapli, rivyè ak mòn
-cover_credit: Ilistrasyon editoryal orijinal ki fèt ak IA pou AyitiPost — se pa foto dokimantè.
+cover: /assets/uploads/photo-2026-12-19-h2.webp
+cover_alt: "Inondasyon apre siklòn Ike, Kòtdefè, septanm 2008"
+cover_credit: "Foto achiv : Inondasyon apre siklòn Ike, Kòtdefè, septanm 2008. — Gina Wollman / U.S. Navy / Wikimedia Commons, Domèn piblik (fòma WebP, foto redimansyone)."
+cover_source: "https://commons.wikimedia.org/wiki/File:US_Navy_080916-N-3595W-024_An_aerial_photograph_of_flooding_caused_by_Hurricane_Ike.jpg"
 sources:
 - https://wmo.int/resources/meteoworld/meteoworld-december-2026/five-tropical-nations-adopt-new-flood-forecasting-system
 featured: false

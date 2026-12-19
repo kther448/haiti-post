@@ -9,9 +9,10 @@ article_type: analysis
 translation_key: nutrition-infantile-centre-haiti
 author: Redaksyon AyitiPost
 date: '2026-12-19T13:36:16-05:00'
-cover: /assets/uploads/edition-2026-12-19-s3.webp
-cover_alt: Manje ak riban mezi, ilistrasyon
-cover_credit: Ilistrasyon editoryal orijinal ki fèt ak IA pou AyitiPost — se pa foto dokimantè.
+cover: /assets/uploads/photo-2026-12-19-s3.webp
+cover_alt: "Sak manje ki te pare pou distribisyon Pòtoprens, janvye 2010 (se pa pwogram nan Sant atik 2026 la dekri a)"
+cover_credit: "Foto achiv : Sak manje ki te pare pou distribisyon Pòtoprens, janvye 2010 (se pa pwogram nan Sant atik 2026 la dekri a). — R. Gustafson / USAID / Wikimedia Commons, Domèn piblik (fòma WebP, foto redimansyone)."
+cover_source: "https://commons.wikimedia.org/wiki/File:Food_Aid_Loaded_for_Distribution_(4322712372).jpg"
 sources:
 - https://www.globalissues.org/news/2026/12/13/44841
 - https://www.unicef.org/press-releases/over-quarter-million-children-facing-acute-malnutrition-haiti-amid-ongoing-violence

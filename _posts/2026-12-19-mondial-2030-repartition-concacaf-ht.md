@@ -9,9 +9,11 @@ article_type: news
 translation_key: mondial-2030-repartition-concacaf
 author: Redaksyon AyitiPost
 date: '2026-12-19T13:36:16-05:00'
-cover: /assets/uploads/edition-2026-12-19-sp2.webp
-cover_alt: Boul ki reprezante lemonn ak estad ilistratif
-cover_credit: Ilistrasyon editoryal orijinal ki fèt ak IA pou AyitiPost — se pa foto dokimantè.
+cover: /assets/uploads/photo-2026-12-19-sp2.webp
+cover_alt: "Estad Moulay-Abdellah nan Rabat, Mawòk, septanm 2025"
+cover_credit: "Foto achiv : Estad Moulay-Abdellah nan Rabat, Mawòk, septanm 2025. — Reda benkhadra / Wikimedia Commons, CC BY-SA 4.0 (fòma WebP, foto redimansyone)."
+cover_source: "https://commons.wikimedia.org/wiki/File:Moulay_Abdellah_Stadium.jpg"
+cover_license_url: "https://creativecommons.org/licenses/by-sa/4.0"
 sources:
 - https://inside.fifa.com/organisation/fifa-council/media-releases/council-important-updates-competitions-major-boost-football-development?requester=MediaHub
 - https://www.fifa.com/en/tournaments/mens/worldcup/articles/world-cup-2030-hosts-qualified-bidding-spain-argentina-morocco-uruguay-portugal-paraguay

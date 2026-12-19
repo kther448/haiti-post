@@ -9,9 +9,11 @@ article_type: news
 translation_key: artisanat-en-fete-vingtieme-edition
 author: Redaksyon AyitiPost
 date: '2026-12-19T13:36:16-05:00'
-cover: /assets/uploads/edition-2026-12-19-c3.webp
-cover_alt: Objè atizanal ilistratif
-cover_credit: Ilistrasyon editoryal orijinal ki fèt ak IA pou AyitiPost — se pa foto dokimantè.
+cover: /assets/uploads/photo-2026-12-19-c3.webp
+cover_alt: "Atizan k ap travay nan Artisanat en fête ann Ayiti, novanm 2018"
+cover_credit: "Foto achiv : Atizan k ap travay nan Artisanat en fête ann Ayiti, novanm 2018. — Marquenol Corrielan / Wikimedia Commons, CC BY-SA 4.0 (fòma WebP, foto redimansyone)."
+cover_source: "https://commons.wikimedia.org/wiki/File:Artisanat_Party.jpg"
+cover_license_url: "https://creativecommons.org/licenses/by-sa/4.0"
 sources:
 - https://www.lenouvelliste.com/article/274594/tout-savoir-sur-la-20e-edition-dartisanat-en-fete
 - https://www.lenational.org/article/culture/3566/artisanat-en-fete-tenue-de-la-20e-edition-les-5-et-6-decembre

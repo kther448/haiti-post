@@ -9,9 +9,11 @@ article_type: news
 translation_key: conseil-ministres-17-decembre
 author: Rédaction AyitiPost
 date: '2026-12-19T13:36:16-05:00'
-cover: /assets/uploads/edition-2026-12-19-p3.webp
-cover_alt: Table de réunion vide, illustration
-cover_credit: Illustration éditoriale originale générée par IA pour AyitiPost — image non documentaire.
+cover: /assets/uploads/photo-2026-12-19-p3.webp
+cover_alt: "Bâtiment du ministère de l’Intérieur et des Collectivités territoriales à Port-au-Prince, avril 2018 (pas le Conseil du 17 décembre 2026)"
+cover_credit: "Photo d’archives : Bâtiment du ministère de l’Intérieur et des Collectivités territoriales à Port-au-Prince, avril 2018 (pas le Conseil du 17 décembre 2026). — Bdx / Wikimedia Commons, CC BY-SA 4.0 (format WebP, image redimensionnée)."
+cover_source: "https://commons.wikimedia.org/wiki/File:Ministry_of_Interior_and_Territorial_Communities,_Haiti.jpg"
+cover_license_url: "https://creativecommons.org/licenses/by-sa/4.0"
 sources:
 - https://www.rhinews.com/politique/haiti-etat-durgence-dans-trois-departements-et-remplacement-duder-antoine-au-cep-apres-laffaire-des-36-millions-de-gourdes-du-pnud/
 - https://ftp.gazettehaiti.com/index.php/node/14718

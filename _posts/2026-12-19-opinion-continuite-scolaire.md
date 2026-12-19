@@ -9,9 +9,11 @@ article_type: opinion
 translation_key: opinion-continuite-scolaire
 author: Rédaction AyitiPost
 date: '2026-12-19T13:36:16-05:00'
-cover: /assets/uploads/edition-2026-12-19-o2.webp
-cover_alt: Banc scolaire et carnet, illustration symbolique
-cover_credit: Illustration éditoriale originale générée par IA pour AyitiPost — image non documentaire.
+cover: /assets/uploads/photo-2026-12-19-o2.webp
+cover_alt: "Bâtiment scolaire à Grand-Bois, Cornillon, juin 2017"
+cover_credit: "Photo d’archives : Bâtiment scolaire à Grand-Bois, Cornillon, juin 2017. — Bdx / Wikimedia Commons, CC BY-SA 4.0 (format WebP, image redimensionnée)."
+cover_source: "https://commons.wikimedia.org/wiki/File:School_building_in_Grand-Bois,_Cornillon,_Haiti.jpg"
+cover_license_url: "https://creativecommons.org/licenses/by-sa/4.0"
 sources:
 - https://www.unicef.org/haiti/en/press-releases/republic-korea-contributes-us1-million-unicef-children-affected-displacement-haiti
 - https://www.unocha.org/news/un-relief-chief-urges-support-protection-families-facing-escalating-violence-haiti

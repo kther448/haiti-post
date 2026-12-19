@@ -9,9 +9,10 @@ article_type: analysis
 translation_key: calendrier-electoral-actualise
 author: Rédaction AyitiPost
 date: '2026-12-19T13:36:16-05:00'
-cover: /assets/uploads/edition-2026-12-19-p2.webp
-cover_alt: Calendrier et formulaire électoral illustratifs
-cover_credit: Illustration éditoriale originale générée par IA pour AyitiPost — image non documentaire.
+cover: /assets/uploads/photo-2026-12-19-p2.webp
+cover_alt: "Un électeur vote à Carrefour, 20 mars 2011"
+cover_credit: "Photo d’archives : Un électeur vote à Carrefour, 20 mars 2011. — Kendra Helmer / USAID / Wikimedia Commons, Domaine public (format WebP, image redimensionnée)."
+cover_source: "https://commons.wikimedia.org/wiki/File:Vote_for_Haiti_hat_(5544833547).jpg"
 sources:
 - https://cephaiti.ht/modification-de-certaines-echeances-du-calendrier-electoral-a-la-suite-de-la-prorogation-du-delai-de-depot-des-pieces-des-candidats
 - https://cephaiti.ht/wp-content/uploads/2026/12/NOTE-113-CANDIDATURE-SAISIE-ET-SOUMISE.pdf#page=1

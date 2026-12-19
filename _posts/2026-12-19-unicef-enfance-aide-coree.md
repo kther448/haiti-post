@@ -9,9 +9,11 @@ article_type: news
 translation_key: unicef-enfance-aide-coree
 author: Rédaction AyitiPost
 date: '2026-12-19T13:36:16-05:00'
-cover: /assets/uploads/edition-2026-12-19-s2.webp
-cover_alt: Cahiers et eau sur un banc d’école
-cover_credit: Illustration éditoriale originale générée par IA pour AyitiPost — image non documentaire.
+cover: /assets/uploads/photo-2026-12-19-s2.webp
+cover_alt: "Établissement scolaire Père Basile Moreau à Carrefour, 2017 (photo de contexte, non bénéficiaire identifié)"
+cover_credit: "Photo d’archives : Établissement scolaire Père Basile Moreau à Carrefour, 2017 (photo de contexte, non bénéficiaire identifié). — Bdx / Wikimedia Commons, CC BY-SA 4.0 (format WebP, image redimensionnée)."
+cover_source: "https://commons.wikimedia.org/wiki/File:%C3%89cole_P%C3%A8re_Basile_Moreau,_Carrefour,_Haiti.jpg"
+cover_license_url: "https://creativecommons.org/licenses/by-sa/4.0"
 sources:
 - https://www.unicef.org/haiti/en/press-releases/republic-korea-contributes-us1-million-unicef-children-affected-displacement-haiti
 featured: false

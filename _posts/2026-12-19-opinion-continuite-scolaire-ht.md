@@ -9,9 +9,11 @@ article_type: opinion
 translation_key: opinion-continuite-scolaire
 author: Redaksyon AyitiPost
 date: '2026-12-19T13:36:16-05:00'
-cover: /assets/uploads/edition-2026-12-19-o2.webp
-cover_alt: Ban lekòl ak kaye, ilistrasyon senbolik
-cover_credit: Ilistrasyon editoryal orijinal ki fèt ak IA pou AyitiPost — se pa foto dokimantè.
+cover: /assets/uploads/photo-2026-12-19-o2.webp
+cover_alt: "Bilding lekòl Grann Bwa, Kòniyon, jen 2017"
+cover_credit: "Foto achiv : Bilding lekòl Grann Bwa, Kòniyon, jen 2017. — Bdx / Wikimedia Commons, CC BY-SA 4.0 (fòma WebP, foto redimansyone)."
+cover_source: "https://commons.wikimedia.org/wiki/File:School_building_in_Grand-Bois,_Cornillon,_Haiti.jpg"
+cover_license_url: "https://creativecommons.org/licenses/by-sa/4.0"
 sources:
 - https://www.unicef.org/haiti/en/press-releases/republic-korea-contributes-us1-million-unicef-children-affected-displacement-haiti
 - https://www.unocha.org/news/un-relief-chief-urges-support-protection-families-facing-escalating-violence-haiti

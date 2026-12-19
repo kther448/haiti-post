@@ -9,9 +9,11 @@ article_type: news
 translation_key: haiti-terre-dieux-arts-unesco
 author: Redaksyon AyitiPost
 date: '2026-12-19T13:36:16-05:00'
-cover: /assets/uploads/edition-2026-12-19-c2.webp
-cover_alt: Galri kreyasyon imajinè, ilistrasyon
-cover_credit: Ilistrasyon editoryal orijinal ki fèt ak IA pou AyitiPost — se pa foto dokimantè.
+cover: /assets/uploads/photo-2026-12-19-c2.webp
+cover_alt: "Syèj UNESCO Pari, jiyè 2008 (se pa ekspozisyon 2026 la)"
+cover_credit: "Foto achiv : Syèj UNESCO Pari, jiyè 2008 (se pa ekspozisyon 2026 la). — Christopher Lancaster / Wikimedia Commons, CC BY-SA 2.0 (fòma WebP, foto redimansyone)."
+cover_source: "https://commons.wikimedia.org/wiki/File:Paris_20080731_-_UNESCO.jpg"
+cover_license_url: "https://creativecommons.org/licenses/by-sa/2.0"
 sources:
 - https://www.unesco.org/en/event/haiti-land-gods-and-arts
 - https://www.lenouvelliste.com/en/article/274687/haiti-presents-the-exhibition-haiti-land-of-gods-and-arts-in-paris

@@ -9,9 +9,10 @@ article_type: news
 translation_key: hopital-general-reprise-partielle
 author: Redaksyon AyitiPost
 date: '2026-12-19T13:36:16-05:00'
-cover: /assets/uploads/edition-2026-12-19-s1.webp
-cover_alt: Koridò ak kabann lopital ilistratif
-cover_credit: Ilistrasyon editoryal orijinal ki fèt ak IA pou AyitiPost — se pa foto dokimantè.
+cover: /assets/uploads/photo-2026-12-19-s1.webp
+cover_alt: "Ansyen sit Lopital Inivèsite Leta Ayiti, septanm 2007 (se pa sit repriz 2026 la)"
+cover_credit: "Foto achiv : Ansyen sit Lopital Inivèsite Leta Ayiti, septanm 2007 (se pa sit repriz 2026 la). — Joshua Karsten / U.S. Navy / Wikimedia Commons, Domèn piblik (fòma WebP, foto redimansyone)."
+cover_source: "https://commons.wikimedia.org/wiki/File:US_Navy_070902-N-8704K-164_Patients_line_up_outside_Hopital_De_L%27universite_D%27etat_D%27Haiti,_where_Military_Sealift_Command_hospital_ship_USNS_Comfort_(T-AH_20)_personnel_are_providing_medical_care.jpg"
 sources:
 - https://lenouvelliste.com/article/274513/reouverture-partielle-de-lhueh-apres-plus-de-deux-ans-de-fermeture
 - https://apnews.com/article/ae4833e0fd7c8284e96c81624b88af6f

@@ -9,9 +9,11 @@ article_type: news
 translation_key: fmi-quatrieme-revue-haiti
 author: Redaksyon AyitiPost
 date: '2026-12-19T13:36:16-05:00'
-cover: /assets/uploads/edition-2026-12-19-e2.webp
-cover_alt: Dokiman ekonomik ak kalkilatris senbolik
-cover_credit: Ilistrasyon editoryal orijinal ki fèt ak IA pou AyitiPost — se pa foto dokimantè.
+cover: /assets/uploads/photo-2026-12-19-e2.webp
+cover_alt: "Syèj Fon Monetè Entènasyonal Washington, mas 2026"
+cover_credit: "Foto kontèks : Syèj Fon Monetè Entènasyonal Washington, mas 2026. — APK / Wikimedia Commons, CC BY 4.0 (fòma WebP, foto redimansyone)."
+cover_source: "https://commons.wikimedia.org/wiki/File:International_Monetary_Fund_headquarters.jpg"
+cover_license_url: "https://creativecommons.org/licenses/by/4.0"
 sources:
 - https://www.elibrary.imf.org/view/journals/002/2026/297/002.2026.issue-297-en.xml
 - https://www.cananews.com/imf-and-haiti-reach-agreement-on-smp/

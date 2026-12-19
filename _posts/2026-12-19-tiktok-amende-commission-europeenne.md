@@ -9,9 +9,11 @@ article_type: news
 translation_key: tiktok-amende-commission-europeenne
 author: Rédaction AyitiPost
 date: '2026-12-19T13:36:16-05:00'
-cover: /assets/uploads/edition-2026-12-19-t2.webp
-cover_alt: Téléphone générique et loupe, illustration
-cover_credit: Illustration éditoriale originale générée par IA pour AyitiPost — image non documentaire.
+cover: /assets/uploads/photo-2026-12-19-t2.webp
+cover_alt: "Application TikTok sur un smartphone, juillet 2020"
+cover_credit: "Photo d’archives : Application TikTok sur un smartphone, juillet 2020. — Solen Feyissa / Wikimedia Commons, CC BY-SA 2.0 (format WebP, image redimensionnée)."
+cover_source: "https://commons.wikimedia.org/wiki/File:TikTok_app.jpg"
+cover_license_url: "https://creativecommons.org/licenses/by-sa/2.0"
 sources:
 - https://digital-strategy.ec.europa.eu/en/news/commission-fines-tiktok-eur191-billion-breaching-digital-services-act
 - https://www.nampa.org/text/23092949

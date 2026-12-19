@@ -9,9 +9,11 @@ article_type: opinion
 translation_key: opinion-artisans-patrimoine
 author: Redaksyon AyitiPost
 date: '2026-12-19T13:36:16-05:00'
-cover: /assets/uploads/edition-2026-12-19-o3.webp
-cover_alt: Atizana ak kaye kont senbolik
-cover_credit: Ilistrasyon editoryal orijinal ki fèt ak IA pou AyitiPost — se pa foto dokimantè.
+cover: /assets/uploads/photo-2026-12-19-o3.webp
+cover_alt: "Mache atizanal Labadi, novanm 2018"
+cover_credit: "Foto achiv : Mache atizanal Labadi, novanm 2018. — Thank You (23 Millions+) views / Wikimedia Commons, CC BY 2.0 (fòma WebP, foto redimansyone)."
+cover_source: "https://commons.wikimedia.org/wiki/File:Artisan_Market_Place_-_50833235238.jpg"
+cover_license_url: "https://creativecommons.org/licenses/by/2.0"
 sources:
 - https://ich.unesco.org/en/experiences/cut-metal-craft-haiti
 - https://apnews.com/article/ff64630900e1ce275c622d90f6377bcc

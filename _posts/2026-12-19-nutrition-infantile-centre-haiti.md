@@ -9,9 +9,10 @@ article_type: analysis
 translation_key: nutrition-infantile-centre-haiti
 author: Rédaction AyitiPost
 date: '2026-12-19T13:36:16-05:00'
-cover: /assets/uploads/edition-2026-12-19-s3.webp
-cover_alt: Repas et ruban de mesure, illustration
-cover_credit: Illustration éditoriale originale générée par IA pour AyitiPost — image non documentaire.
+cover: /assets/uploads/photo-2026-12-19-s3.webp
+cover_alt: "Sacs de denrées alimentaires préparés pour leur distribution à Port-au-Prince, janvier 2010 (pas le programme du Centre décrit en 2026)"
+cover_credit: "Photo d’archives : Sacs de denrées alimentaires préparés pour leur distribution à Port-au-Prince, janvier 2010 (pas le programme du Centre décrit en 2026). — R. Gustafson / USAID / Wikimedia Commons, Domaine public (format WebP, image redimensionnée)."
+cover_source: "https://commons.wikimedia.org/wiki/File:Food_Aid_Loaded_for_Distribution_(4322712372).jpg"
 sources:
 - https://www.globalissues.org/news/2026/12/13/44841
 - https://www.unicef.org/press-releases/over-quarter-million-children-facing-acute-malnutrition-haiti-amid-ongoing-violence

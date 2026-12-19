@@ -9,9 +9,11 @@ article_type: news
 translation_key: haiti-terre-dieux-arts-unesco
 author: Rédaction AyitiPost
 date: '2026-12-19T13:36:16-05:00'
-cover: /assets/uploads/edition-2026-12-19-c2.webp
-cover_alt: Galerie de créations imaginaires, illustration
-cover_credit: Illustration éditoriale originale générée par IA pour AyitiPost — image non documentaire.
+cover: /assets/uploads/photo-2026-12-19-c2.webp
+cover_alt: "Siège de l’UNESCO à Paris, juillet 2008 (pas l’exposition de 2026)"
+cover_credit: "Photo d’archives : Siège de l’UNESCO à Paris, juillet 2008 (pas l’exposition de 2026). — Christopher Lancaster / Wikimedia Commons, CC BY-SA 2.0 (format WebP, image redimensionnée)."
+cover_source: "https://commons.wikimedia.org/wiki/File:Paris_20080731_-_UNESCO.jpg"
+cover_license_url: "https://creativecommons.org/licenses/by-sa/2.0"
 sources:
 - https://www.unesco.org/en/event/haiti-land-gods-and-arts
 - https://www.lenouvelliste.com/en/article/274687/haiti-presents-the-exhibition-haiti-land-of-gods-and-arts-in-paris

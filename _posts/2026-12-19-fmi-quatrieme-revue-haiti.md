@@ -9,9 +9,11 @@ article_type: news
 translation_key: fmi-quatrieme-revue-haiti
 author: Rédaction AyitiPost
 date: '2026-12-19T13:36:16-05:00'
-cover: /assets/uploads/edition-2026-12-19-e2.webp
-cover_alt: Documents économiques et calculatrice symboliques
-cover_credit: Illustration éditoriale originale générée par IA pour AyitiPost — image non documentaire.
+cover: /assets/uploads/photo-2026-12-19-e2.webp
+cover_alt: "Siège du Fonds monétaire international à Washington, mars 2026"
+cover_credit: "Photo de contexte : Siège du Fonds monétaire international à Washington, mars 2026. — APK / Wikimedia Commons, CC BY 4.0 (format WebP, image redimensionnée)."
+cover_source: "https://commons.wikimedia.org/wiki/File:International_Monetary_Fund_headquarters.jpg"
+cover_license_url: "https://creativecommons.org/licenses/by/4.0"
 sources:
 - https://www.elibrary.imf.org/view/journals/002/2026/297/002.2026.issue-297-en.xml
 - https://www.cananews.com/imf-and-haiti-reach-agreement-on-smp/

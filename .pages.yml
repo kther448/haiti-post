@@ -93,6 +93,8 @@ content:
       - { name: cover, label: Image principale, type: image }
       - { name: cover_alt, label: Description accessible de la photo, type: string }
       - { name: cover_credit, label: Crédit et licence de la photo, type: string }
+      - { name: cover_source, label: URL de la source originale de la photo, type: string }
+      - { name: cover_license_url, label: URL de la licence photo, type: string }
       - name: gallery
         label: Galerie de photos
         type: image

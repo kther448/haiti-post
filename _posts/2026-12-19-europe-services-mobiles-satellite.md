@@ -9,9 +9,11 @@ article_type: news
 translation_key: europe-services-mobiles-satellite
 author: Rédaction AyitiPost
 date: '2026-12-19T13:36:16-05:00'
-cover: /assets/uploads/edition-2026-12-19-t3.webp
-cover_alt: Satellite et antenne dans une illustration conceptuelle
-cover_credit: Illustration éditoriale originale générée par IA pour AyitiPost — image non documentaire.
+cover: /assets/uploads/photo-2026-12-19-t3.webp
+cover_alt: "Antennes de la station terrestre d’Awarua, Nouvelle-Zélande, juillet 2019"
+cover_credit: "Photo d’archives : Antennes de la station terrestre d’Awarua, Nouvelle-Zélande, juillet 2019. — Satopsnz / Wikimedia Commons, CC BY-SA 4.0 (format WebP, image redimensionnée)."
+cover_source: "https://commons.wikimedia.org/wiki/File:Antennas_at_Awarua_Satellite_Ground_Station.jpg"
+cover_license_url: "https://creativecommons.org/licenses/by-sa/4.0"
 sources:
 - https://www.consilium.europa.eu/en/press/press-releases/2026/12/01/mobile-satellite-services-council-position-further-strengthens-eu-connectivity-and-security/
 - https://data.consilium.europa.eu/doc/document/ST-16710-2026-INIT/en/pdf#page=1
