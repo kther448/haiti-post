@@ -1,0 +1,44 @@
+[
+  {
+    "slug": "au-dela-du-candidat",
+    "label": "Au-delà du candidat",
+    "label_ht": "Pi lwen pase kandida a",
+    "description": "Portraits et entretiens pour mieux comprendre les candidats, leur parcours et leurs propositions.",
+    "description_ht": "Pòtrè ak entèvyou pou pi byen konprann kandida yo, pakou yo ak pwopozisyon yo."
+  },
+  {
+    "slug": "flash",
+    "label": "AyitiPost Flash",
+    "label_ht": "AyitiPost Flash",
+    "description": "Les informations essentielles, vérifiées et présentées avec concision.",
+    "description_ht": "Enfòmasyon enpòtan yo, verifye epi prezante yon fason kout."
+  },
+  {
+    "slug": "decryptage",
+    "label": "AyitiPost Décryptage",
+    "label_ht": "AyitiPost Dekriptaj",
+    "description": "Contexte, explications et analyses pour comprendre les enjeux derrière l’actualité.",
+    "description_ht": "Kontèks, esplikasyon ak analiz pou konprann sa ki dèyè aktyalite a."
+  },
+  {
+    "slug": "interview",
+    "label": "AyitiPost Interview",
+    "label_ht": "AyitiPost Entèvyou",
+    "description": "Entretiens avec des personnalités, experts et acteurs de la société.",
+    "description_ht": "Entèvyou ak pèsonalite, ekspè ak aktè nan sosyete a."
+  },
+  {
+    "slug": "economie",
+    "label": "AyitiPost Économie",
+    "label_ht": "AyitiPost Ekonomi",
+    "description": "Entreprises, finances publiques, marchés et développement économique.",
+    "description_ht": "Antrepriz, finans piblik, mache ak devlopman ekonomik."
+  },
+  {
+    "slug": "verification",
+    "label": "AyitiPost Vérification",
+    "label_ht": "AyitiPost Verifikasyon",
+    "description": "Vérification de faits et explication des informations douteuses, avec sources.",
+    "description_ht": "Verifikasyon reyalite ak esplikasyon enfòmasyon ki gen dout, avèk sous yo."
+  }
+]

@@ -1,0 +1,9 @@
+---
+layout: default
+lang: ht
+title: "Pi lwen pase kandida a"
+programme: au-dela-du-candidat
+permalink: /ht/programmes/au-dela-du-candidat/
+---
+{% assign programme = site.data.programmes | where: 'slug', page.programme | first %}{% assign articles = site.posts | where: 'published', true | where: 'programme', page.programme | where: 'lang', page.lang %}
+<div class="wrap"><section class="listing"><a class="back" href="{{ '/ht/programmes/' | relative_url }}">‹ Pwogram yo</a><h1>{{ page.title | escape }}</h1><p class="dek">{{ programme.description_ht | escape }}</p>{% if articles.size > 0 %}<div class="listing-grid">{% for p in articles limit: 6 %}{% include card.html post=p %}{% endfor %}</div>{% endif %}{% include news-list.html posts=articles %}</section></div>

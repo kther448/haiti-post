@@ -1,0 +1,6 @@
+---
+layout: null
+permalink: /news-sitemap.xml
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">{% if site.data.settings.launch_ready == true %}{% assign now = site.time | date: '%s' | plus: 0 %}{% assign cutoff = now | minus: 172800 %}{% assign articles = site.posts | where: 'published', true %}{% assign count = 0 %}{% for p in articles %}{% assign stamp = p.date | date: '%s' | plus: 0 %}{% if stamp >= cutoff and stamp <= now and p.article_type != 'sponsored' and p.noindex != true and count < 1000 %}<url><loc>{{ p.url | absolute_url | xml_escape }}</loc><news:news><news:publication><news:name>AyitiPost</news:name><news:language>{{ p.lang | default: 'fr' | xml_escape }}</news:language></news:publication><news:publication_date>{{ p.date | date_to_xmlschema }}</news:publication_date><news:title>{{ p.title | xml_escape }}</news:title></news:news></url>{% assign count = count | plus: 1 %}{% endif %}{% endfor %}{% endif %}</urlset>

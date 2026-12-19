@@ -7,6 +7,7 @@
       {% if cfg.instagram contains 'https://' %}<a href="{{ cfg.instagram | escape }}" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="4.6"/><circle cx="12" cy="12" r="3.8"/><circle cx="17.3" cy="6.8" r=".9" fill="currentColor" stroke="none"/></svg></a>{% endif %}
       {% if cfg.x contains 'https://' %}<a href="{{ cfg.x | escape }}" target="_blank" rel="noopener noreferrer" aria-label="X"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.3 3.5h3L13.8 11l7.6 9.5h-6l-4.7-6.1-5.4 6.1h-3l7-8-7.3-9h6.2l4.3 5.7 4.8-5.7zM16.4 18.8H18L7.3 5.1H5.6z"/></svg></a>{% endif %}
       {% if cfg.tiktok contains 'https://' %}<a href="{{ cfg.tiktok | escape }}" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14.2 3h3c.2 2.2 1.5 3.6 3.8 4v3a8.5 8.5 0 0 1-3.8-1.2v6.3a6 6 0 1 1-6-6v3.1a3 3 0 1 0 3 3V3z"/></svg></a>{% endif %}
+    {% if cfg.whatsapp_channel_url contains 'https://whatsapp.com/channel/' %}<a href="{{ cfg.whatsapp_channel_url | escape }}" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">WA</a>{% endif %}
     </nav>
   </div>
   <nav class="footer-compact-links" aria-label="Informations et services">
@@ -21,6 +22,7 @@
       <a href="{{ '/confidentialite/' | relative_url }}">Confidentialité</a>
       <a href="{{ '/conditions/' | relative_url }}">Conditions</a>
       <a href="{{ '/contact/' | relative_url }}#corrections">Corrections</a>
+      <a href="{{ '/charte-editoriale/' | relative_url }}">Charte éditoriale</a><a href="{{ '/programmes/' | relative_url }}">Programmes</a><a href="{{ '/archives/' | relative_url }}">Archives</a>
   </nav>
   <small class="footer-copyright">© {{ site.time | date: "%Y" }} AyitiPost. Tous droits réservés.</small>
 </div></footer>

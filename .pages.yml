@@ -43,6 +43,41 @@ content:
             - { name: sport, label: "Sport" }
             - { name: technologie, label: "Technologie" }
             - { name: opinions, label: "Opinions" }
+      - name: lang
+        label: Langue
+        type: select
+        required: true
+        default: fr
+        options:
+          values:
+            - { name: fr, label: "Français" }
+            - { name: ht, label: "Kreyòl ayisyen" }
+      - name: programme
+        label: Programme
+        type: select
+        options:
+          values:
+            - { name: "", label: "Aucun" }
+            - { name: au-dela-du-candidat, label: "Au-delà du candidat" }
+            - { name: flash, label: "AyitiPost Flash" }
+            - { name: decryptage, label: "AyitiPost Décryptage" }
+            - { name: interview, label: "AyitiPost Interview" }
+            - { name: economie, label: "AyitiPost Économie" }
+            - { name: verification, label: "AyitiPost Vérification" }
+      - name: article_type
+        label: Format
+        type: select
+        default: news
+        options:
+          values:
+            - { name: news, label: "Actualité" }
+            - { name: analysis, label: "Analyse" }
+            - { name: interview, label: "Entretien" }
+            - { name: opinion, label: "Opinion" }
+            - { name: factcheck, label: "Vérification" }
+            - { name: sponsored, label: "Contenu sponsorisé" }
+      - { name: translation_key, label: Identifiant commun aux traductions, type: string }
+      - { name: correction_note, label: Note de correction ou clarification, type: text }
       - { name: author, label: Journaliste, type: string, required: true }
       - name: date
         label: Date de publication
@@ -91,6 +126,7 @@ content:
       - { name: name, label: Nom complet, type: string, required: true }
       - { name: role, label: Fonction, type: string }
       - { name: bio, label: Biographie, type: text }
+      - { name: bio_ht, label: Biyografi an kreyòl, type: text }
       - { name: photo, label: Portrait, type: image }
   - name: settings
     label: Paramètres du site
@@ -112,6 +148,7 @@ content:
       - { name: x, label: X, type: string }
       - { name: tiktok, label: TikTok, type: string }
       - { name: analytics_token, label: Jeton public Cloudflare Web Analytics, type: string }
+      - { name: whatsapp_channel_url, label: URL officielle de la chaîne WhatsApp, type: string }
       - { name: announcement, label: Annonce de la rédaction, type: text }
       - { name: advertising_note, label: Informations annonceurs, type: text }
 settings:

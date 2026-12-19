@@ -1,0 +1,7 @@
+---
+layout: default
+lang: ht
+title: "Kontak"
+permalink: /ht/contact/
+---
+<div class="wrap"><section class="service"><a class="back" href="{{ '/ht/' | relative_url }}">‹ Akèy</a><h1>Kontak</h1>{% assign cfg = site.data.settings %}<p>Kontakte redaksyon an pou pwopoze yon sijè, voye enfòmasyon oswa mande yon koreksyon.</p><h2>Kontak jeneral</h2>{% if cfg.contact_email != blank %}<p><a href="mailto:{{ cfg.contact_email | escape }}">{{ cfg.contact_email | escape }}</a></p>{% else %}<div class="notice-box">Adrès ofisyèl la poko konfigire.</div>{% endif %}<h2 id="soumettre">Soumèt yon enfòmasyon</h2><p>Voye sèlman enfòmasyon oswa imaj ou gen dwa pataje. Redaksyon an ap verifye yo anvan piblikasyon. Pa voye dokiman konfidansyèl, modpas oswa done sansib nan yon chanèl ki pa sekirize.</p>{% if cfg.submission_url contains 'https://' %}<a class="solid" href="{{ cfg.submission_url | escape }}" target="_blank" rel="noopener noreferrer">Louvri fòm nan</a>{% elsif cfg.contact_email != blank %}<a class="solid" href="mailto:{{ cfg.contact_email | escape }}?subject=Soum%C3%A8t%20enf%C3%B2masyon%20AyitiPost">Voye pwopozisyon an pa imèl</a>{% endif %}<h2 id="corrections">Siyale yon erè oswa mande dwa pou reponn</h2><p>Bay lyen atik la, erè ou remake a ak sous pou verifye li si sa posib.</p>{% if cfg.contact_email != blank %}<a class="solid" id="correctionLink" href="mailto:{{ cfg.contact_email | escape }}?subject=Koreksyon%20AyitiPost">Voye yon koreksyon</a>{% endif %}</section></div>

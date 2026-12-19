@@ -1,0 +1,7 @@
+---
+layout: default
+lang: ht
+title: Videyo
+permalink: /ht/videos/
+---
+{% assign videos = site.posts | where: 'published', true | where: 'lang', 'ht' | where_exp: "p", "p.youtube_id != nil" | where_exp: "p", "p.youtube_id != ''" %}<div class="wrap"><section class="listing"><h1>Videyo</h1>{% if videos.size > 0 %}<div class="listing-grid">{% for p in videos %}<article>{% include video.html post=p %}<h3><a href="{{ p.url | relative_url }}">{{ p.title | escape }}</a></h3></article>{% endfor %}</div>{% else %}<div class="empty-state">Pa gen videyo ki pibliye pou kounye a.</div>{% endif %}</section></div>

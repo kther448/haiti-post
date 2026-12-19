@@ -14,5 +14,14 @@ Site Jekyll sur GitHub Pages. Les articles publiés sont des fichiers Markdown s
 
 Les fichiers du site sont servis à partir de `main` par GitHub Pages. Pour un domaine personnalisé, mettre à jour url/baseurl dans `_config.yml` après sa configuration. Les anciennes pages de démonstration ne sont pas des articles publiés et renvoient vers les dernières nouvelles.
 
+## Édition bilingue et programmes
+La navigation française est à la racine, l’édition kreyòl est sous /ht/. Chaque article doit indiquer `lang: fr` ou `lang: ht`. Deux versions traduites peuvent partager une `translation_key` unique ; seules les translations réellement publiées sont liées. Le champ `programme` rattache l’article à une série ; le champ `article_type` distingue actualité, opinion, analyse, entretien, vérification et contenu sponsorisé. La note de correction est visible sur l’article.
+
+Le sitemap d’actualités /news-sitemap.xml est limité aux articles admissibles des 48 dernières heures à la date de construction. Un nouveau build est nécessaire pour actualiser cette fenêtre. Le RSS kreyòl est à /ht/feed.xml.
+
+Le préparateur local /studio/ ne stocke pas les brouillons sur le serveur et ne permet pas de publication. Les exports ont `published: false` et doivent être transférés de manière sûre au responsable. N’utilisez pas le dépôt public pour des brouillons confidentiels. Pour publier, validez le contenu et utilisez Pages CMS/GitHub. Les dates futures ne suffisent pas à programmer un déploiement : un nouveau build reste nécessaire.
+
+L’e-mail officiel communiqué est info@ayiti-post.com. Vérifier la réception avant lancement. La newsletter, l’analytics, le direct, le canal WhatsApp officiel et le formulaire sécurisé nécessitent leurs propres services et URLs. Les documents juridiques sont provisoires. Ne pas activer `launch_ready` avant validation de la rédaction et publication des premiers articles.
+
 ## Contrôles après activation
 Vérifier un brouillon non publié, puis un article approuvé avec image et vidéo; contrôler la navigation, la recherche, le partage, le sitemap, le RSS et les affichages mobile/desktop. Les formulaires, comptes et statistiques ne sont pas actifs sans configuration externe.

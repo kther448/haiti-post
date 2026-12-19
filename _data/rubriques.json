@@ -1,38 +1,47 @@
 [
   {
     "slug": "haiti",
-    "label": "Haïti"
+    "label": "Haïti",
+    "label_ht": "Ayiti"
   },
   {
     "slug": "monde",
-    "label": "Le monde"
+    "label": "Le monde",
+    "label_ht": "Lemonn"
   },
   {
     "slug": "politique",
-    "label": "Politique"
+    "label": "Politique",
+    "label_ht": "Politik"
   },
   {
     "slug": "societe",
-    "label": "Société"
+    "label": "Société",
+    "label_ht": "Sosyete"
   },
   {
     "slug": "economie",
-    "label": "Économie"
+    "label": "Économie",
+    "label_ht": "Ekonomi"
   },
   {
     "slug": "culture",
-    "label": "Culture"
+    "label": "Culture",
+    "label_ht": "Kilti"
   },
   {
     "slug": "sport",
-    "label": "Sport"
+    "label": "Sport",
+    "label_ht": "Espò"
   },
   {
     "slug": "technologie",
-    "label": "Technologie"
+    "label": "Technologie",
+    "label_ht": "Teknoloji"
   },
   {
     "slug": "opinions",
-    "label": "Opinions"
+    "label": "Opinions",
+    "label_ht": "Opinyon"
   }
 ]

@@ -1,0 +1,7 @@
+---
+layout: default
+lang: ht
+title: "Bilten nouvèl"
+permalink: /ht/newsletter/
+---
+<div class="wrap"><section class="service"><a class="back" href="{{ '/ht/' | relative_url }}">‹ Akèy</a><h1>Bilten nouvèl</h1><p>Resevwa yon seleksyon nan gwo nouvèl AyitiPost yo pa imèl.</p>{% if site.data.settings.newsletter_url contains 'https://' %}<a class="solid" href="{{ site.data.settings.newsletter_url | escape }}" target="_blank" rel="noopener noreferrer">Enskri nan bilten nouvèl la</a><p>Ou pral ale sou sèvis abònman an. Li kondisyon ak règleman konfidansyalite li.</p>{% else %}<div class="notice-box">Enskripsyon yo poko ouvri. Paj sa a pa kolekte imèl.</div><p>Ou kapab swiv piblikasyon nou yo avèk lektè RSS ou.</p><a class="solid" href="{{ '/ht/feed.xml' | relative_url }}">Fil RSS AyitiPost</a>{% endif %}</section></div>

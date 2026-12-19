@@ -1,0 +1,7 @@
+---
+layout: default
+lang: ht
+title: Dènye nouvèl
+permalink: /ht/dernieres-nouvelles/
+---
+{% assign posts = site.posts | where: 'published', true | where: 'lang', 'ht' %}<div class="wrap"><section class="listing"><h1>Dènye nouvèl</h1>{% include news-list.html posts=posts %}</section></div>

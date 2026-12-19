@@ -2,7 +2,7 @@
 layout: default
 permalink: /
 ---
-{% assign posts = site.posts | where: 'published', true %}
+{% assign posts = site.posts | where: 'published', true | where: 'lang', 'fr' %}
 {% assign lead = posts | where: 'featured', true | first %}{% unless lead %}{% assign lead = posts | first %}{% endunless %}
 {% assign breaking = posts | where: 'breaking', true %}{% assign picks = posts | where: 'editor_pick', true %}{% assign popular = posts | where_exp: "p", "p.popular_rank > 0" | sort: 'popular_rank' %}{% assign videos = posts | where_exp: "p", "p.youtube_id != nil" | where_exp: "p", "p.youtube_id != ''" %}
 <div class="wrap">
@@ -17,5 +17,5 @@ permalink: /
 {% if videos.size > 0 %}
 <section class="wide"><div class="wide-head"><h2>AyitiPost Vidéos</h2><a href="{{ '/videos/' | relative_url }}">Toutes les vidéos ›</a></div><div class="cards">{% for p in videos limit: 4 %}<article>{% include video.html post=p %}<h3><a class="video-link" href="{{ p.url | relative_url }}">{{ p.title | escape }}</a></h3></article>{% endfor %}</div></section>
 {% endif %}
-<section class="wide"><div class="wide-head"><h2>Dernières publications</h2><a href="{{ '/dernieres-nouvelles/' | relative_url }}">Tout voir ›</a></div>{% include news-list.html posts=posts %}</section></div>
+<section class="wide"><div class="wide-head"><h2>Programmes</h2><a href="{{ '/programmes/' | relative_url }}">Tous les programmes ›</a></div>{% include programmes-grid.html %}</section><section class="wide"><div class="wide-head"><h2>Dernières publications</h2><a href="{{ '/dernieres-nouvelles/' | relative_url }}">Tout voir ›</a></div>{% include news-list.html posts=posts %}</section></div>
 

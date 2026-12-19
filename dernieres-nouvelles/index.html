@@ -3,4 +3,4 @@ layout: default
 title: Dernières nouvelles
 permalink: /dernieres-nouvelles/
 ---
-{% assign posts = site.posts | where: 'published', true %}<div class="wrap"><section class="listing"><h1>Dernières nouvelles</h1>{% include news-list.html posts=posts %}</section></div>
+{% assign posts = site.posts | where: 'published', true | where: 'lang', 'fr' %}<div class="wrap"><section class="listing"><h1>Dernières nouvelles</h1>{% include news-list.html posts=posts %}</section></div>

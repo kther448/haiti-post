@@ -1,6 +1,6 @@
 {
   "launch_ready": false,
-  "contact_email": "",
+  "contact_email": "info@ayiti-post.com",
   "submission_url": "",
   "newsletter_url": "",
   "live_url": "",
@@ -10,5 +10,7 @@
   "tiktok": "https://www.tiktok.com/@ayitipost",
   "analytics_token": "",
   "announcement": "",
-  "advertising_note": ""
+  "advertising_note": "",
+  "whatsapp_channel_url": "",
+  "enable_local_studio": true
 }

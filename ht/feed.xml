@@ -1,0 +1,6 @@
+---
+layout: null
+permalink: /ht/feed.xml
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel><title>AyitiPost</title><link>{{ '/ht/' | absolute_url | xml_escape }}</link><description>Nouvèl sou Ayiti ak lemonn.</description><language>ht</language>{% assign posts = site.posts | where: 'published', true | where: 'lang', 'ht' %}{% for p in posts limit: 30 %}<item><title>{{ p.title | xml_escape }}</title><link>{{ p.url | absolute_url | xml_escape }}</link><guid>{{ p.url | absolute_url | xml_escape }}</guid><pubDate>{{ p.date | date_to_rfc822 }}</pubDate><description>{{ p.summary | default: '' | xml_escape }}</description></item>{% endfor %}</channel></rss>

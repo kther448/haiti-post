@@ -1,0 +1,7 @@
+---
+layout: default
+lang: fr
+title: "Archives"
+permalink: /archives/
+---
+<div class="wrap"><section class="listing"><h1>Archives</h1><form id="archiveForm" class="archive-form" action="/archives/" method="get"><label class="wide-field">Mot-clé<input type="search" name="q" maxlength="200"></label><label>Rubrique<select name="rubrique"><option value="">Toutes</option>{% for r in site.data.rubriques %}<option value="{{ r.slug | escape }}">{{ r.label | escape }}</option>{% endfor %}</select></label><label>Programme<select name="programme"><option value="">Toutes</option>{% for p in site.data.programmes %}<option value="{{ p.slug | escape }}">{{ p.label | escape }}</option>{% endfor %}</select></label><label>Du<input type="date" name="from"></label><label>Au<input type="date" name="to"></label><div class="studio-actions wide-field"><button class="solid" type="submit">Rechercher</button><a class="outlined-button" href="/archives/">Réinitialiser</a></div></form><p class="search-status" role="status" id="archiveStatus"></p><ul class="news-list" id="archiveResults"></ul><button type="button" class="loadmore" id="archiveMore" hidden>Voir plus</button><noscript>Activez JavaScript pour utiliser les filtres.</noscript></section></div>

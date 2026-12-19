@@ -1,0 +1,7 @@
+---
+layout: default
+lang: ht
+title: "Redaksyon an"
+permalink: /ht/equipe/
+---
+<div class="wrap"><section class="service"><a class="back" href="{{ '/ht/' | relative_url }}">‹ Akèy</a><h1>Redaksyon an</h1>{% if site.data.auteurs.size > 0 %}{% for a in site.data.auteurs %}<section class="author-profile" id="{{ a.name | slugify }}">{% if a.photo %}<img src="{{ a.photo | relative_url }}" alt="" loading="lazy">{% endif %}<div><h2>{{ a.name | escape }}</h2>{% if a.role %}<p><strong>{{ a.role | escape }}</strong></p>{% endif %}<p>{{ a.bio_ht | default: a.bio | escape | newline_to_br }}</p>{% assign work = site.posts | where: 'published', true | where: 'author', a.name | where: 'lang', 'ht' %}{% if work.size > 0 %}<ul>{% for p in work limit: 5 %}<li><a href="{{ p.url | relative_url }}">{{ p.title | escape }}</a></li>{% endfor %}</ul>{% endif %}</div></section>{% endfor %}{% else %}<div class="notice-box">Pwofil manm redaksyon yo ap parèt apre validasyon.</div>{% endif %}<p><a href="{{ '/ht/redaction/' | relative_url }}">Ale nan espas redaksyon an</a></p></section></div>
