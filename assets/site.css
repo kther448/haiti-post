@@ -325,3 +325,5 @@ body{background:var(--paper)}
 
 /* Keep the current date visible on mobile without horizontal scrolling. */
 @media(max-width:900px){.subnav .wrap{flex-wrap:wrap;justify-content:flex-start;gap:0;overflow-x:visible;white-space:normal;padding-top:8px}.subnav .date{display:block;flex:0 0 100%;margin:6px 0 0;padding:7px 0;border-top:1px solid var(--line);font-size:11px;white-space:normal}}
+
+.news-utilities{display:flex;justify-content:flex-end;align-items:center;gap:0;width:min(calc(100% - 48px),var(--max));margin:auto;padding:7px 0;border-top:1px solid var(--line);font-size:11px;color:var(--muted);font-variant-numeric:tabular-nums}.news-utilities span{padding:0 12px;border-right:1px solid var(--line);white-space:nowrap}.news-utilities span:last-child{border:0;padding-right:0}.news-utilities b{color:var(--ink)}@media(max-width:700px){.news-utilities{width:calc(100% - 28px);justify-content:space-between;font-size:10px;flex-wrap:wrap;row-gap:5px}.news-utilities span{padding:0 6px}.news-utilities span:first-child{padding-left:0}}
