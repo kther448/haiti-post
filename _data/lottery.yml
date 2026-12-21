@@ -1,0 +1,3 @@
+# Only verified published results. Quote numbers to preserve leading zeros.
+# Each entry: draw, date (YYYY-MM-DD), session, numbers (quoted string), source (official HTTPS URL).
+results: []
