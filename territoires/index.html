@@ -1,0 +1,42 @@
+---
+layout: default
+lang: fr
+title: "Haïti — Territoires"
+permalink: /territoires/
+description: "Explorez les départements, communes et sections communales d’Haïti."
+---
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<style>
+.territory{padding:28px 0 45px}.territory h1{font-size:clamp(30px,5vw,48px);margin:8px 0}.territory .intro{color:var(--muted);max-width:750px}.territory-grid{display:grid;grid-template-columns:minmax(0,2fr) minmax(260px,1fr);gap:20px;margin:20px 0}.territory-map{height:480px;background:#e8eff4;z-index:0;border:1px solid var(--line)}.territory-panel{border:1px solid var(--line);padding:16px;min-width:0}.territory-panel label{display:block;font-weight:700;font-size:13px;margin:12px 0 5px}.territory-panel select,.territory-panel input{width:100%;padding:10px;border:1px solid #aaa;background:var(--soft);color:var(--ink);font-size:16px}.territory-panel ul{max-height:240px;overflow:auto;padding-left:20px}.territory-panel li{padding:5px 0}.territory small{color:var(--muted)}.territory table{width:100%;border-collapse:collapse}.territory td,.territory th{text-align:left;padding:10px;border-bottom:1px solid var(--line)}@media(max-width:760px){.territory-grid{grid-template-columns:1fr}.territory-map{height:340px}}
+</style>
+<div class="wrap territory"><div class="section-label">Haïti / Géographie</div><h1>Haïti — Territoires</h1><p class="intro">Explorez la carte administrative du pays, ses départements, ses communes et ses sections communales.</p>
+<div class="territory-grid"><div id="territory-map" class="territory-map" aria-label="Carte interactive d’Haïti"></div><div class="territory-panel"><h2>Explorer le territoire</h2><label for="td">Département</label><select id="td"><option value="">Tous les départements</option></select><label for="tc">Commune</label><select id="tc"><option value="">Toutes les communes</option></select><label for="ts">Rechercher une section communale</label><input id="ts" type="search" placeholder="Nom de la section"><p id="tstatus" role="status">Chargement des limites administratives…</p><ul id="tlist"></ul></div></div>
+<h2>Les 10 départements</h2><table><thead><tr><th>Département</th><th>Chef-lieu</th></tr></thead><tbody>
+<tr><td>Artibonite</td><td>Gonaïves</td></tr>
+<tr><td>Centre</td><td>Hinche</td></tr>
+<tr><td>Grande-Anse</td><td>Jérémie</td></tr>
+<tr><td>Nippes</td><td>Miragoâne</td></tr>
+<tr><td>Nord</td><td>Cap-Haïtien</td></tr>
+<tr><td>Nord-Est</td><td>Fort-Liberté</td></tr>
+<tr><td>Nord-Ouest</td><td>Port-de-Paix</td></tr>
+<tr><td>Ouest</td><td>Port-au-Prince</td></tr>
+<tr><td>Sud</td><td>Les Cayes</td></tr>
+<tr><td>Sud-Est</td><td>Jacmel</td></tr>
+</tbody></table><p><a href="/regions/">Retrouvez l’actualité des départements</a></p><p><small>Référence administrative : <a href="https://data.humdata.org/dataset/cod-ab-hti">CNIGS / OCHA – HDX</a>. Les limites affichées proviennent d’un service cartographique public et peuvent ne pas refléter les modifications administratives récentes. Arrondissements et statistiques démographiques : à compléter après vérification.</small></p></div>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script>
+(function(){
+const d=document.getElementById('td'),c=document.getElementById('tc'),s=document.getElementById('ts'),list=document.getElementById('tlist'),status=document.getElementById('tstatus');
+if(!window.L){status.textContent='Carte indisponible. Consultez le tableau ci-dessous.';return;}
+const map=L.map('territory-map',{scrollWheelZoom:false}).setView([19,-72.7],7);
+L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{attribution:'&copy; OpenStreetMap contributors',maxZoom:19}).addTo(map);
+const url='https://services2.arcgis.com/llfadFMmXWfR5SAz/ArcGIS/rest/services/PDIs_par_section_communale/FeatureServer/0/query?where=1%3D1&outFields=ADM1_FR,ADM2_FR,ADM3_FR,ADM1_PCODE,ADM2_PCODE,ADM3_PCODE&outSR=4326&maxAllowableOffset=0.001&f=geojson';
+let rows=[],layer;
+const norm=x=>String(x||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+const name=(p,k)=>p[k]||'Non renseigné';
+function options(el,items,label){el.replaceChildren(new Option(label,''));[...new Set(items)].sort((a,b)=>a.localeCompare(b,'fr')).forEach(x=>el.add(new Option(x,x)));}
+function render(fit){const filtered=rows.filter(f=>(!d.value||f.properties.ADM1_FR===d.value)&&(!c.value||f.properties.ADM2_FR===c.value)&&norm(f.properties.ADM3_FR).includes(norm(s.value)));list.replaceChildren();status.textContent=filtered.length+' entités cartographiques';filtered.slice().sort((a,b)=>name(a.properties,'ADM3_FR').localeCompare(name(b.properties,'ADM3_FR'),'fr')).forEach(f=>{const li=document.createElement('li');li.textContent=name(f.properties,'ADM3_FR')+' — '+name(f.properties,'ADM2_FR');list.append(li);});if(layer)map.removeLayer(layer);layer=L.geoJSON(filtered,{style:f=>({color:'#063a72',weight:0.8,fillColor:'#2874b5',fillOpacity:0.25}),onEachFeature:(f,l)=>{const box=document.createElement('div');['ADM1_FR','ADM2_FR','ADM3_FR','ADM3_PCODE'].forEach(k=>{const p=document.createElement('div');p.textContent=name(f.properties,k);box.append(p);});l.bindPopup(box);}}).addTo(map);if(fit&&layer.getBounds().isValid())map.fitBounds(layer.getBounds(),{padding:[12,12],maxZoom:12});}
+d.addEventListener('change',()=>{options(c,rows.filter(f=>!d.value||f.properties.ADM1_FR===d.value).map(f=>f.properties.ADM2_FR).filter(Boolean),'Toutes les communes');render(true);});c.addEventListener('change',()=>render(true));s.addEventListener('input',()=>render(false));
+fetch(url).then(r=>{if(!r.ok)throw Error();return r.json();}).then(data=>{if(!Array.isArray(data.features)||!data.features.length)throw Error();rows=data.features;options(d,rows.map(f=>f.properties.ADM1_FR).filter(Boolean),'Tous les départements');options(c,rows.map(f=>f.properties.ADM2_FR).filter(Boolean),'Toutes les communes');render(true);}).catch(()=>{status.textContent='Les limites administratives sont temporairement indisponibles. Consultez le tableau ci-dessous.';});
+})();
+</script>
