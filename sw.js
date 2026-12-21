@@ -1,5 +1,5 @@
 'use strict';
-const CACHE='ayitipost-public-v2026-12-19-2';
+const CACHE='ayitipost-public-v2026-12-21-4';
 const OFFLINE='/offline.html';
 const MAX_ENTRIES=90;
 self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE).then(c=>c.addAll([OFFLINE,'/assets/app-icon-192.png'])).then(()=>self.skipWaiting())));
