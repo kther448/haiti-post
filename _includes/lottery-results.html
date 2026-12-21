@@ -1,0 +1,10 @@
+{% assign ht = false %}{% if page.lang == 'ht' %}{% assign ht = true %}{% endif %}
+{% assign results = site.data.lottery.results | sort: 'date' | reverse %}
+{% if results.size > 0 %}
+{% for draw in results %}
+{% if draw.source contains 'https://' and draw.numbers != blank and draw.date != blank %}
+<article class="utility-panel"><h2>{{ draw.draw | escape }}</h2><p class="meta"><time datetime="{{ draw.date | date: '%Y-%m-%d' }}">{{ draw.date | date: '%d/%m/%Y' }}</time> · {{ draw.session | escape }}</p><p class="rate">{{ draw.numbers | escape }}</p><a href="{{ draw.source | escape }}" rel="noopener noreferrer">{% if ht %}Sous ofisyèl{% else %}Source officielle{% endif %} ›</a></article>
+{% endif %}
+{% endfor %}
+{% else %}<p class="empty-state">{% if ht %}Pa gen rezilta verifye ki pibliye pou kounye a.{% else %}Aucun résultat vérifié publié pour le moment.{% endif %}</p>{% endif %}
+<p>{% if ht %}Rezilta yo se enfòmasyon sèlman. AyitiPost pa aksepte paryaj.{% else %}Résultats à titre informatif uniquement. AyitiPost ne prend aucun pari.{% endif %}</p>
