@@ -1,0 +1,7 @@
+---
+layout: default
+lang: es
+title: Últimas noticias
+permalink: /es/dernieres-nouvelles/
+---
+{% assign posts = site.posts | where: 'published', true | where: 'lang', 'es' %}<div class="wrap"><section class="listing"><h1>Últimas noticias</h1>{% include news-list.html posts=posts %}</section></div>
