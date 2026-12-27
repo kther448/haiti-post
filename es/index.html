@@ -1,0 +1,7 @@
+---
+layout: default
+lang: es
+title: "Haití y el mundo"
+permalink: /es/
+---
+<div class="wrap"><section class="listing"><h1>Haití y el mundo</h1><h2>Últimas noticias</h2>{% assign posts = site.posts | where: 'published', true | where: 'lang', 'es' %}{% for p in posts %}<article><h3><a href="{{ p.url | relative_url }}">{{ p.title | escape }}</a></h3><p>{{ p.summary | escape }}</p></article>{% else %}<p>Todavía no hay artículos en español.</p>{% endfor %}</section></div>
