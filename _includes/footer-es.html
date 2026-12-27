@@ -14,17 +14,17 @@
   <nav class="footer-compact-links" aria-label="Información y servicios">
       <a href="{{ '/es/a-propos/' | relative_url }}">Acerca de</a>
       <a href="{{ '/es/equipe/' | relative_url }}">Equipo editorial</a>
-      <a href="{{ '/es/contact/' | relative_url }}">Contact</a>
+      <a href="{{ '/es/contact/' | relative_url }}">Contacto</a>
       <a href="{{ '/es/contact/' | relative_url }}#soumettre">Enviar información</a>
       <a href="{{ '/es/publicite/' | relative_url }}">Publicidad</a>
-      <a href="{{ '/es/newsletter/' | relative_url }}">Newsletter</a>
+      <a href="{{ '/es/newsletter/' | relative_url }}">Boletín</a>
       <a href="{{ '/es/feed.xml' | relative_url }}">RSS</a>
       <a href="{{ '/es/redaction/' | relative_url }}">Redacción</a>
       <a href="{{ '/es/confidentialite/' | relative_url }}">Privacidad</a>
       <a href="{{ '/es/conditions/' | relative_url }}">Condiciones</a>
-      <a href="{{ '/es/contact/' | relative_url }}#corrections">Corrections</a>
+      <a href="{{ '/es/contact/' | relative_url }}#corrections">Correcciones</a>
       <a href="{{ '/es/charte-editoriale/' | relative_url }}">Carta editorial</a><a href="{{ '/es/programmes/' | relative_url }}">Programas</a><a href="{{ '/es/archives/' | relative_url }}">Archivo</a>
-  <a href="/es/services/">Services</a><a href="/es/regions/">Departamentos</a></nav>
+  <a href="/es/services/">Servicios</a><a href="/es/regions/">Departamentos</a></nav>
   <small class="footer-copyright">© {{ site.time | date: "%Y" }} AyitiPost. Todos los derechos reservados.</small>
 </div></footer>
 <dialog id="liveDialog"><h2>AyitiPost en directo</h2>{% if cfg.live_url contains 'https://' %}<p>Vea nuestra transmisión en directo.</p><a class="solid" href="{{ cfg.live_url | escape }}" target="_blank" rel="noopener noreferrer">Ver en directo</a>{% else %}<p>No hay ninguna transmisión en directo disponible.</p>{% endif %}<form method="dialog"><button class="solid">Cerrar</button></form></dialog><div class="toast" id="toast" role="status" hidden></div>
