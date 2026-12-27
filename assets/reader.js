@@ -1,8 +1,8 @@
 'use strict';
 (()=>{
- const ht=document.body.dataset.language==='ht', t=(fr,k)=>ht?k:fr;
+ const t=AP.tr;
  const q=(s)=>document.querySelector(s), all=(s)=>Array.from(document.querySelectorAll(s));
- const themeKey='ayitipost.theme.v1',sizeKey='ayitipost.text.v1',alertKey='ayitipost.alerts.v1',seenKey='ayitipost.seen.'+(ht?'ht':'fr')+'.v1';
+ const themeKey='ayitipost.theme.v1',sizeKey='ayitipost.text.v1',alertKey='ayitipost.alerts.v1',seenKey='ayitipost.seen.'+AP.lang+'.v1';
  const get=k=>{try{return localStorage.getItem(k)}catch{return null}},set=(k,v)=>{try{localStorage.setItem(k,v)}catch{}},remove=k=>{try{localStorage.removeItem(k)}catch{}};
  const status=(selector,text)=>{const e=q(selector);if(e)e.textContent=text};
  const media=window.matchMedia('(prefers-color-scheme: dark)');
@@ -30,7 +30,7 @@
  const listen=q('[data-read-aloud]'),stop=q('[data-stop-reading]');
  if(article&&listen&&stop&&'speechSynthesis' in window&&'SpeechSynthesisUtterance' in window){
   const synth=window.speechSynthesis;let voice=null,queue=[],playing=false,generation=0;
-  function voices(){const langs=ht?['ht','ht-ht']:['fr','fr-fr','fr-ca'];voice=synth.getVoices().find(v=>langs.some(l=>v.lang.toLowerCase()===l||v.lang.toLowerCase().startsWith(l+'-')))||null;listen.hidden=!voice}
+  function voices(){const langs={ht:['ht'],en:['en'],es:['es']}[AP.lang]||['fr'];voice=synth.getVoices().find(v=>langs.some(l=>v.lang.toLowerCase()===l||v.lang.toLowerCase().startsWith(l+'-')))||null;listen.hidden=!voice}
   function reset(){generation++;playing=false;queue=[];synth.cancel();listen.textContent=t('Écouter l’article','Koute atik la');stop.hidden=true}
   function next(id){if(!playing||id!==generation)return;const part=queue.shift();if(!part){reset();return}const u=new SpeechSynthesisUtterance(part);u.lang=voice.lang;u.voice=voice;u.rate=.95;u.onend=()=>next(id);u.onerror=()=>{if(id===generation)reset()};synth.speak(u)}
   listen.addEventListener('click',()=>{if(playing){reset();return}if(!voice)return;const text=[q('.article h1')?.textContent||'',article.innerText||article.textContent].join('. ');queue=text.match(/[^.!?]{1,250}(?:[.!?]|$)|.{1,250}/g)||[];if(!queue.length)return;playing=true;generation++;listen.textContent=t('Arrêter la lecture','Sispann lekti');stop.hidden=false;next(generation)});
@@ -50,7 +50,7 @@
  // Alerts work only while a page is open, explicitly opt-in, no remote subscriber data.
  const alertButton=q('[data-alert-toggle]');let timer=null,checking=false,initialized=false;
  const allowedUrl=s=>typeof s==='string'&&/^\/article\/[0-9]{4}\/[0-9]{2}\/[0-9]{2}\/[a-z0-9-]+\/$/.test(s);
- const lang=ht?'ht':'fr';
+ const lang=AP.lang;
  function updateAlertUi(){if(!alertButton)return;const enabled=get(alertKey)==='yes';alertButton.textContent=enabled?t('Désactiver les alertes','Dezaktive alèt yo'):t('Activer les alertes','Aktive alèt yo');alertButton.setAttribute('aria-pressed',String(enabled))}
  function readSeen(){try{return JSON.parse(get(seenKey)||'[]').filter(x=>typeof x==='string').slice(0,100)}catch{return []}}
  async function poll(){
@@ -85,7 +85,7 @@
  if(install)install.addEventListener('click',async()=>{if(!installEvent)return;try{await installEvent.prompt();await installEvent.userChoice}catch{}installEvent=null;install.hidden=true});
  function offlineStatus(){document.documentElement.classList.toggle('is-offline',!navigator.onLine)}
  offlineStatus();addEventListener('online',offlineStatus);addEventListener('offline',offlineStatus);
- const clear=q('[data-clear-reader]');if(clear)clear.addEventListener('click',async()=>{[themeKey,sizeKey,alertKey,'ayitipost.seen.fr.v1','ayitipost.seen.ht.v1'].forEach(remove);clearInterval(timer);timer=null;applyTheme('light');size=applySize(18);updateAlertUi();
+ const clear=q('[data-clear-reader]');if(clear)clear.addEventListener('click',async()=>{[themeKey,sizeKey,alertKey,'ayitipost.seen.fr.v1','ayitipost.seen.ht.v1','ayitipost.seen.en.v1','ayitipost.seen.es.v1'].forEach(remove);clearInterval(timer);timer=null;applyTheme('light');size=applySize(18);updateAlertUi();
   if('caches' in window)try{for(const key of await caches.keys())if(key.startsWith('ayitipost-public-'))await caches.delete(key)}catch{}
   status('[data-clear-status]',t('Préférences et cache de lecture réinitialisés. Vos favoris sont conservés.','Preferans ak paj offline yo efase. Atik anrejistre ou yo rete.'))
  });

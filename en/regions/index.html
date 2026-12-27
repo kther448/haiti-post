@@ -1,0 +1,7 @@
+---
+layout: default
+lang: en
+title: "Regional news"
+permalink: /en/regions/
+---
+<div class="wrap"><section class="service region-page"><h1>Regional news</h1><p>Choose a department to find the articles about it.</p><p><a href="/en/territoires/" class="solid">Explore the administrative map of Haiti</a></p><div class="region-list" aria-label="Departments"><button type="button" data-region-filter="all" aria-pressed="true">All</button>{% for r in site.data.regions %}<button type="button" data-region-filter="{{ r.slug | escape }}" aria-pressed="false">{{ r.en | escape }}</button>{% endfor %}</div>{% assign localized = site.posts | where: 'published', true | where: 'lang', page.lang %}<div class="regional-results">{% for r in site.data.regions %}{% assign articles = localized | where: 'region', r.slug %}<section class="region-group" data-region="{{ r.slug | escape }}"{% if articles.size == 0 %} hidden data-empty-region="true"{% endif %}><div class="wide-head"><h2>{{ r.en | escape }}</h2></div>{% if articles.size > 0 %}<div class="listing-grid">{% for p in articles %}{% include card.html post=p %}{% endfor %}</div>{% else %}<p>No articles about this department yet.</p>{% endif %}</section>{% endfor %}</div></section></div>

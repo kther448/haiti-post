@@ -1,0 +1,7 @@
+---
+layout: default
+lang: en
+title: "Editorial team"
+permalink: /en/equipe/
+---
+<div class="wrap"><section class="service"><a class="back" href="{{ '/en/' | relative_url }}">‹ Home</a><h1>Editorial team</h1>{% if site.data.auteurs.size > 0 %}{% for a in site.data.auteurs %}<section class="author-profile" id="{{ a.name | slugify }}">{% if a.photo %}<img src="{{ a.photo | relative_url }}" alt="" loading="lazy">{% endif %}<div><h2>{{ a.name | escape }}</h2>{% if a.role %}<p><strong>{{ a.role | escape }}</strong></p>{% endif %}<p>{{ a.bio | escape | newline_to_br }}</p>{% assign work = site.posts | where: 'published', true | where: 'author', a.name %}{% if work.size > 0 %}<p><strong>Latest publications</strong></p><ul>{% for p in work limit: 5 %}<li><a href="{{ p.url | relative_url }}">{{ p.title | escape }}</a></li>{% endfor %}</ul>{% endif %}</div></section>{% endfor %}{% endif %}<section class="collective-author" id="{{ 'AyitiPost Editorial Team' | slugify }}"><h2>AyitiPost Editorial Team</h2><p>Articles signed by the editorial team are the result of collective editorial work. Sources are listed in each publication. To suggest a story, ask a question or request a correction, contact us.</p><a href="mailto:info@ayiti-post.com">info@ayiti-post.com</a><p><a href="/en/charte-editoriale/">Our editorial charter ›</a></p></section><p><a href="{{ '/en/redaction/' | relative_url }}">Go to the newsroom area</a></p></section></div>

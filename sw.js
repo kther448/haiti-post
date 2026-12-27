@@ -1,11 +1,11 @@
 'use strict';
-const CACHE='ayitipost-public-v2026-12-21-4';
+const CACHE='ayitipost-public-v2026-12-27-1';
 const OFFLINE='/offline.html';
 const MAX_ENTRIES=90;
 self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE).then(c=>c.addAll([OFFLINE,'/assets/app-icon-192.png'])).then(()=>self.skipWaiting())));
 self.addEventListener('activate',event=>event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('ayitipost-public-')&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
-const publicPage=p=>p==='/'||p==='/ht/'||/^\/article\/[0-9]{4}\/[0-9]{2}\/[0-9]{2}\/[a-z0-9-]+\/$/.test(p)||/^\/(?:ht\/)?(?:rubrique\/[a-z-]+|dernieres-nouvelles|regions|services)\/$/.test(p);
-const asset=p=>/^\/assets\/(?:uploads\/photo-|app-icon-|ayitipost-|site\.(?:css|js)|reader\.js|theme-init\.js)/.test(p);
+const publicPage=p=>p==='/'||/^\/(?:ht|en|es)\/$/.test(p)||/^\/article\/[0-9]{4}\/[0-9]{2}\/[0-9]{2}\/[a-z0-9-]+\/$/.test(p)||/^\/(?:(?:ht|en|es)\/)?(?:rubrique\/[a-z-]+|dernieres-nouvelles|regions|services)\/$/.test(p);
+const asset=p=>/^\/assets\/(?:uploads\/photo-|app-icon-|ayitipost-|site\.(?:css|js)|reader\.js|i18n\.js|theme-init\.js)/.test(p);
 async function remember(req,res){if(!res.ok||res.type==='opaque')return;const cache=await caches.open(CACHE);await cache.put(req,res);const keys=await cache.keys();for(const k of keys.filter(k=>new URL(k.url).pathname!==OFFLINE).slice(0,Math.max(0,keys.length-MAX_ENTRIES)))await cache.delete(k)}
 self.addEventListener('fetch',event=>{
  const req=event.request,u=new URL(req.url);

@@ -1,0 +1,7 @@
+---
+layout: default
+lang: en
+title: "Elections"
+permalink: /en/elections/
+---
+<div class="wrap reference-home practical"><a href="/en/pratique/">Practical services</a><h1>Elections</h1><p>CEP calendar, based on documents available as of December 21, 2026. Dates are subject to change.</p><div class="practical-grid"><article><h2>December 26, 2026</h2><p>Preliminary list of presidential and parliamentary candidates</p></article><article><h2>December 30, 2026</h2><p>Deadline for local government candidates’ files</p></article><article><h2>July 18, 2027</h2><p>First round of the presidential and legislative elections</p></article><article><h2>October 4, 2027</h2><p>Second round and local elections</p></article><article><h2>October 23, 2027</h2><p>Scheduled publication of final results</p></article></div><h2>Official documents</h2><p><a href="https://cephaiti.ht/wp-content/uploads/2026/12/MODIFICATIONS-CALENDRIER-ELECTORAL.pdf">CEP — Calendar changes (in French)</a></p><p><a href="https://cephaiti.ht/wp-content/uploads/2026/11/NOTE-83-word.pdf">CEP — Electoral deadlines (in French)</a></p><h2>Election news</h2>{% assign electoral_posts = site.posts | where: 'published', true | where: 'lang', 'en' %}<div class="practical-grid">{% for p in electoral_posts %}{% assign headline = p.title | downcase %}{% if headline contains 'elect' or headline contains 'cep' %}<article><h2><a href="{{ p.url | relative_url }}">{{ p.title | escape }}</a></h2><p>{{ p.date | date: '%B %-d, %Y' }}</p></article>{% endif %}{% endfor %}</div></div>

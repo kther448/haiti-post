@@ -3,8 +3,7 @@
 (() => {
   const form=document.getElementById('studioForm');
   if(!form)return;
-  const ht=document.body.dataset.language==='ht';
-  const t=(fr,kreyol)=>ht?kreyol:fr;
+  const t=AP.tr;
   const status=document.getElementById('studioStatus');
   const dateInput=form.elements.namedItem('date');
   const local=new Date(Date.now()-new Date().getTimezoneOffset()*60000);

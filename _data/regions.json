@@ -2,51 +2,71 @@
   {
     "slug": "artibonite",
     "fr": "Artibonite",
-    "ht": "Latibonit"
+    "ht": "Latibonit",
+    "en": "Artibonite",
+    "es": "Artibonito"
   },
   {
     "slug": "centre",
     "fr": "Centre",
-    "ht": "Sant"
+    "ht": "Sant",
+    "en": "Centre",
+    "es": "Centro"
   },
   {
     "slug": "grand-anse",
     "fr": "Grand’Anse",
-    "ht": "Grandans"
+    "ht": "Grandans",
+    "en": "Grand’Anse",
+    "es": "Grand’Anse"
   },
   {
     "slug": "nippes",
     "fr": "Nippes",
-    "ht": "Nip"
+    "ht": "Nip",
+    "en": "Nippes",
+    "es": "Nippes"
   },
   {
     "slug": "nord",
     "fr": "Nord",
-    "ht": "Nò"
+    "ht": "Nò",
+    "en": "North",
+    "es": "Norte"
   },
   {
     "slug": "nord-est",
     "fr": "Nord-Est",
-    "ht": "Nòdès"
+    "ht": "Nòdès",
+    "en": "Northeast",
+    "es": "Noreste"
   },
   {
     "slug": "nord-ouest",
     "fr": "Nord-Ouest",
-    "ht": "Nòdwès"
+    "ht": "Nòdwès",
+    "en": "Northwest",
+    "es": "Noroeste"
   },
   {
     "slug": "ouest",
     "fr": "Ouest",
-    "ht": "Lwès"
+    "ht": "Lwès",
+    "en": "West",
+    "es": "Oeste"
   },
   {
     "slug": "sud",
     "fr": "Sud",
-    "ht": "Sid"
+    "ht": "Sid",
+    "en": "South",
+    "es": "Sur"
   },
   {
     "slug": "sud-est",
     "fr": "Sud-Est",
-    "ht": "Sidès"
+    "ht": "Sidès",
+    "en": "Southeast",
+    "es": "Sureste"
   }
 ]

@@ -52,6 +52,8 @@ content:
           values:
             - { name: fr, label: "Français" }
             - { name: ht, label: "Kreyòl ayisyen" }
+            - { name: en, label: "English" }
+            - { name: es, label: "Español" }
       - name: programme
         label: Programme
         type: select
@@ -169,6 +171,8 @@ content:
       - { name: whatsapp_channel_url, label: URL officielle de la chaîne WhatsApp, type: string }
       - { name: announcement, label: Annonce de la rédaction (FR), type: text }
       - { name: announcement_ht, label: Anons redaksyon an (HT), type: text }
+      - { name: announcement_en, label: Annonce de la rédaction (EN), type: text }
+      - { name: announcement_es, label: Annonce de la rédaction (ES), type: text }
       - { name: google_verification, label: Code public Google Search Console, type: string }
       - { name: publisher_name, label: Nom du média, type: string }
       - { name: media_kit_url, label: URL du kit média PDF (facultatif), type: string }
@@ -195,6 +199,8 @@ content:
           - { name: expires, label: Date limite d’affichage ISO, type: string }
           - { name: fr, label: Résumé français, type: text }
           - { name: ht, label: Résumé kreyòl, type: text }
+          - { name: en, label: Résumé anglais, type: text }
+          - { name: es, label: Résumé espagnol, type: text }
           - { name: source, label: Source officielle, type: string }
 settings:
   content:

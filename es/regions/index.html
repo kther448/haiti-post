@@ -1,0 +1,7 @@
+---
+layout: default
+lang: es
+title: "Noticias departamentales"
+permalink: /es/regions/
+---
+<div class="wrap"><section class="service region-page"><h1>Noticias departamentales</h1><p>Elija un departamento para encontrar los artículos dedicados a su actualidad.</p><p><a href="/es/territoires/" class="solid">Explorar el mapa administrativo de Haití</a></p><div class="region-list" aria-label="Departamentos"><button type="button" data-region-filter="all" aria-pressed="true">Todos</button>{% for r in site.data.regions %}<button type="button" data-region-filter="{{ r.slug | escape }}" aria-pressed="false">{{ r.es | escape }}</button>{% endfor %}</div>{% assign localized = site.posts | where: 'published', true | where: 'lang', page.lang %}<div class="regional-results">{% for r in site.data.regions %}{% assign articles = localized | where: 'region', r.slug %}<section class="region-group" data-region="{{ r.slug | escape }}"{% if articles.size == 0 %} hidden data-empty-region="true"{% endif %}><div class="wide-head"><h2>{{ r.es | escape }}</h2></div>{% if articles.size > 0 %}<div class="listing-grid">{% for p in articles %}{% include card.html post=p %}{% endfor %}</div>{% else %}<p>Todavía no hay artículos dedicados a este departamento.</p>{% endif %}</section>{% endfor %}</div></section></div>

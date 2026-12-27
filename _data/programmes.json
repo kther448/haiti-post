@@ -4,41 +4,65 @@
     "label": "Au-delà du candidat",
     "label_ht": "Pi lwen pase kandida a",
     "description": "Portraits et entretiens pour mieux comprendre les candidats, leur parcours et leurs propositions.",
-    "description_ht": "Pòtrè ak entèvyou pou pi byen konprann kandida yo, pakou yo ak pwopozisyon yo."
+    "description_ht": "Pòtrè ak entèvyou pou pi byen konprann kandida yo, pakou yo ak pwopozisyon yo.",
+    "label_en": "Beyond the Candidate",
+    "label_es": "Más allá del candidato",
+    "description_en": "Profiles and interviews to better understand the candidates, their backgrounds and their proposals.",
+    "description_es": "Perfiles y entrevistas para comprender mejor a los candidatos, su trayectoria y sus propuestas."
   },
   {
     "slug": "flash",
     "label": "AyitiPost Flash",
     "label_ht": "AyitiPost Flash",
     "description": "Les informations essentielles, vérifiées et présentées avec concision.",
-    "description_ht": "Enfòmasyon enpòtan yo, verifye epi prezante yon fason kout."
+    "description_ht": "Enfòmasyon enpòtan yo, verifye epi prezante yon fason kout.",
+    "label_en": "AyitiPost Flash",
+    "label_es": "AyitiPost Flash",
+    "description_en": "The essential news, verified and presented concisely.",
+    "description_es": "La información esencial, verificada y presentada de forma concisa."
   },
   {
     "slug": "decryptage",
     "label": "AyitiPost Décryptage",
     "label_ht": "AyitiPost Dekriptaj",
     "description": "Contexte, explications et analyses pour comprendre les enjeux derrière l’actualité.",
-    "description_ht": "Kontèks, esplikasyon ak analiz pou konprann sa ki dèyè aktyalite a."
+    "description_ht": "Kontèks, esplikasyon ak analiz pou konprann sa ki dèyè aktyalite a.",
+    "label_en": "AyitiPost Explained",
+    "label_es": "AyitiPost Claves",
+    "description_en": "Context, explanations and analysis to understand the issues behind the news.",
+    "description_es": "Contexto, explicaciones y análisis para comprender lo que hay detrás de la actualidad."
   },
   {
     "slug": "interview",
     "label": "AyitiPost Interview",
     "label_ht": "AyitiPost Entèvyou",
     "description": "Entretiens avec des personnalités, experts et acteurs de la société.",
-    "description_ht": "Entèvyou ak pèsonalite, ekspè ak aktè nan sosyete a."
+    "description_ht": "Entèvyou ak pèsonalite, ekspè ak aktè nan sosyete a.",
+    "label_en": "AyitiPost Interview",
+    "label_es": "AyitiPost Entrevista",
+    "description_en": "Interviews with public figures, experts and members of society.",
+    "description_es": "Entrevistas con personalidades, expertos y actores de la sociedad."
   },
   {
     "slug": "economie",
     "label": "AyitiPost Économie",
     "label_ht": "AyitiPost Ekonomi",
     "description": "Entreprises, finances publiques, marchés et développement économique.",
-    "description_ht": "Antrepriz, finans piblik, mache ak devlopman ekonomik."
+    "description_ht": "Antrepriz, finans piblik, mache ak devlopman ekonomik.",
+    "label_en": "AyitiPost Economy",
+    "label_es": "AyitiPost Economía",
+    "description_en": "Business, public finance, markets and economic development.",
+    "description_es": "Empresas, finanzas públicas, mercados y desarrollo económico."
   },
   {
     "slug": "verification",
     "label": "AyitiPost Vérification",
     "label_ht": "AyitiPost Verifikasyon",
     "description": "Vérification de faits et explication des informations douteuses, avec sources.",
-    "description_ht": "Verifikasyon reyalite ak esplikasyon enfòmasyon ki gen dout, avèk sous yo."
+    "description_ht": "Verifikasyon reyalite ak esplikasyon enfòmasyon ki gen dout, avèk sous yo.",
+    "label_en": "AyitiPost Fact Check",
+    "label_es": "AyitiPost Verificación",
+    "description_en": "Fact-checking and explanations of questionable information, with sources.",
+    "description_es": "Verificación de hechos y explicación de informaciones dudosas, con fuentes."
   }
 ]

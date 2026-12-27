@@ -3,7 +3,7 @@ const $=id=>document.getElementById(id);
 const base=document.body.dataset.base||'';
 const root=base+'/';
 const isHT=document.body.dataset.language==='ht';
-const tr=(fr,ht)=>isHT?ht:fr;
+const tr=AP.tr;
 const menu=$('menu'), menuBtn=$('menuBtn'), search=$('searchbar'), searchBtn=$('searchBtn');
 function syncMenu(){const open=menu.open;document.body.classList.toggle('menu-open',open);menuBtn.setAttribute('aria-expanded',String(open))}
 function closeMenu(){if(menu.open)menu.close();syncMenu()}
@@ -19,7 +19,7 @@ if($('date')){
  const now=new Date(),part=Object.fromEntries(new Intl.DateTimeFormat('en-CA',{year:'numeric',month:'2-digit',day:'2-digit',timeZone:'America/Port-au-Prince'}).formatToParts(now).filter(x=>x.type!=='literal').map(x=>[x.type,x.value]));
  const days=['dimanch','lendi','madi','mèkredi','jedi','vandredi','samdi'],months=['janvye','fevriye','mas','avril','me','jen','jiyè','out','septanm','oktòb','novanm','desanm'];
  const week=new Date(Date.UTC(Number(part.year),Number(part.month)-1,Number(part.day))).getUTCDay();
- $('date').textContent=isHT?days[week]+' '+Number(part.day)+' '+months[Number(part.month)-1]+' '+part.year:new Intl.DateTimeFormat('fr-FR',{weekday:'long',day:'numeric',month:'long',year:'numeric',timeZone:'America/Port-au-Prince'}).format(now);
+ $('date').textContent=isHT?days[week]+' '+Number(part.day)+' '+months[Number(part.month)-1]+' '+part.year:new Intl.DateTimeFormat(AP.locale,{weekday:'long',day:'numeric',month:'long',year:'numeric',timeZone:'America/Port-au-Prince'}).format(now);
  $('date').dateTime=part.year+'-'+part.month+'-'+part.day
 }
 document.querySelectorAll('[data-load-more]').forEach(b=>b.addEventListener('click',()=>{const list=b.previousElementSibling;if(!list||!list.matches('[data-load-list]'))return;const pending=Array.from(list.querySelectorAll('[data-more][hidden]'));pending.slice(0,8).forEach(e=>e.hidden=false);if(pending.length<=8)b.hidden=true}));
@@ -37,18 +37,18 @@ let indexPromise;
 function getIndex(){return indexPromise ||= fetch(root+'search.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('index');return r.json()}).then(a=>{if(!Array.isArray(a))throw Error('index');return a.filter(p=>p&&articlePath(p.url))})}
 function matches(p,q){const t=clean([p.title,p.summary,p.body,p.author,p.rubrique].join(' '));return clean(q).split(/\s+/).filter(Boolean).every(s=>t.includes(s))}
 function appendResult(list,p){const li=document.createElement('li'),h=document.createElement('h3'),a=document.createElement('a'),desc=document.createElement('p'),meta=document.createElement('span');a.href=p.url;a.textContent=p.title;meta.className='meta';meta.textContent=String(p.date||'').slice(0,10);h.append(a);desc.className='description';desc.textContent=p.summary||'';li.append(meta,h,desc);list.append(li)}
-function resultCount(n){return tr(n+' résultat'+(n===1?'':'s'),n+' rezilta')}
+function resultCount(n){const one=n===1;return n+' '+(({ht:'rezilta',en:one?'result':'results',es:one?'resultado':'resultados'})[AP.lang]||(one?'résultat':'résultats'))}
 async function searchArticles(){
  const input=$('searchQuery');if(!input)return;const q=(new URLSearchParams(location.search).get('q')||'').slice(0,200).trim();input.value=q;const status=$('searchStatus'),results=$('searchResults');
  if(!q){status.textContent=tr('Saisissez un mot-clé pour rechercher dans les articles.','Antre yon mo kle pou chèche atik.');return}
- status.textContent=tr('Recherche en cours…','Ap chèche…');try{const all=await getIndex();const found=all.filter(p=>(p.lang||'fr')===(isHT?'ht':'fr')&&matches(p,q));status.textContent=resultCount(found.length)+' — « '+q+' »';found.forEach(p=>appendResult(results,p))}catch(e){status.textContent=tr('La recherche est momentanément indisponible.','Rechèch la pa disponib pou kounye a.')}
+ status.textContent=tr('Recherche en cours…','Ap chèche…');try{const all=await getIndex();const found=all.filter(p=>(p.lang||'fr')===AP.lang&&matches(p,q));status.textContent=resultCount(found.length)+' — « '+q+' »';found.forEach(p=>appendResult(results,p))}catch(e){status.textContent=tr('La recherche est momentanément indisponible.','Rechèch la pa disponib pou kounye a.')}
 }
 searchArticles();
 async function archives(){
  const form=$('archiveForm');if(!form)return;const status=$('archiveStatus'),list=$('archiveResults'),more=$('archiveMore'),params=new URLSearchParams(location.search);
  for(const name of ['q','rubrique','programme','from','to']){const el=form.elements.namedItem(name),v=params.get(name);if(v)el.value=v.slice(0,200)}
  const f=Object.fromEntries(new FormData(form));if(f.from&&f.to&&f.from>f.to){status.textContent=tr('La date de fin doit être postérieure à la date de début.','Dat fen an dwe vini apre dat kòmansman an.');return}
- status.textContent=tr('Chargement…','Ap chaje…');try{const all=await getIndex(),found=all.filter(p=>{const d=String(p.date||'').slice(0,10);return(p.lang||'fr')===(isHT?'ht':'fr')&&(!f.q||matches(p,f.q))&&(!f.rubrique||p.rubrique===f.rubrique)&&(!f.programme||p.programme===f.programme)&&(!f.from||d>=f.from)&&(!f.to||d<=f.to)});status.textContent=resultCount(found.length);let cursor=0;const next=()=>{found.slice(cursor,cursor+20).forEach(p=>appendResult(list,p));cursor+=20;more.hidden=cursor>=found.length};next();more.addEventListener('click',next)}catch(e){status.textContent=tr('Les archives sont momentanément indisponibles.','Achiv yo pa disponib pou kounye a.')}
+ status.textContent=tr('Chargement…','Ap chaje…');try{const all=await getIndex(),found=all.filter(p=>{const d=String(p.date||'').slice(0,10);return(p.lang||'fr')===AP.lang&&(!f.q||matches(p,f.q))&&(!f.rubrique||p.rubrique===f.rubrique)&&(!f.programme||p.programme===f.programme)&&(!f.from||d>=f.from)&&(!f.to||d<=f.to)});status.textContent=resultCount(found.length);let cursor=0;const next=()=>{found.slice(cursor,cursor+20).forEach(p=>appendResult(list,p));cursor+=20;more.hidden=cursor>=found.length};next();more.addEventListener('click',next)}catch(e){status.textContent=tr('Les archives sont momentanément indisponibles.','Achiv yo pa disponib pou kounye a.')}
 }
 archives();
 // Local reading list: never sent to a server, always verify a same-site article path.
