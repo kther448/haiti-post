@@ -1,0 +1,7 @@
+---
+layout: default
+lang: es
+title: "Haití y el mundo"
+permalink: /es/
+---
+<div class="wrap"><section class="listing"><h1>Haití y el mundo</h1>{% assign posts = site.posts | where: 'published', true | where: 'lang', 'es' %}{% for p in posts %}<article><h2><a href="{{ p.url | relative_url }}">{{ p.title | escape }}</a></h2><p>{{ p.summary | escape }}</p></article>{% else %}<p>Próximamente publicaremos artículos en español. Mientras tanto, consulte nuestras ediciones en francés o criollo haitiano.</p><p><a href="/">Français</a> · <a href="/ht/">Kreyòl</a></p>{% endfor %}</section></div>
