@@ -1,7 +1,7 @@
 ---
 layout: article
-title: "Présidentielle 2027 : le CEP dévoile la liste préliminaire des candidats, une étape décisive du processus électoral"
-summary: "La publication de la liste préliminaire marque une nouvelle étape du processus électoral, sans pour autant arrêter définitivement la composition de la course présidentielle."
+title: "Élections 2027 : le CEP officialise l’agrément préliminaire de 19 candidats à la présidence"
+summary: "En application de l’article 165 du décret électoral, le CEP rend publiques les listes préliminaires des candidatures agréées."
 rubrique: politique
 lang: fr
 translation_key: cep-liste-preliminaire-presidentielle-2027
@@ -13,18 +13,20 @@ cover_credit: "Photo d’archives : Kendra Helmer / USAID / Wikimedia Commons, d
 cover_source: "https://commons.wikimedia.org/wiki/File:Counted_votes_(5545421250).jpg"
 sources:
 - https://cephaiti.ht/publication-de-la-liste-preliminaire-des-candidats-agrees-a-la-presidence-au-senat-et-a-la-deputation/
-- https://hebdo24.com/presidentielle-haiti-19-candidats-agrees/
-- https://www.juno7.ht/haiti-presidentielle-19-candidats
+- https://cephaiti.ht/wp-content/uploads/2026/12/NOTE-130-LISTE-PRELIMINAIRE.pdf
+- https://cephaiti.ht/examen-des-dossiers-de-candidature-en-vue-des-prochaines-elections-generales/
+- https://cephaiti.ht/wp-content/uploads/2026/12/MODIFICATIONS-CALENDRIER-ELECTORAL.pdf
+- https://cephaiti.ht/cloture-de-la-periode-denregistrement-en-ligne-des-candidats-a-la-presidence-et-aux-legislatives/
 featured: true
 breaking: true
 published: true
 ---
 
-Le Conseil électoral provisoire (CEP) a annoncé, dimanche 27 décembre 2026, la publication des listes préliminaires des candidats à la présidence, au Sénat et à la députation. Cette annonce constitue une étape importante dans la mise en œuvre du calendrier électoral, à l'heure où Haïti se prépare au renouvellement de ses institutions.
+Par une note de presse datée du dimanche 27 décembre 2026 et référencée CEP/DC/130/26-27, le Conseil électoral provisoire (CEP) a rendu publiques les listes préliminaires des candidatures agréées à la présidence, au Sénat et à la députation. Cette publication intervient en application de l’article 165 du décret électoral du 6 octobre 2026.
 
-Selon les informations rapportées par Hebdo24 et Juno7, 19 noms figurent sur la liste présidentielle, sur un total de 33 inscriptions. Cet écart place les modalités d'examen des dossiers et les garanties procédurales au cœur des interrogations entourant cette nouvelle phase électorale.
+Le document officiel recense 19 candidatures présidentielles agréées à titre préliminaire. Dans sa communication du 16 novembre, l’institution avait fait état de 33 enregistrements en ligne pour cette fonction. Ces deux chiffres correspondent à des étapes distinctes de la procédure électorale.
 
-## Les candidats figurant sur la liste préliminaire
+## Les 19 candidatures présidentielles agréées
 
 - Daniest Adrien
 - Lucien Olivier Barrau
@@ -46,18 +48,14 @@ Selon les informations rapportées par Hebdo24 et Juno7, 19 noms figurent sur la
 - René St Fort
 - Philippe Gérard Jerry Tardieu
 
-## Une sélection qui ne revêt pas encore un caractère définitif
+## Un agrément subordonné aux exigences légales
 
-La publication de cette liste ne saurait être assimilée à la clôture du processus de validation des candidatures. Il convient de distinguer l'absence d'un nom à ce stade de la procédure d'une exclusion devenue définitive à l'issue des étapes prévues par les dispositions électorales.
+Dans sa note du 25 décembre, le CEP avait rappelé que la transmission d’un dossier ne suffisait pas à conférer la qualité de candidat agréé. Celle-ci demeure conditionnée au respect des critères légaux de recevabilité et d’éligibilité. Le document du 27 décembre ne détaille pas les motifs individuels de l’absence des autres postulants.
 
-Les personnes concernées peuvent examiner les voies de recours prévues par ces dispositions, sous réserve des conditions et délais applicables. Les sources consultées ne précisent toutefois pas les motifs individuels expliquant l'absence des autres inscrits. Toute interprétation de leur situation respective appelle donc à la prudence.
+Outre leur diffusion numérique, les listes doivent être affichées dans les bureaux électoraux départementaux et communaux. L’institution réitère également son engagement en faveur de l’impartialité et de la transparence du scrutin.
 
-## Le 18 janvier, prochaine échéance déterminante
+## Une étape préalable à la validation définitive
 
-La publication de la liste définitive est prévue pour le 18 janvier 2027. D'ici là, la configuration de la compétition présidentielle demeure susceptible d'évoluer en fonction de l'issue des procédures applicables.
+Le calendrier révisé prévoyait le dépôt des contestations du 26 au 28 décembre, puis la publication des listes définitives le 18 janvier 2027. La note du 27 décembre ne précise pas de nouveau délai de contestation. Les intéressés sont donc invités à vérifier auprès du CEP les modalités et échéances effectivement applicables.
 
-La transparence des décisions, leur accessibilité et le respect des garanties procédurales constituent des éléments essentiels à la compréhension du processus électoral par les citoyens.
-
-AyitiPost continuera de suivre les développements de ce dossier.
-
-[Communiqué officiel du CEP](https://cephaiti.ht/publication-de-la-liste-preliminaire-des-candidats-agrees-a-la-presidence-au-senat-et-a-la-deputation/)
+[Consulter la note officielle](https://cephaiti.ht/publication-de-la-liste-preliminaire-des-candidats-agrees-a-la-presidence-au-senat-et-a-la-deputation/) · [Liste officielle (PDF)](https://cephaiti.ht/wp-content/uploads/2026/12/NOTE-130-LISTE-PRELIMINAIRE.pdf) · [Calendrier électoral révisé](https://cephaiti.ht/wp-content/uploads/2026/12/MODIFICATIONS-CALENDRIER-ELECTORAL.pdf)
