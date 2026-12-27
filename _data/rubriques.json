@@ -2,46 +2,64 @@
   {
     "slug": "haiti",
     "label": "Haïti",
-    "label_ht": "Ayiti"
+    "label_ht": "Ayiti",
+    "label_en": "Haiti",
+    "label_es": "Haití"
   },
   {
     "slug": "monde",
     "label": "Le monde",
-    "label_ht": "Lemonn"
+    "label_ht": "Lemonn",
+    "label_en": "World",
+    "label_es": "El mundo"
   },
   {
     "slug": "politique",
     "label": "Politique",
-    "label_ht": "Politik"
+    "label_ht": "Politik",
+    "label_en": "Politics",
+    "label_es": "Política"
   },
   {
     "slug": "societe",
     "label": "Société",
-    "label_ht": "Sosyete"
+    "label_ht": "Sosyete",
+    "label_en": "Society",
+    "label_es": "Sociedad"
   },
   {
     "slug": "economie",
     "label": "Économie",
-    "label_ht": "Ekonomi"
+    "label_ht": "Ekonomi",
+    "label_en": "Economy",
+    "label_es": "Economía"
   },
   {
     "slug": "culture",
     "label": "Culture",
-    "label_ht": "Kilti"
+    "label_ht": "Kilti",
+    "label_en": "Culture",
+    "label_es": "Cultura"
   },
   {
     "slug": "sport",
     "label": "Sport",
-    "label_ht": "Espò"
+    "label_ht": "Espò",
+    "label_en": "Sports",
+    "label_es": "Deportes"
   },
   {
     "slug": "technologie",
     "label": "Technologie",
-    "label_ht": "Teknoloji"
+    "label_ht": "Teknoloji",
+    "label_en": "Technology",
+    "label_es": "Tecnología"
   },
   {
     "slug": "opinions",
     "label": "Opinions",
-    "label_ht": "Opinyon"
+    "label_ht": "Opinyon",
+    "label_en": "Opinions",
+    "label_es": "Opinión"
   }
 ]
