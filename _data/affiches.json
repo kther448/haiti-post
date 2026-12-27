@@ -1,169 +1,101 @@
 [
   {
     "name": "Michel Martelly",
-    "image": "/assets/uploads/affiche-2026-12-27-michel-martelly.webp",
-    "thumb": "/assets/uploads/affiche-2026-12-27-michel-martelly-mini.webp",
-    "fr": "Michel Martelly non agréé par le CEP",
-    "ht": "KEP pa bay Michel Martelly agreman",
-    "en": "Michel Martelly not approved by the CEP",
-    "es": "Michel Martelly, sin la aprobación del CEP",
-    "role": {
-      "fr": "Ancien président de la République",
-      "ht": "Ansyen prezidan Repiblik la",
-      "en": "Former president of Haiti",
-      "es": "Expresidente de Haití"
-    }
+    "image": "/assets/uploads/candidat-2026-12-27-michel-martelly.webp",
+    "photo": "/assets/uploads/candidat-2026-12-27-michel-martelly-photo.webp",
+    "fr": "Michel Martelly non agréé à ce stade par le CEP",
+    "ht": "Michel Martelly : KEP poko bay agreman",
+    "en": "Michel Martelly not approved by the CEP at this stage",
+    "es": "Michel Martelly, sin aprobación del CEP por ahora"
   },
   {
     "name": "Martine Moïse",
-    "image": "/assets/uploads/affiche-2026-12-27-martine-moise.webp",
-    "thumb": "/assets/uploads/affiche-2026-12-27-martine-moise-mini.webp",
-    "fr": "Martine Moïse non agréée par le CEP",
-    "ht": "KEP pa bay Martine Moïse agreman",
-    "en": "Martine Moïse not approved by the CEP",
-    "es": "Martine Moïse, sin la aprobación del CEP",
-    "role": {
-      "fr": "Ancienne Première dame",
-      "ht": "Ansyen Premyè dam",
-      "en": "Former First Lady",
-      "es": "Ex primera dama"
-    }
+    "image": "/assets/uploads/candidat-2026-12-27-martine-moise.webp",
+    "photo": "/assets/uploads/candidat-2026-12-27-martine-moise-photo.webp",
+    "fr": "Martine Moïse non agréée à ce stade par le CEP",
+    "ht": "Martine Moïse : KEP poko bay agreman",
+    "en": "Martine Moïse not approved by the CEP at this stage",
+    "es": "Martine Moïse, sin aprobación del CEP por ahora"
   },
   {
     "name": "Jocelerme Privert",
-    "image": "/assets/uploads/affiche-2026-12-27-jocelerme-privert.webp",
-    "thumb": "/assets/uploads/affiche-2026-12-27-jocelerme-privert-mini.webp",
-    "fr": "Jocelerme Privert non agréé par le CEP",
-    "ht": "KEP pa bay Jocelerme Privert agreman",
-    "en": "Jocelerme Privert not approved by the CEP",
-    "es": "Jocelerme Privert, sin la aprobación del CEP",
-    "role": {
-      "fr": "Ancien président provisoire",
-      "ht": "Ansyen prezidan pwovizwa",
-      "en": "Former provisional president",
-      "es": "Expresidente provisional"
-    }
+    "image": "/assets/uploads/candidat-2026-12-27-jocelerme-privert.webp",
+    "photo": "/assets/uploads/candidat-2026-12-27-jocelerme-privert-photo.webp",
+    "fr": "Jocelerme Privert non agréé à ce stade par le CEP",
+    "ht": "Jocelerme Privert : KEP poko bay agreman",
+    "en": "Jocelerme Privert not approved by the CEP at this stage",
+    "es": "Jocelerme Privert, sin aprobación del CEP por ahora"
   },
   {
     "name": "Claude Joseph",
-    "image": "/assets/uploads/affiche-2026-12-27-claude-joseph.webp",
-    "thumb": "/assets/uploads/affiche-2026-12-27-claude-joseph-mini.webp",
-    "fr": "Claude Joseph non agréé par le CEP",
-    "ht": "KEP pa bay Claude Joseph agreman",
-    "en": "Claude Joseph not approved by the CEP",
-    "es": "Claude Joseph, sin la aprobación del CEP",
-    "role": {
-      "fr": "Ancien Premier ministre par intérim",
-      "ht": "Ansyen Premye minis pa enterim",
-      "en": "Former acting prime minister",
-      "es": "Ex primer ministro interino"
-    }
+    "image": "/assets/uploads/candidat-2026-12-27-claude-joseph.webp",
+    "photo": "/assets/uploads/candidat-2026-12-27-claude-joseph-photo.webp",
+    "fr": "Claude Joseph non agréé à ce stade par le CEP",
+    "ht": "Claude Joseph : KEP poko bay agreman",
+    "en": "Claude Joseph not approved by the CEP at this stage",
+    "es": "Claude Joseph, sin aprobación del CEP por ahora"
   },
   {
     "name": "Dominique Dupuy",
-    "image": "/assets/uploads/affiche-2026-12-27-dominique-dupuy.webp",
-    "thumb": "/assets/uploads/affiche-2026-12-27-dominique-dupuy-mini.webp",
-    "fr": "Dominique Dupuy non agréée par le CEP",
-    "ht": "KEP pa bay Dominique Dupuy agreman",
-    "en": "Dominique Dupuy not approved by the CEP",
-    "es": "Dominique Dupuy, sin la aprobación del CEP",
-    "role": {
-      "fr": "Ancienne ministre des Affaires étrangères",
-      "ht": "Ansyen minis Afè etranjè",
-      "en": "Former foreign minister",
-      "es": "Exministra de Relaciones Exteriores"
-    }
+    "image": "/assets/uploads/candidat-2026-12-27-dominique-dupuy.webp",
+    "photo": "/assets/uploads/candidat-2026-12-27-dominique-dupuy-photo.webp",
+    "fr": "Dominique Dupuy non agréée à ce stade par le CEP",
+    "ht": "Dominique Dupuy : KEP poko bay agreman",
+    "en": "Dominique Dupuy not approved by the CEP at this stage",
+    "es": "Dominique Dupuy, sin aprobación del CEP por ahora"
   },
   {
     "name": "Jean Ernest Muscadin",
-    "image": "/assets/uploads/affiche-2026-12-27-jean-ernest-muscadin.webp",
-    "thumb": "/assets/uploads/affiche-2026-12-27-jean-ernest-muscadin-mini.webp",
-    "fr": "Jean Ernest Muscadin non agréé par le CEP",
-    "ht": "KEP pa bay Jean Ernest Muscadin agreman",
-    "en": "Jean Ernest Muscadin not approved by the CEP",
-    "es": "Jean Ernest Muscadin, sin la aprobación del CEP",
-    "role": {
-      "fr": "Ancien commissaire du gouvernement de Miragoâne",
-      "ht": "Ansyen komisè gouvènman Miragwàn",
-      "en": "Former chief prosecutor of Miragoâne",
-      "es": "Ex comisario del Gobierno de Miragoâne"
-    }
+    "image": "/assets/uploads/candidat-2026-12-27-jean-ernest-muscadin.webp",
+    "photo": "/assets/uploads/candidat-2026-12-27-jean-ernest-muscadin-photo.webp",
+    "fr": "Jean Ernest Muscadin non agréé à ce stade par le CEP",
+    "ht": "Jean Ernest Muscadin : KEP poko bay agreman",
+    "en": "Jean Ernest Muscadin not approved by the CEP at this stage",
+    "es": "Jean Ernest Muscadin, sin aprobación del CEP por ahora"
   },
   {
     "name": "Jacky Lumarque",
-    "image": "/assets/uploads/affiche-2026-12-27-jacky-lumarque.webp",
-    "thumb": "/assets/uploads/affiche-2026-12-27-jacky-lumarque-mini.webp",
-    "fr": "Jacky Lumarque non agréé par le CEP",
-    "ht": "KEP pa bay Jacky Lumarque agreman",
-    "en": "Jacky Lumarque not approved by the CEP",
-    "es": "Jacky Lumarque, sin la aprobación del CEP",
-    "role": {
-      "fr": "Ancien recteur de l’Université Quisqueya",
-      "ht": "Ansyen rektè Inivèsite Kiskeya",
-      "en": "Former rector of Quisqueya University",
-      "es": "Ex rector de la Universidad Quisqueya"
-    }
+    "image": "/assets/uploads/candidat-2026-12-27-jacky-lumarque.webp",
+    "photo": "/assets/uploads/candidat-2026-12-27-jacky-lumarque-photo.webp",
+    "fr": "Jacky Lumarque non agréé à ce stade par le CEP",
+    "ht": "Jacky Lumarque : KEP poko bay agreman",
+    "en": "Jacky Lumarque not approved by the CEP at this stage",
+    "es": "Jacky Lumarque, sin aprobación del CEP por ahora"
   },
   {
     "name": "Wilson Jeudy",
-    "image": "/assets/uploads/affiche-2026-12-27-wilson-jeudy.webp",
-    "thumb": "/assets/uploads/affiche-2026-12-27-wilson-jeudy-mini.webp",
-    "fr": "Wilson Jeudy non agréé par le CEP",
-    "ht": "KEP pa bay Wilson Jeudy agreman",
-    "en": "Wilson Jeudy not approved by the CEP",
-    "es": "Wilson Jeudy, sin la aprobación del CEP",
-    "role": {
-      "fr": "Ancien maire de Delmas",
-      "ht": "Ansyen majistra Dèlma",
-      "en": "Former mayor of Delmas",
-      "es": "Exalcalde de Delmas"
-    },
-    "no_file": true
+    "image": "/assets/uploads/candidat-2026-12-27-wilson-jeudy.webp",
+    "photo": "/assets/uploads/candidat-2026-12-27-wilson-jeudy-photo.webp",
+    "fr": "Wilson Jeudy non agréé à ce stade par le CEP",
+    "ht": "Wilson Jeudy : KEP poko bay agreman",
+    "en": "Wilson Jeudy not approved by the CEP at this stage",
+    "es": "Wilson Jeudy, sin aprobación del CEP por ahora"
   },
   {
     "name": "Lucmane Delille",
-    "image": "/assets/uploads/affiche-2026-12-27-lucmane-delille.webp",
-    "thumb": "/assets/uploads/affiche-2026-12-27-lucmane-delille-mini.webp",
-    "fr": "Lucmane Delille non agréé par le CEP",
-    "ht": "KEP pa bay Lucmane Delille agreman",
-    "en": "Lucmane Delille not approved by the CEP",
-    "es": "Lucmane Delille, sin la aprobación del CEP",
-    "role": {
-      "fr": "Ancien ministre de la Justice",
-      "ht": "Ansyen minis Lajistis",
-      "en": "Former justice minister",
-      "es": "Exministro de Justicia"
-    }
+    "image": "/assets/uploads/candidat-2026-12-27-lucmane-delille.webp",
+    "photo": "/assets/uploads/candidat-2026-12-27-lucmane-delille-photo.webp",
+    "fr": "Lucmane Delille non agréé à ce stade par le CEP",
+    "ht": "Lucmane Delille : KEP poko bay agreman",
+    "en": "Lucmane Delille not approved by the CEP at this stage",
+    "es": "Lucmane Delille, sin aprobación del CEP por ahora"
   },
   {
     "name": "Hans Joseph",
-    "image": "/assets/uploads/affiche-2026-12-27-hans-joseph.webp",
-    "thumb": "/assets/uploads/affiche-2026-12-27-hans-joseph-mini.webp",
-    "fr": "Hans Joseph non agréé par le CEP",
-    "ht": "KEP pa bay Hans Joseph agreman",
-    "en": "Hans Joseph not approved by the CEP",
-    "es": "Hans Joseph, sin la aprobación del CEP",
-    "role": {
-      "fr": "Inscrit sous la bannière d’ESCANP",
-      "ht": "Enskri anba bànyè ESCANP",
-      "en": "Registered under the ESCANP banner",
-      "es": "Inscrito por ESCANP"
-    }
+    "image": "/assets/uploads/candidat-2026-12-27-hans-joseph.webp",
+    "photo": "/assets/uploads/candidat-2026-12-27-hans-joseph-photo.webp",
+    "fr": "Hans Joseph non agréé à ce stade par le CEP",
+    "ht": "Hans Joseph : KEP poko bay agreman",
+    "en": "Hans Joseph not approved by the CEP at this stage",
+    "es": "Hans Joseph, sin aprobación del CEP por ahora"
   },
   {
     "name": "Ricardo Jean-Pierre",
-    "image": "/assets/uploads/affiche-2026-12-27-ricardo-jean-pierre.webp",
-    "thumb": "/assets/uploads/affiche-2026-12-27-ricardo-jean-pierre-mini.webp",
-    "fr": "Ricardo Jean-Pierre non agréé par le CEP",
-    "ht": "KEP pa bay Ricardo Jean-Pierre agreman",
-    "en": "Ricardo Jean-Pierre not approved by the CEP",
-    "es": "Ricardo Jean-Pierre, sin la aprobación del CEP",
-    "role": {
-      "fr": "Inscrit sous la bannière du PANAH",
-      "ht": "Enskri anba bànyè PANAH",
-      "en": "Registered under the PANAH banner",
-      "es": "Inscrito por el PANAH"
-    },
-    "no_file": true
+    "image": "/assets/uploads/candidat-2026-12-27-ricardo-jean-pierre.webp",
+    "photo": "/assets/uploads/candidat-2026-12-27-ricardo-jean-pierre-photo.webp",
+    "fr": "Ricardo Jean-Pierre non agréé à ce stade par le CEP",
+    "ht": "Ricardo Jean-Pierre : KEP poko bay agreman",
+    "en": "Ricardo Jean-Pierre not approved by the CEP at this stage",
+    "es": "Ricardo Jean-Pierre, sin aprobación del CEP por ahora"
   }
 ]
