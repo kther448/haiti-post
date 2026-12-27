@@ -144,9 +144,14 @@ content:
     list: true
     fields:
       - { name: name, label: Nom complet, type: string, required: true }
-      - { name: role, label: Fonction, type: string }
-      - { name: bio, label: Biographie, type: text }
-      - { name: bio_ht, label: Biyografi an kreyòl, type: text }
+      - { name: role, label: Fonction (FR), type: string }
+      - { name: role_ht, label: Fonction (HT), type: string }
+      - { name: role_en, label: Fonction (EN), type: string }
+      - { name: role_es, label: Fonction (ES), type: string }
+      - { name: bio, label: Biographie (FR), type: text }
+      - { name: bio_ht, label: Biographie (HT), type: text }
+      - { name: bio_en, label: Biographie (EN), type: text }
+      - { name: bio_es, label: Biographie (ES), type: text }
       - { name: photo, label: Portrait, type: image }
   - name: settings
     label: Paramètres du site
