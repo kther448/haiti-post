@@ -7,6 +7,10 @@ lang: ht
 translation_key: cep-liste-preliminaire-presidentielle-2027
 author: Redaksyon AyitiPost
 date: '2026-12-27T09:45:00-05:00'
+cover: /assets/uploads/photo-2026-12-19-o1.webp
+cover_alt: "Bilten vòt yo fin konte Taba, 20 mas 2011"
+cover_credit: "Foto achiv : Kendra Helmer / USAID / Wikimedia Commons, domaine public."
+cover_source: "https://commons.wikimedia.org/wiki/File:Counted_votes_(5545421250).jpg"
 sources:
 - https://cephaiti.ht/publication-de-la-liste-preliminaire-des-candidats-agrees-a-la-presidence-au-senat-et-a-la-deputation/
 - https://hebdo24.com/presidentielle-haiti-19-candidats-agrees/
