@@ -1,7 +1,7 @@
 ---
 layout: article
-title: "Prezidansyèl 2027 : KEP devwale lis preliminè kandida yo, yon etap enpòtan nan pwosesis elektoral la"
-summary: "Piblikasyon lis preliminè a make yon nouvo etap nan pwosesis elektoral la. Men, li poko detèmine konpozisyon definitif kous prezidansyèl la."
+title: "Eleksyon 2027 : KEP konfime agrèman preliminè 19 kandida pou prezidans lan"
+summary: "Nòt 27 desanm KEP a, ki baze sou atik 165 dekrè elektoral la, rann lis kandida agreye yo piblik."
 rubrique: politique
 lang: ht
 translation_key: cep-liste-preliminaire-presidentielle-2027
@@ -13,18 +13,20 @@ cover_credit: "Foto achiv : Kendra Helmer / USAID / Wikimedia Commons, domaine p
 cover_source: "https://commons.wikimedia.org/wiki/File:Counted_votes_(5545421250).jpg"
 sources:
 - https://cephaiti.ht/publication-de-la-liste-preliminaire-des-candidats-agrees-a-la-presidence-au-senat-et-a-la-deputation/
-- https://hebdo24.com/presidentielle-haiti-19-candidats-agrees/
-- https://www.juno7.ht/haiti-presidentielle-19-candidats
+- https://cephaiti.ht/wp-content/uploads/2026/12/NOTE-130-LISTE-PRELIMINAIRE.pdf
+- https://cephaiti.ht/examen-des-dossiers-de-candidature-en-vue-des-prochaines-elections-generales/
+- https://cephaiti.ht/wp-content/uploads/2026/12/MODIFICATIONS-CALENDRIER-ELECTORAL.pdf
+- https://cephaiti.ht/cloture-de-la-periode-denregistrement-en-ligne-des-candidats-a-la-presidence-et-aux-legislatives/
 featured: true
 breaking: true
 published: true
 ---
 
-Dimanch 27 desanm 2026, Konsèy Elektoral Pwovizwa a (KEP) anonse piblikasyon lis preliminè kandida pou prezidans, Sena ak Chanm Depite yo. Desizyon sa a make yon etap enpòtan nan aplikasyon kalandriye elektoral la, pandan peyi a ap prepare pou renouvle enstitisyon li yo.
+Nan yon nòt pou laprès ki pote referans CEP/DC/130/26-27, Konsèy Elektoral Pwovizwa a anonse, dimanch 27 desanm 2026, piblikasyon lis preliminè kandida agreye pou prezidans, Sena ak Chanm Depite yo. Enstitisyon an baze desizyon sa a sou atik 165 dekrè elektoral 6 oktòb 2026 la.
 
-Dapre enfòmasyon Hebdo24 ak Juno7 rapòte, 19 non parèt sou lis prezidansyèl la, sou yon total 33 moun ki te enskri. Diferans sa a mete kesyon egzamen dosye kandidati yo ak garanti pwosedi elektoral la nan sant deba piblik la.
+Dokiman ofisyèl la konfime agrèman preliminè 19 kandida pou prezidans lan. Nan yon nòt 16 novanm, KEP te anonse 33 enskripsyon sou entènèt pou pòs sa a. De chif sa yo koresponn ak etap diferan nan pwosedi kandidati a.
 
-## Kandida ki parèt sou lis preliminè a
+## Lis ofisyèl kandida pou prezidans lan
 
 - Daniest Adrien
 - Lucien Olivier Barrau
@@ -46,18 +48,14 @@ Dapre enfòmasyon Hebdo24 ak Juno7 rapòte, 19 non parèt sou lis prezidansyèl 
 - René St Fort
 - Philippe Gérard Jerry Tardieu
 
-## Yon lis ki poko definitif
+## Egzijans legal ak piblikasyon desizyon yo
 
-Piblikasyon lis preliminè a pa vle di pwosesis seleksyon an rive nan bout li. Li enpòtan pou fè diferans ant absans yon non sou lis sa a ak yon desizyon definitif ki pran apre tout etap pwosedi yo. Moun ki konsène yo kapab egzamine posiblite rekou dispozisyon elektoral yo prevwa, selon kondisyon ak delè ki aplikab.
+Nan nòt 25 desanm li an, KEP te presize depo yon dosye pa bay yon moun agrèman otomatikman. Validasyon an depann de respè kondisyon legal ki aplikab pou resevwa dosye a ak pou kandida a elijib. Lis 27 desanm nan pa bay rezon endividyèl ki esplike absans lòt moun ki te enskri yo.
 
-Sous nou konsilte yo pa presize rezon endividyèl ki eksplike absans lòt moun ki te enskri yo. Se poutèt sa, li nesesè pou evite nenpòt konklizyon prese sou sitiyasyon chak dosye.
+KEP anonse lis yo ap disponib tou sou rezo sosyal ofisyèl li yo epi nan biwo elektoral depatmantal ak kominal yo. Li renouvle angajman li pou mennen pwosesis la avèk enpasyalite ak transparans.
 
-## Pwochen etap kalandriye elektoral la
+## Pwochen etap yo
 
-Piblikasyon lis definitif la prevwa pou 18 janvye 2027. Jiska dat sa a, konpozisyon kous prezidansyèl la kapab evolye selon rezilta pwosedi ki aplikab yo.
+Kalandriye revize a te prevwa depo kontestasyon yo soti 26 pou rive 28 desanm, epi piblikasyon lis definitif la 18 janvye 2027. Nòt 27 desanm nan pa anonse okenn nouvo delè pou kontestasyon. Se poutèt sa, moun ki konsène yo dwe verifye kondisyon ak delè aplikab yo dirèkteman bò kote KEP.
 
-Transparans nan egzamen dosye yo, aksè ak desizyon enstitisyonèl yo ak respè dwa rekou yo rete eleman esansyèl pou piblik la konprann pwosesis la.
-
-AyitiPost ap kontinye suiv evolisyon dosye elektoral la.
-
-[Kominike ofisyèl KEP a](https://cephaiti.ht/publication-de-la-liste-preliminaire-des-candidats-agrees-a-la-presidence-au-senat-et-a-la-deputation/)
+[Li nòt ofisyèl la](https://cephaiti.ht/publication-de-la-liste-preliminaire-des-candidats-agrees-a-la-presidence-au-senat-et-a-la-deputation/) · [Konsilte lis ofisyèl la (PDF)](https://cephaiti.ht/wp-content/uploads/2026/12/NOTE-130-LISTE-PRELIMINAIRE.pdf) · [Kalandriye elektoral revize](https://cephaiti.ht/wp-content/uploads/2026/12/MODIFICATIONS-CALENDRIER-ELECTORAL.pdf)
