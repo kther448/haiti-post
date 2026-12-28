@@ -19,7 +19,7 @@ La navigation française est à la racine, l’édition kreyòl est sous /ht/. C
 
 Le sitemap d’actualités /news-sitemap.xml est limité aux articles admissibles des 48 dernières heures à la date de construction. Un nouveau build est nécessaire pour actualiser cette fenêtre. Le RSS kreyòl est à /ht/feed.xml.
 
-Le préparateur local /studio/ ne stocke pas les brouillons sur le serveur et ne permet pas de publication. Les exports ont `published: false` et doivent être transférés de manière sûre au responsable. N’utilisez pas le dépôt public pour des brouillons confidentiels. Pour publier, validez le contenu et utilisez Pages CMS/GitHub. Les dates futures ne suffisent pas à programmer un déploiement : un nouveau build reste nécessaire.
+Les articles se préparent et se publient depuis l’administration AyitiPost sur Cloudflare (`ayitipost-admin`). N’utilisez pas le dépôt public pour des brouillons confidentiels. `/placement.json` indique à l’administration quels articles occupent chaque zone de la page d’accueil.
 
 L’e-mail officiel communiqué est info@ayiti-post.com. Vérifier la réception avant lancement. La newsletter, l’analytics, le direct, le canal WhatsApp officiel et le formulaire sécurisé nécessitent leurs propres services et URLs. Les documents juridiques sont provisoires. Ne pas activer `launch_ready` avant validation de la rédaction et publication des premiers articles.
 

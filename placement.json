@@ -1,0 +1,5 @@
+---
+layout: null
+permalink: /placement.json
+---
+{% assign posts = site.posts | where: 'published', true %}{"slides":{{ site.data.affiches.size | default: 0 }},"posts":[{% for p in posts %}{% if p.featured or p.headline or p.breaking or p.fil_info or p.editor_pick or p.popular_rank > 0 %}{"title":{{ p.title | jsonify }},"url":{{ p.url | jsonify }},"lang":{{ p.lang | jsonify }},"featured":{{ p.featured | default: false }},"headline":{{ p.headline | default: false }},"breaking":{{ p.breaking | default: false }},"fil_info":{{ p.fil_info | default: false }},"editor_pick":{{ p.editor_pick | default: false }},"popular_rank":{{ p.popular_rank | default: 0 }}},{% endif %}{% endfor %}null]}
